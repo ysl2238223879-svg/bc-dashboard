@@ -1,0 +1,28 @@
+name: Quant V9 portfolio risk research
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'backtest/quant_v9.py'
+      - '.github/workflows/backtest-quant-v9.yml'
+permissions:
+  contents: read
+jobs:
+  portfolio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5
+      - run: python -m py_compile backtest/quant_v9.py
+      - run: python backtest/quant_v9.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quant-v9-risk
+          path: quant-v9-output/
+          if-no-files-found: warn
+          retention-days: 14
