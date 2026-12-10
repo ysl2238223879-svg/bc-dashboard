@@ -5,7 +5,7 @@ from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from dataclasses import asdict, replace
 from datetime import date, datetime, timezone
 from hashlib import sha256
-from itertools import product
+from math import prod
 import json
 from pathlib import Path
 import time
@@ -16,10 +16,14 @@ import pandas as pd
 from research.quant_v12_sim import Candidate, COSTS, Market, replay
 
 SYMBOL = "BTCUSDT"
-CONTROL_SIGNALS = ("breakout20", "breakout20_long_only", "breakout20_short_only")
-FILTERED_SIGNALS = ("breakout20_short_slope", "breakout20_short_clearance",
-                    "breakout20_short_both")
 BASELINE = Candidate("breakout20", 1., 2., 10)
+LONG_ONLY = replace(BASELINE, signal="breakout20_long_only")
+OMIT_FOUR = replace(BASELINE, signal="diagnostic_omit_four")
+FOUR_DATES = ("2025-08-26", "2025-08-30", "2025-11-18", "2026-01-26")
+THRESHOLDS = (.10, .15, .20, .25, .30, .35, .40, .50)
+THRESHOLD_SIGNALS = {f"clearance_{value:.2f}": value for value in THRESHOLDS}
+FIXED_FILTER = "clearance_0.25"
+ADAPTIVE = "training_selected_threshold"
 WORKERS = 2
 MAX_EXPERIMENTS = 16
 MAX_DAILY_FALLBACK = 6
@@ -61,6 +65,11 @@ def short_filter(signal, confirmation):
     return signal.where((signal != -1) | confirmation.shift(fill_value=False), 0)
 
 
+def omit_four_shorts(signal):
+    known = signal.index.strftime("%Y-%m-%d").isin(FOUR_DATES)
+    return signal.mask((signal == -1) & known, 0)
+
+
 def research_signals(candles, indicators):
     close = candles.c
     average = close.rolling(100).mean()
@@ -68,15 +77,12 @@ def research_signals(candles, indicators):
     lower = candles.l.shift().rolling(20).min()
     baseline = next_open_signal((close > average) & (close > upper),
                                 (close < average) & (close < lower))
-    falling_average = average < average.shift(20)
-    clearance = lower - close >= .25 * indicators.atr.shift()
     signals = {
-        "breakout20": baseline,
-        "breakout20_long_only": baseline.clip(lower=0),
-        "breakout20_short_only": baseline.clip(upper=0),
-        "breakout20_short_slope": short_filter(baseline, falling_average),
-        "breakout20_short_clearance": short_filter(baseline, clearance),
-        "breakout20_short_both": short_filter(baseline, falling_average & clearance),
+        BASELINE.signal: baseline,
+        LONG_ONLY.signal: baseline.clip(lower=0),
+        OMIT_FOUR.signal: omit_four_shorts(baseline),
+        **{name: short_filter(baseline, lower - close >= threshold * indicators.atr.shift())
+           for name, threshold in THRESHOLD_SIGNALS.items()},
     }
     return {name: signal.to_numpy() for name, signal in signals.items()}
 
@@ -152,23 +158,77 @@ def unique(candidates):
 
 
 def queue():
-    return [Candidate(signal, stop, 2., 10) for signal, stop in product(CONTROL_SIGNALS + FILTERED_SIGNALS, (1., 1.5))]
+    return [BASELINE, LONG_ONLY] + [replace(BASELINE, signal=name) for name in THRESHOLD_SIGNALS]
 
 
-def feedback(results):
-    ranked = []
-    for candidate, scenarios in results:
-        if candidate.signal not in FILTERED_SIGNALS:
-            continue
-        early = scenarios["development"]
-        stressed = early["stress"]
-        if min(early["base"]["trades"], stressed["trades"]) >= MIN_TRADES and stressed["sharpe"] is not None:
-            ranked.append((stressed["sharpe"], candidate))
-    ranked.sort(key=lambda item: -item[0])
-    proposals = [replace(candidate, reward_risk=target)
-                 for _, candidate in ranked[:2] for target in (1.25, 3.)]
-    existing = {candidate for candidate, _ in results}
-    return [candidate for candidate in unique(proposals) if candidate not in existing]
+def rolling_plan(window):
+    start, end = map(pd.Timestamp, window)
+    test_starts = pd.date_range(start + pd.DateOffset(years=2), end, freq="6MS", inclusive="left")
+    return [
+        (((test - pd.DateOffset(years=2)).date().isoformat(), test.date().isoformat()),
+         (test.date().isoformat(), (test + pd.DateOffset(months=6)).date().isoformat()))
+        for test in test_starts
+    ]
+
+
+def select_threshold(training):
+    eligible = [key for key, row in training.items()
+                if row["trades"] >= MIN_TRADES and row["sharpe"] is not None]
+    return max(eligible, key=lambda key: training[key]["sharpe"], default=BASELINE.signal)
+
+
+def window_slice(market, bounds):
+    return slice(*(market.dates.searchsorted(pd.Timestamp(bound, tz="UTC")) for bound in bounds))
+
+
+def replay_fold(market, candidates, train, test):
+    def run():
+        train_slice = window_slice(market, train)
+        test_slice = window_slice(market, test)
+        training = {}
+        for candidate in candidates:
+            if candidate.signal in THRESHOLD_SIGNALS:
+                row = replay(market, candidate, train_slice, COSTS[1])
+                training[candidate.signal] = {key: row[key] for key in ("sharpe", "trades")}
+        chosen = select_threshold(training)
+        fields = ("return_pct", "max_drawdown_pct", "intraday_drawdown_upper_pct", "sharpe", "trades")
+        results = {}
+        for candidate in candidates:
+            results[candidate.signal] = {}
+            for cost in COSTS:
+                row = replay(market, candidate, test_slice, cost)
+                results[candidate.signal][cost.name] = {key: row[key] for key in fields}
+        results[ADAPTIVE] = results[chosen]
+        return {"train": train, "test": test, "test_days": int(test_slice.stop - test_slice.start),
+                "training": training, "selected": chosen, "results": results}
+
+    return retry(run)
+
+
+def rolling_summary(folds):
+    days = sum(fold["test_days"] for fold in folds)
+    summary = {}
+    for signal in folds[0]["results"]:
+        summary[signal] = {}
+        for cost in COSTS:
+            rows = [fold["results"][signal][cost.name] for fold in folds]
+            returns = [row["return_pct"] for row in rows]
+            final_ratio = prod(1 + change / 100 for change in returns)
+            summary[signal][cost.name] = {
+                "compound_return_pct": (final_ratio - 1) * 100,
+                "cagr_pct": (final_ratio ** (365 / days) - 1) * 100,
+                "positive_folds": sum(change > 0 for change in returns),
+                "beats_bilateral_folds": sum(
+                    change > fold["results"][BASELINE.signal][cost.name]["return_pct"] + 1e-10
+                    for change, fold in zip(returns, folds)),
+                "beats_long_only_folds": sum(
+                    change > fold["results"][LONG_ONLY.signal][cost.name]["return_pct"] + 1e-10
+                    for change, fold in zip(returns, folds)),
+                "worst_fold_return_pct": min(returns),
+                "worst_fold_drawdown_pct": max(row["max_drawdown_pct"] for row in rows),
+                "trades": sum(row["trades"] for row in rows),
+            }
+    return summary
 
 
 def retry(task):
@@ -195,7 +255,9 @@ def direction_totals(trades):
 
 
 def baseline_attribution(trades, start, end, split_latest):
-    totals = {"total": direction_totals(trades)}
+    totals = {"total": direction_totals(trades),
+              "known_four_trades": [trade for trade in trades
+                                    if trade["side"] == -1 and trade["date"] in FOUR_DATES]}
     if split_latest:
         midpoint = (pd.Timestamp(start) + pd.DateOffset(years=1)).date().isoformat()
         totals["subperiods"] = {
@@ -212,12 +274,11 @@ def evaluate(market, candidate, windows, windows_to_run):
         scenarios = {}
         for name in windows_to_run:
             start, end = windows[name]
-            left = market.dates.searchsorted(pd.Timestamp(start, tz="UTC"))
-            right = market.dates.searchsorted(pd.Timestamp(end, tz="UTC"))
+            span = window_slice(market, (start, end))
             scenarios[name] = {}
             for costs in COSTS:
                 trades = [] if candidate == BASELINE else None
-                result = replay(market, candidate, slice(left, right), costs, trades)
+                result = replay(market, candidate, span, costs, trades)
                 if trades is not None:
                     result["attribution"] = baseline_attribution(
                         trades, start, end, split_latest=name == "validation_2")
@@ -256,107 +317,128 @@ def gate(scenarios):
 
 
 def research(market, coverage, source, windows):
-    initial = queue()
+    candidates = queue()
+    all_candidates = candidates + [OMIT_FOUR]
+    plan = rolling_plan(windows["full"])
+    if len(all_candidates) > MAX_EXPERIMENTS or len(plan) != 8:
+        raise RuntimeError("experiment budget exceeded")
     with ProcessPoolExecutor(max_workers=WORKERS) as pool:
-        early = run_wave(pool, market, initial, windows, ("development",))
-        followup = feedback(early)
-        if len(initial) + len(followup) > MAX_EXPERIMENTS:
-            raise RuntimeError("experiment budget exceeded")
-        early.extend(run_wave(pool, market, followup, windows, ("development",)))
-        validation = dict(run_wave(pool, market, initial + followup, windows,
-                                   ("validation_1", "validation_2", "full")))
+        results = dict(run_wave(pool, market, all_candidates, windows, tuple(windows)))
+        tasks = [pool.submit(replay_fold, market, all_candidates, train, test) for train, test in plan]
+        folds = [task.result() for task in tasks]
 
     rows = []
-    for candidate, scenarios in early:
-        scenarios.update(validation[candidate])
+    for candidate in candidates:
+        scenarios = results[candidate]
         failures = gate(scenarios)
         experiment_id = digest({"source": source, "config": asdict(candidate),
                                 "market": coverage["normalized_ohlc_sha256"]})
         rows.append({"id": experiment_id, "config": asdict(candidate),
-                     "wave": "initial" if candidate in initial else "feedback",
                      "eligible": not failures, "failed_gates": failures, "scenarios": scenarios})
+    regular_count = len(candidates) * len(windows) * len(COSTS)
+    fold_count = len(plan) * (len(THRESHOLDS) + len(all_candidates) * len(COSTS))
     return {
-        "schema": 3, "strategy_revision": 3, "status": "complete", "source_id": source, "coverage": coverage,
-        "windows_utc_end_exclusive": windows, "costs": [asdict(cost) for cost in COSTS],
+        "schema": 4, "strategy_revision": 4, "status": "complete", "source_id": source,
+        "coverage": coverage, "windows_utc_end_exclusive": windows,
+        "costs": [asdict(cost) for cost in COSTS],
         "gates": {"cagr_pct_min": CAGR_GATE, "drawdown_pct_max": DRAWDOWN_GATE,
                   "sharpe_min": SHARPE_GATE, "trades_min": MIN_TRADES},
-        "initial_count": len(initial), "feedback_count": len(followup),
+        "initial_count": len(candidates), "feedback_count": 0,
         "eligible_count": sum(row["eligible"] for row in rows),
-        "scenario_count": len(rows) * len(windows) * len(COSTS), "experiments": rows,
+        "scenario_count": regular_count, "experiments": rows,
+        "total_replays": regular_count + len(windows) * len(COSTS) + fold_count,
+        "rolling": {"folds": folds, "summary": rolling_summary(folds)},
+        "four_trade_diagnostic": {"dates_utc": FOUR_DATES, "scenarios": results[OMIT_FOUR]},
         "generated_utc": pd.Timestamp.now(tz="UTC").isoformat(),
     }
 
 
-def attribution_markdown(report):
-    baseline = next(row["scenarios"] for row in report["experiments"]
-                    if row["config"] == asdict(BASELINE))
+def label(signal):
+    names = {BASELINE.signal: "原版双向", LONG_ONLY.signal: "纯多",
+             OMIT_FOUR.signal: "事后仅删四笔", ADAPTIVE: "训练段选阈值"}
+    return f"{THRESHOLD_SIGNALS[signal]:.2f} ATR" if signal in THRESHOLD_SIGNALS else names[signal]
+
+
+def four_trade_markdown(report, experiments):
+    full_baseline = experiments[BASELINE.signal]["scenarios"]["full"]["stress"]
     lines = [
-        "", "## 原版 20 日突破的多空归因", "",
-        "各成本档分别定仓。毛损益按各情景已模拟的数量和未加滑点的参考价计算，费用从对应毛损益扣除。"
-        "分段净损益是对应回放账户内的贡献。最近两年内的年度切片共享净值路径。", "",
-        "| 窗口（UTC，终点不含） | 成本 | 方向 | 笔数 | 毛损益 USDT | 模型成本 USDT | 净损益 USDT |",
-        "|---|---|---|---:|---:|---:|---:|",
+        "## 只剔除已知四笔亏损的反事实", "",
+        "该回放只在固定日期跳过原版空头，随后按账户净值重算仓位。"
+        "这项诊断使用事后已知日期，排除在候选、选参和达标计数之外。", "",
+        "| UTC 成交日 | 连续六年原版账户双倍成本下净损益 USDT |",
+        "|---|---:|",
     ]
-    for window, models in baseline.items():
-        for cost, result in models.items():
-            start, end = report["windows_utc_end_exclusive"][window]
-            attribution = result["attribution"]
-            sections = {f"{start} / {end}": attribution["total"], **attribution.get("subperiods", {})}
-            for label, sides in sections.items():
-                for direction, row in sides.items():
-                    side = "多" if direction == "long" else "空"
-                    lines.append(
-                        f"| {label} | {cost} | {side} | {row['trades']} | "
-                        f"{row['gross_pnl_usdt']:.2f} | {row['modeled_cost_usdt']:.2f} | "
-                        f"{row['net_pnl_usdt']:.2f} |"
-                    )
+    for trade in full_baseline["attribution"]["known_four_trades"]:
+        lines.append(f"| {trade['date']} | {trade['net_pnl_usdt']:.2f} |")
+    lines.extend([
+        "", "| 双倍成本窗口 | 原版累计收益 | 仅删四笔累计收益 | 0.25 ATR 累计收益 | 过滤相对仅删四笔 |",
+        "|---|---:|---:|---:|---:|",
+    ])
+    for title, window in (("连续六年", "full"), ("最新两年", "validation_2")):
+        base = experiments[BASELINE.signal]["scenarios"][window]["stress"]["return_pct"]
+        only_four = report["four_trade_diagnostic"]["scenarios"][window]["stress"]["return_pct"]
+        filter_25 = experiments[FIXED_FILTER]["scenarios"][window]["stress"]["return_pct"]
+        lines.append(f"| {title} | {base:.2f}% | {only_four:.2f}% | {filter_25:.2f}% | "
+                     f"{filter_25 - only_four:+.2f} 个百分点 |")
+    return lines
+
+
+def rolling_markdown(rolling):
+    lines = [
+        "## 滚动历史留出与阈值敏感性", "",
+        "每折取前 24 个月作训练，接着留出 6 个月测试，步长 6 个月。"
+        "选参对照在训练段至少交易 20 笔的阈值中选择双倍成本夏普最高者，同分取较低阈值；"
+        "若没有合格阈值则用原版。固定阈值及双向、纯多对照不变。训练和留出时段依次推进，测试折互不重叠。"
+        "四年汇总复合各测试折收益，最大回撤列为各折中的最大值。", "",
+        "| 策略 | 基础成本年化 | 双倍成本年化 | 压力盈利折 | 压力跑赢原版折 | 压力跑赢纯多折 | 压力最差折收益 | 压力最大折内回撤 |",
+        "|---|---:|---:|---:|---:|---:|---:|---:|",
+    ]
+    for signal, costs in rolling["summary"].items():
+        row = costs["stress"]
+        lines.append(
+            f"| {label(signal)} | {costs['base']['cagr_pct']:.2f}% | {row['cagr_pct']:.2f}% | "
+            f"{row['positive_folds']}/8 | {row['beats_bilateral_folds']}/8 | "
+            f"{row['beats_long_only_folds']}/8 | {row['worst_fold_return_pct']:.2f}% | "
+            f"{row['worst_fold_drawdown_pct']:.2f}% |"
+        )
+    lines.extend([
+        "", "### 双倍成本下逐折累计收益", "",
+        "| 测试窗口（UTC，终点不含） | 原版双向 | 纯多 | 0.25 ATR | 事后仅删四笔 | 训练段选阈值及测试收益 |",
+        "|---|---:|---:|---:|---:|---|",
+    ])
+    for fold in rolling["folds"]:
+        results = fold["results"]
+        cells = [f"{results[signal]['stress']['return_pct']:.2f}%"
+                 for signal in (BASELINE.signal, LONG_ONLY.signal, FIXED_FILTER, OMIT_FOUR.signal)]
+        chosen = f"{label(fold['selected'])} · {results[ADAPTIVE]['stress']['return_pct']:.2f}%"
+        lines.append("| " + " | ".join([" / ".join(fold["test"]), *cells, chosen]) + " |")
     return lines
 
 
 def markdown(report):
     coverage = report["coverage"]
-    windows = report["windows_utc_end_exclusive"]
-    start, split_1 = windows["development"]
-    split_2, end = windows["validation_2"]
+    start, end = report["windows_utc_end_exclusive"]["full"]
+    experiments = {row["config"]["signal"]: row for row in report["experiments"]}
     lines = [
-        "# Quant V12 第三轮策略滚动研究报告", "",
-        f"生成时间（UTC）{report['generated_utc']}。数据为 {SYMBOL} 永续合约 "
-        f"{coverage['candles_including_warmup']} 根连续日线（含预热），归档下载校验 SHA-256。", "",
-        f"初始实验 {report['initial_count']} 组，反馈实验 {report['feedback_count']} 组，"
-        f"共回放 {report['scenario_count']} 个情景，全部门槛通过 {report['eligible_count']} 组。", "",
-        "筛选要求每个窗口、两档成本均达到年化复合收益 ≥50%、日收盘最大回撤和"
-        "模型内盘中回撤上界均 ≤20%、夏普 ≥1.5、至少交易 20 笔。夏普以零无风险利率和 365 天年化。", "",
-        f"本轮六年窗口为 {start} 至 {end}（UTC，终点不含）。反馈只用 {start} 至 {split_1} "
-        f"开发段的压力夏普。后续分别在 {split_1} 至 {split_2}、{split_2} 至 {end} 两段独立重置净值，"
-        "并另跑连续六年。前两轮归因影响了本轮的策略设计，重叠历史窗口只用于探索。", "",
-        "第三轮保留原版双向 20 日突破，以及纯多、纯空对照。过滤候选只调整空头，"
-        "分别要求 SMA100 较 20 日前下降、收盘价低于突破线至少 0.25 倍上一日 ATR，或同时满足两项。"
-        "确认使用产生突破信号的当日收盘数据，隔日开盘执行，被过滤的信号不延期补单。"
-        "只有过滤方案参与开发段反馈选参。调整依据见 [第三轮研究记录](../quant-v12-round-03.md)。", "",
-        "| 信号 | 止损 ATR | 目标 R | 批次 | 六年基础笔数 | 毛损益 USDT | 模型成本 USDT | 基础 CAGR | 基础日回撤 | 压力 CAGR | 压力夏普 | 全部通过 |",
-        "|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---|",
+        "# Quant V12 第四轮稳健性研究报告", "",
+        f"生成时间（UTC）{report['generated_utc']}。BTCUSDT 永续合约归档，"
+        f"六年研究窗口 {start} 至 {end}（终点不含），共 {coverage['candles_including_warmup']} 根日线（含预热）。", "",
+        f"{report['initial_count']} 个候选及对照接受原有门槛筛选，形成 {report['scenario_count']} 个常规情景。"
+        f"含滚动训练、测试和反事实共执行 {report['total_replays']} 次回放，达标 {report['eligible_count']} 组。", "",
+        "固定比较原版双向、纯多，以及 0.10 至 0.50 ATR 共八个仅限空头的突破幅度阈值。"
+        "所有组采用同一 1 ATR 止损和 2R 目标。筛选沿用每个常规窗口两档成本下"
+        "年化 ≥50%、日回撤及模型盘中回撤上界 ≤20%、夏普 ≥1.5、至少 20 笔。", "",
+        "留出数据不进入当折选参，但参与过前几轮研究。历史证据仅供探索，"
+        "新归档到来前无法验证真正未见行情。方案与本轮解读见 [第四轮研究记录](../quant-v12-round-04.md)。", "",
     ]
-    for row in report["experiments"]:
-        config = row["config"]
-        base = row["scenarios"]["full"]["base"]
-        stress = row["scenarios"]["full"]["stress"]
-        sharpe = "—" if stress["sharpe"] is None else f"{stress['sharpe']:.3f}"
-        lines.append(
-            f"| {config['signal']} | {config['stop_atr']} | {config['reward_risk']} | {row['wave']} | "
-            f"{base['trades']} | {base['gross_pnl_usdt']:.2f} | {base['modeled_cost_usdt']:.2f} | "
-            f"{base['cagr_pct']:.2f}% | {base['max_drawdown_pct']:.2f}% | {stress['cagr_pct']:.2f}% | "
-            f"{sharpe} | {'是' if row['eligible'] else '否'} |"
-        )
-    lines.extend(attribution_markdown(report))
+    lines.extend(four_trade_markdown(report, experiments))
+    lines.append("")
+    lines.extend(rolling_markdown(report["rolling"]))
     lines.extend([
-        "", "信号按上一日收盘计算，下一日开盘模拟成交，每日收盘前平仓。逐仓单持仓，"
-        "保证金 ≤净值 10%，杠杆 ≤10 倍，合计名义敞口 ≤净值 100%，计划单笔损失含模型成本 ≤净值 1%。"
-        "同一根日线同时触及止损和止盈时按止损处理。", "",
-        "基础档单边手续费 5 bp、滑点 2 bp，每笔固定资金成本 3 bp，压力档全部翻倍。"
-        "毛损益按同一笔已模拟成交的数量及未加滑点的价格差复算，减去模型成本后等于账户净损益。"
-        "固定资金成本为情景假设。日线止损成交、盘中顺序和强平机制属于模型近似，实际跳价和滑点会改变损失。", "",
-        "完整分期指标、风控峰值、数据覆盖与每个未通过的筛选项见 [latest.json](latest.json)。"
-        "所有指标仅供研究，历史回测无法保证未来收益。", "",
+        "", "所有组仅做日内历史模拟。保证金 ≤净值 10%，杠杆 ≤10 倍，合计名义敞口 ≤100%，"
+        "计划单笔损失含模型成本 ≤净值 1%。同日触及止损和止盈时按止损处理。"
+        "基准单边手续费 5 bp、滑点 2 bp，每笔固定资金成本 3 bp，压力档全部翻倍。",
+        "", "分项指标、训练得分、成本档、各折结果及四笔交易明细见 [latest.json](latest.json)。", "",
     ])
     return "\n".join(lines)
 
@@ -380,7 +462,7 @@ def main():
 
     market, coverage = load_market(Path(".v12-verified-archive"), windows["full"])
     report = research(market, coverage, source, windows)
-    content = serialized(report)
+    content = json.dumps(report, sort_keys=True, allow_nan=False, indent=1) + "\n"
     if len(content.encode("utf-8")) > REPORT_MAX_BYTES:
         raise RuntimeError("report exceeds publication budget")
     args.output.mkdir(parents=True, exist_ok=True)

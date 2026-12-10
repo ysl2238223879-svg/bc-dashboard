@@ -6,7 +6,8 @@ import numpy as np
 import pandas as pd
 
 from research.quant_v12 import (
-    candle_id, feedback, already_complete, next_open_signal, queue, retry, short_filter, unique, windows_for,
+    BASELINE, candle_id, already_complete, omit_four_shorts, next_open_signal, queue, retry,
+    rolling_plan, select_threshold, short_filter, unique, windows_for,
 )
 from research.quant_v12_sim import Candidate, COSTS, Market, metrics, replay, size_trade
 
@@ -79,15 +80,32 @@ class QueueTests(unittest.TestCase):
         candles = pd.DataFrame({"o": [100.], "h": [101.], "l": [99.], "c": [100.]})
         expected = sha256(b",o,h,l,c\n0,100,101,99,100\n").hexdigest()
         self.assertEqual(candle_id(candles), expected)
-    def test_duplicate_candidates_do_not_reenter_followup(self):
+    def test_fixed_queue_has_unique_thresholds_and_controls(self):
         first = queue()
+        self.assertEqual(len(first), 10)
         self.assertEqual(unique(first + first), first)
-        score = {"development": {"base": {"sharpe": 1., "trades": 41},
-                                 "stress": {"sharpe": .8, "trades": 41}}}
-        second = feedback([(candidate, score) for candidate in first])
-        self.assertTrue(second)
-        self.assertLessEqual(len(second), 4)
-        self.assertFalse(set(first) & set(second))
+        self.assertIn(BASELINE, first)
+
+    def test_rolling_plan_has_eight_sequential_unseen_to_training_blocks(self):
+        plan = rolling_plan(windows_for(date(2026, 12, 10))["full"])
+        self.assertEqual(len(plan), 8)
+        self.assertEqual(plan[0], (("2020-12-01", "2022-12-01"), ("2022-12-01", "2023-06-01")))
+        self.assertEqual(plan[-1][1], ("2026-06-01", "2026-12-01"))
+        for training, test in plan:
+            self.assertEqual(training[1], test[0])
+        self.assertEqual([test[1] for _, test in plan[:-1]], [test[0] for _, test in plan[1:]])
+
+    def test_selection_uses_training_sharpe_and_minimum_count(self):
+        training = {"a": {"trades": 19, "sharpe": 9.},
+                    "b": {"trades": 20, "sharpe": .9},
+                    "c": {"trades": 22, "sharpe": .9}}
+        self.assertEqual(select_threshold(training), "b")
+        self.assertEqual(select_threshold({}), BASELINE.signal)
+
+    def test_four_date_counterfactual_never_removes_long_events(self):
+        dates = pd.to_datetime(["2025-08-26", "2025-08-30", "2025-08-31"], utc=True)
+        baseline = pd.Series([-1, 1, -1], index=dates)
+        self.assertEqual(omit_four_shorts(baseline).tolist(), [0, 1, -1])
 
     def test_transient_timeout_gets_only_one_retry(self):
         calls = []
