@@ -1,0 +1,3197 @@
+{
+  "costs": [
+    {
+      "daily_funding_charge": 0.0003,
+      "fee": 0.0005,
+      "name": "base",
+      "slippage": 0.0002
+    },
+    {
+      "daily_funding_charge": 0.0006,
+      "fee": 0.001,
+      "name": "stress",
+      "slippage": 0.0004
+    }
+  ],
+  "coverage": {
+    "archive_files": [
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2020-08.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2020-09.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2020-10.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2020-11.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2020-12.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2021-01.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2021-02.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2021-03.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2021-04.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2021-05.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2021-06.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2021-07.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2021-08.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2021-09.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2021-10.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2021-11.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2021-12.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2022-01.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2022-02.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2022-03.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2022-04.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2022-05.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2022-06.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2022-07.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2022-08.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2022-09.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2022-10.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2022-11.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2022-12.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2023-01.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2023-02.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2023-03.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2023-04.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2023-05.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2023-06.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2023-07.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2023-08.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2023-09.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2023-10.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2023-11.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2023-12.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-01.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-02.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-03.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-04.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-05.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-06.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-07.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-08.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-09.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-10.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-11.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2024-12.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-01.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-02.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-03.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-04.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-05.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-06.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-07.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-08.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-09.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-10.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-11.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2025-12.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2026-01.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2026-02.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2026-03.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2026-04.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2026-05.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2026-06.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2026-07.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2026-08.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2026-09.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2026-10.zip"
+      },
+      {
+        "ok": true,
+        "path": "monthly/klines/BTCUSDT/1d/BTCUSDT-1d-2026-11.zip"
+      }
+    ],
+    "candles_including_warmup": 2311,
+    "daily_fallback_count": 0,
+    "end_exclusive": "2026-12-01T00:00:00+00:00",
+    "normalized_ohlc_sha256": "6459f4e20b65c275fb6dd58b86b07703fe3ab7650272046747cbc5b2777a42fc",
+    "source": "https://data.binance.vision/data/futures/um/",
+    "symbol": "BTCUSDT",
+    "warmup_start": "2020-08-03T00:00:00+00:00"
+  },
+  "eligible_count": 0,
+  "experiments": [
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 1.5,
+        "signal": "sma100",
+        "stop_atr": 1.0
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/drawdown",
+        "development/stress/intraday_drawdown",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/drawdown",
+        "validation_1/base/intraday_drawdown",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/drawdown",
+        "validation_1/stress/intraday_drawdown",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/drawdown",
+        "validation_2/base/intraday_drawdown",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/drawdown",
+        "validation_2/stress/intraday_drawdown",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/drawdown",
+        "full/base/intraday_drawdown",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/drawdown",
+        "full/stress/intraday_drawdown",
+        "full/stress/sharpe"
+      ],
+      "id": "79d3cd2a80fa2dc0b492852000999d1e7ab443181a82aa4aa78ee99260c64f6a",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -1.4610924503075884,
+            "days": 730,
+            "final_equity": 970.9916301086827,
+            "intraday_drawdown_upper_pct": 14.169998377040882,
+            "max_drawdown_pct": 12.896736850391422,
+            "max_gross_pct": 33.230245807368185,
+            "max_margin_pct": 3.180152946320485,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -2.9008369891317276,
+            "sharpe": -0.059846548300290556,
+            "stops": 97,
+            "targets": 43,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -11.65609315794718,
+            "days": 730,
+            "final_equity": 780.4645876117306,
+            "intraday_drawdown_upper_pct": 28.84233679173126,
+            "max_drawdown_pct": 27.92258656901041,
+            "max_gross_pct": 31.562057946085897,
+            "max_margin_pct": 3.0211104236596595,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -21.953541238826936,
+            "sharpe": -0.9880565128124549,
+            "stops": 97,
+            "targets": 43,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -8.667018247449565,
+            "days": 2191,
+            "final_equity": 580.3071858447979,
+            "intraday_drawdown_upper_pct": 50.500381638062855,
+            "max_drawdown_pct": 49.651611267952056,
+            "max_gross_pct": 53.26048340958165,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -41.96928141552021,
+            "sharpe": -0.721450530164709,
+            "stops": 273,
+            "targets": 125,
+            "trades": 2191,
+            "worst_loss_pct": 1.0000000000000002
+          },
+          "stress": {
+            "cagr_pct": -20.90589103788425,
+            "days": 2191,
+            "final_equity": 244.67284391729055,
+            "intraday_drawdown_upper_pct": 78.53216929367733,
+            "max_drawdown_pct": 78.15886644272753,
+            "max_gross_pct": 48.92040844781384,
+            "max_margin_pct": 4.805570470523151,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -75.53271560827095,
+            "sharpe": -2.0439829547179356,
+            "stops": 273,
+            "targets": 125,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -11.23024087036255,
+            "days": 731,
+            "final_equity": 787.7498756626424,
+            "intraday_drawdown_upper_pct": 28.499401403035552,
+            "max_drawdown_pct": 27.85208171170529,
+            "max_gross_pct": 53.26048340958165,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -21.225012433735767,
+            "sharpe": -0.9723750305397899,
+            "stops": 96,
+            "targets": 46,
+            "trades": 731,
+            "worst_loss_pct": 1.0000000000000002
+          },
+          "stress": {
+            "cagr_pct": -24.120526984008038,
+            "days": 731,
+            "final_equity": 575.3341929314629,
+            "intraday_drawdown_upper_pct": 45.741083414861215,
+            "max_drawdown_pct": 45.38685779570544,
+            "max_gross_pct": 48.92040844781384,
+            "max_margin_pct": 4.805570470523151,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -42.466580706853705,
+            "sharpe": -2.4432329331771236,
+            "stops": 96,
+            "targets": 46,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": -12.898214163493272,
+            "days": 730,
+            "final_equity": 758.6721095908684,
+            "intraday_drawdown_upper_pct": 29.790109188577695,
+            "max_drawdown_pct": 28.765940649552423,
+            "max_gross_pct": 50.391727662368126,
+            "max_margin_pct": 4.90103584131603,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -24.13278904091316,
+            "sharpe": -1.1878129191464486,
+            "stops": 80,
+            "targets": 36,
+            "trades": 730,
+            "worst_loss_pct": 1.0000000000000002
+          },
+          "stress": {
+            "cagr_pct": -26.183033997718407,
+            "days": 730,
+            "final_equity": 544.8944469781997,
+            "intraday_drawdown_upper_pct": 48.744746100121276,
+            "max_drawdown_pct": 47.765291262028,
+            "max_gross_pct": 46.579897749020624,
+            "max_margin_pct": 4.531207953467535,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -45.51055530218003,
+            "sharpe": -2.8165895112556596,
+            "stops": 80,
+            "targets": 36,
+            "trades": 730,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        }
+      },
+      "wave": "initial"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 2.5,
+        "signal": "sma100",
+        "stop_atr": 1.0
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/drawdown",
+        "development/stress/intraday_drawdown",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/drawdown",
+        "validation_1/base/intraday_drawdown",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/drawdown",
+        "validation_1/stress/intraday_drawdown",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/drawdown",
+        "validation_2/base/intraday_drawdown",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/drawdown",
+        "validation_2/stress/intraday_drawdown",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/drawdown",
+        "full/base/intraday_drawdown",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/drawdown",
+        "full/stress/intraday_drawdown",
+        "full/stress/sharpe"
+      ],
+      "id": "4f1778881c230595a6711beebd2b21a93bfa43fc93327481ecf3e31c5353e2b0",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": 1.69608058036268,
+            "days": 730,
+            "final_equity": 1034.209280540762,
+            "intraday_drawdown_upper_pct": 12.82422039642218,
+            "max_drawdown_pct": 11.618083922542322,
+            "max_gross_pct": 34.18696272620097,
+            "max_margin_pct": 3.180152946320485,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": 3.420928054076189,
+            "sharpe": 0.19376545617070423,
+            "stops": 97,
+            "targets": 13,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -8.915881225781263,
+            "days": 730,
+            "final_equity": 829.6316692875987,
+            "intraday_drawdown_upper_pct": 26.604307945924255,
+            "max_drawdown_pct": 25.83505702781661,
+            "max_gross_pct": 32.470746825645904,
+            "max_margin_pct": 3.02111042365966,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -17.03683307124013,
+            "sharpe": -0.6744087978343516,
+            "stops": 97,
+            "targets": 13,
+            "trades": 730,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -5.974502150672589,
+            "days": 2191,
+            "final_equity": 690.8767061372101,
+            "intraday_drawdown_upper_pct": 43.046570310738566,
+            "max_drawdown_pct": 42.0586324732125,
+            "max_gross_pct": 53.26048340958165,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -30.91232938627899,
+            "sharpe": -0.43584360482655604,
+            "stops": 273,
+            "targets": 35,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -18.689271419845976,
+            "days": 2191,
+            "final_equity": 288.8290987201538,
+            "intraday_drawdown_upper_pct": 74.8978859562344,
+            "max_drawdown_pct": 74.52302313217179,
+            "max_gross_pct": 48.92040844781385,
+            "max_margin_pct": 4.8055704705231514,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -71.11709012798461,
+            "sharpe": -1.6820226471951047,
+            "stops": 273,
+            "targets": 35,
+            "trades": 2191,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -7.087058377486755,
+            "days": 731,
+            "final_equity": 863.1076335978536,
+            "intraday_drawdown_upper_pct": 25.526225803539926,
+            "max_drawdown_pct": 24.851988923415426,
+            "max_gross_pct": 53.26048340958165,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -13.689236640214641,
+            "sharpe": -0.5249934810165299,
+            "stops": 96,
+            "targets": 15,
+            "trades": 731,
+            "worst_loss_pct": 1.0000000000000002
+          },
+          "stress": {
+            "cagr_pct": -20.76759317922735,
+            "days": 731,
+            "final_equity": 627.3771812567471,
+            "intraday_drawdown_upper_pct": 41.58722625875411,
+            "max_drawdown_pct": 41.12782270323173,
+            "max_gross_pct": 48.920408447813834,
+            "max_margin_pct": 4.805570470523151,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -37.26228187432529,
+            "sharpe": -1.8896524504586536,
+            "stops": 96,
+            "targets": 15,
+            "trades": 731,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": -12.024127852074706,
+            "days": 730,
+            "final_equity": 773.9754080188098,
+            "intraday_drawdown_upper_pct": 28.345224922782563,
+            "max_drawdown_pct": 27.13356519110144,
+            "max_gross_pct": 51.31917390294687,
+            "max_margin_pct": 4.90103584131603,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -22.602459198119018,
+            "sharpe": -1.0535289844772504,
+            "stops": 80,
+            "targets": 7,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -25.507345175793773,
+            "days": 730,
+            "final_equity": 554.9155622758336,
+            "intraday_drawdown_upper_pct": 47.78080530553716,
+            "max_drawdown_pct": 46.66644478179182,
+            "max_gross_pct": 47.43718828177076,
+            "max_margin_pct": 4.531207953467536,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -44.50844377241664,
+            "sharpe": -2.630000999954317,
+            "stops": 80,
+            "targets": 7,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        }
+      },
+      "wave": "initial"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 1.5,
+        "signal": "sma100",
+        "stop_atr": 1.5
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/drawdown",
+        "development/stress/intraday_drawdown",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/drawdown",
+        "validation_1/base/intraday_drawdown",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/drawdown",
+        "validation_1/stress/intraday_drawdown",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/intraday_drawdown",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/drawdown",
+        "validation_2/stress/intraday_drawdown",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/drawdown",
+        "full/base/intraday_drawdown",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/drawdown",
+        "full/stress/intraday_drawdown",
+        "full/stress/sharpe"
+      ],
+      "id": "fbdf8e07f4cf090fd2c1109920db895108444c5cc9aa0f756064f020e5c5c952",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -2.1968939928030062,
+            "days": 730,
+            "final_equity": 956.5447544655012,
+            "intraday_drawdown_upper_pct": 14.11217136914269,
+            "max_drawdown_pct": 13.027854459663635,
+            "max_gross_pct": 23.04288825661547,
+            "max_margin_pct": 2.1586065843909994,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -4.345524553449875,
+            "sharpe": -0.13638430380986147,
+            "stops": 82,
+            "targets": 35,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -11.298152464025957,
+            "days": 730,
+            "final_equity": 786.8017756295185,
+            "intraday_drawdown_upper_pct": 27.950849436044777,
+            "max_drawdown_pct": 27.086351756167517,
+            "max_gross_pct": 22.249661707578216,
+            "max_margin_pct": 2.084715659772609,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -21.319822437048153,
+            "sharpe": -1.0179206175248763,
+            "stops": 82,
+            "targets": 35,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -5.662932168511137,
+            "days": 2191,
+            "final_equity": 704.7334365166458,
+            "intraday_drawdown_upper_pct": 38.20549841834864,
+            "max_drawdown_pct": 37.277742641743,
+            "max_gross_pct": 36.897180287985606,
+            "max_margin_pct": 3.594166432526443,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -29.52665634833541,
+            "sharpe": -0.5557793413579879,
+            "stops": 158,
+            "targets": 64,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -15.509429627999294,
+            "days": 2191,
+            "final_equity": 363.6209743136206,
+            "intraday_drawdown_upper_pct": 67.4114047469624,
+            "max_drawdown_pct": 66.9554994446436,
+            "max_gross_pct": 34.77083958473353,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -63.63790256863794,
+            "sharpe": -1.7530559677186153,
+            "stops": 158,
+            "targets": 64,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -6.0949741498414145,
+            "days": 731,
+            "final_equity": 881.6634720724835,
+            "intraday_drawdown_upper_pct": 20.82738361537022,
+            "max_drawdown_pct": 20.34227193210063,
+            "max_gross_pct": 36.897180287985606,
+            "max_margin_pct": 3.5941664325264426,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -11.833652792751648,
+            "sharpe": -0.6576985054939171,
+            "stops": 46,
+            "targets": 18,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -16.187692297145063,
+            "days": 731,
+            "final_equity": 702.110522606757,
+            "intraday_drawdown_upper_pct": 33.08043199748756,
+            "max_drawdown_pct": 32.808928127022405,
+            "max_gross_pct": 34.77083958473353,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -29.7889477393243,
+            "sharpe": -1.9939170330475595,
+            "stops": 46,
+            "targets": 18,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": -8.586914639217769,
+            "days": 730,
+            "final_equity": 835.6352175177659,
+            "intraday_drawdown_upper_pct": 20.956436129697874,
+            "max_drawdown_pct": 19.735294362626178,
+            "max_gross_pct": 35.02094390197285,
+            "max_margin_pct": 3.3597167944277198,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -16.43647824822341,
+            "sharpe": -1.0486773029339067,
+            "stops": 30,
+            "targets": 11,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -18.868583888452296,
+            "days": 730,
+            "final_equity": 658.2306680265103,
+            "intraday_drawdown_upper_pct": 37.05118079559472,
+            "max_drawdown_pct": 36.14903857195333,
+            "max_gross_pct": 33.16760110811265,
+            "max_margin_pct": 3.182553533640279,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -34.176933197348966,
+            "sharpe": -2.5878253066887367,
+            "stops": 30,
+            "targets": 11,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        }
+      },
+      "wave": "initial"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 2.5,
+        "signal": "sma100",
+        "stop_atr": 1.5
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/drawdown",
+        "development/stress/intraday_drawdown",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/drawdown",
+        "validation_1/stress/intraday_drawdown",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/intraday_drawdown",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/drawdown",
+        "validation_2/stress/intraday_drawdown",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/drawdown",
+        "full/base/intraday_drawdown",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/drawdown",
+        "full/stress/intraday_drawdown",
+        "full/stress/sharpe"
+      ],
+      "id": "bf30fd1133af2cfa8fc78959585c177f64026c2a29f13288a197254bd31974f1",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -0.29046433687592854,
+            "days": 730,
+            "final_equity": 994.1991502155811,
+            "intraday_drawdown_upper_pct": 14.419412877788396,
+            "max_drawdown_pct": 13.020609875970923,
+            "max_gross_pct": 24.01698076501832,
+            "max_margin_pct": 2.1586065843909994,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -0.580084978441886,
+            "sharpe": 0.035894044603325403,
+            "stops": 82,
+            "targets": 9,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -9.61701054592936,
+            "days": 730,
+            "final_equity": 816.9084782654644,
+            "intraday_drawdown_upper_pct": 26.30826853656775,
+            "max_drawdown_pct": 25.604047870460413,
+            "max_gross_pct": 23.19022213309812,
+            "max_margin_pct": 2.084715659772609,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -18.30915217345356,
+            "sharpe": -0.8032717829278481,
+            "stops": 82,
+            "targets": 9,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -4.498628314371889,
+            "days": 2191,
+            "final_equity": 758.5826198204339,
+            "intraday_drawdown_upper_pct": 35.00820552351955,
+            "max_drawdown_pct": 33.79010323992237,
+            "max_gross_pct": 36.8971802879856,
+            "max_margin_pct": 3.5941664325264426,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -24.141738017956605,
+            "sharpe": -0.40889994661446866,
+            "stops": 158,
+            "targets": 12,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -14.498874326686472,
+            "days": 2191,
+            "final_equity": 390.5212012415951,
+            "intraday_drawdown_upper_pct": 64.88005473701446,
+            "max_drawdown_pct": 64.47468284231232,
+            "max_gross_pct": 34.77083958473352,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -60.94787987584049,
+            "sharpe": -1.5612754871351746,
+            "stops": 158,
+            "targets": 12,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -4.782868101942228,
+            "days": 731,
+            "final_equity": 906.508491266788,
+            "intraday_drawdown_upper_pct": 19.661584245731856,
+            "max_drawdown_pct": 19.16932939958116,
+            "max_gross_pct": 36.897180287985606,
+            "max_margin_pct": 3.5941664325264426,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -9.3491508733212,
+            "sharpe": -0.47848845794053774,
+            "stops": 46,
+            "targets": 3,
+            "trades": 731,
+            "worst_loss_pct": 1.0000000000000002
+          },
+          "stress": {
+            "cagr_pct": -15.059380634007146,
+            "days": 731,
+            "final_equity": 721.16832345325,
+            "intraday_drawdown_upper_pct": 32.25296821839275,
+            "max_drawdown_pct": 31.844868172955664,
+            "max_gross_pct": 34.77083958473353,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -27.883167654675,
+            "sharpe": -1.761454583221138,
+            "stops": 46,
+            "targets": 3,
+            "trades": 731,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": -8.255759009837604,
+            "days": 730,
+            "final_equity": 841.7005754860993,
+            "intraday_drawdown_upper_pct": 20.38270790485075,
+            "max_drawdown_pct": 19.152702626773166,
+            "max_gross_pct": 35.9746066004172,
+            "max_margin_pct": 3.3597167944277198,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -15.829942451390068,
+            "sharpe": -0.9923877178598784,
+            "stops": 30,
+            "targets": 0,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -18.58258952499634,
+            "days": 730,
+            "final_equity": 662.8794728455237,
+            "intraday_drawdown_upper_pct": 36.60659990885783,
+            "max_drawdown_pct": 35.698086236239035,
+            "max_gross_pct": 34.0707950386425,
+            "max_margin_pct": 3.1825535336402795,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -33.71205271544764,
+            "sharpe": -2.513267007265032,
+            "stops": 30,
+            "targets": 0,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        }
+      },
+      "wave": "initial"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 1.5,
+        "signal": "donchian55",
+        "stop_atr": 1.0
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/intraday_drawdown",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/drawdown",
+        "development/stress/intraday_drawdown",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/drawdown",
+        "validation_1/base/intraday_drawdown",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/drawdown",
+        "validation_1/stress/intraday_drawdown",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/drawdown",
+        "validation_2/base/intraday_drawdown",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/drawdown",
+        "validation_2/stress/intraday_drawdown",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/drawdown",
+        "full/base/intraday_drawdown",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/drawdown",
+        "full/stress/intraday_drawdown",
+        "full/stress/sharpe"
+      ],
+      "id": "f2337299fda0efbf9e757852665c0041a2c68e595ccc9a29864e7bacd2caddd3",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -5.000900076442882,
+            "days": 730,
+            "final_equity": 902.482898628599,
+            "intraday_drawdown_upper_pct": 20.634337358389455,
+            "max_drawdown_pct": 19.703173857268563,
+            "max_gross_pct": 32.708638926351185,
+            "max_margin_pct": 3.1746834702124214,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -9.751710137140101,
+            "sharpe": -0.36132745432798824,
+            "stops": 103,
+            "targets": 41,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -14.75500946894197,
+            "days": 730,
+            "final_equity": 726.6708410640174,
+            "intraday_drawdown_upper_pct": 34.24839891317247,
+            "max_drawdown_pct": 33.42597413112844,
+            "max_gross_pct": 31.029997790862073,
+            "max_margin_pct": 3.011152963708672,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -27.332915893598265,
+            "sharpe": -1.2944948709109922,
+            "stops": 103,
+            "targets": 41,
+            "trades": 730,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -12.318515406062957,
+            "days": 2191,
+            "final_equity": 454.245831380178,
+            "intraday_drawdown_upper_pct": 60.19170182872392,
+            "max_drawdown_pct": 59.74254556524872,
+            "max_gross_pct": 53.26048340958165,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -54.5754168619822,
+            "sharpe": -1.0792958031448814,
+            "stops": 295,
+            "targets": 112,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -23.926469915299343,
+            "days": 2191,
+            "final_equity": 193.67609934362218,
+            "intraday_drawdown_upper_pct": 82.64461879929613,
+            "max_drawdown_pct": 82.45073268622103,
+            "max_gross_pct": 48.920408447813834,
+            "max_margin_pct": 4.805570470523151,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -80.63239006563778,
+            "sharpe": -2.4066369935645473,
+            "stops": 295,
+            "targets": 112,
+            "trades": 2191,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -10.415684742509,
+            "days": 731,
+            "final_equity": 802.2931527323057,
+            "intraday_drawdown_upper_pct": 25.897208212593714,
+            "max_drawdown_pct": 25.28523391501123,
+            "max_gross_pct": 53.26048340958165,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -19.77068472676944,
+            "sharpe": -0.8984369205674569,
+            "stops": 98,
+            "targets": 43,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -23.40474174293885,
+            "days": 731,
+            "final_equity": 586.254939013288,
+            "intraday_drawdown_upper_pct": 44.711164008051654,
+            "max_drawdown_pct": 44.350214630617636,
+            "max_gross_pct": 48.92040844781384,
+            "max_margin_pct": 4.805570470523151,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -41.374506098671205,
+            "sharpe": -2.369198730838494,
+            "stops": 98,
+            "targets": 43,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": -20.793751890950773,
+            "days": 730,
+            "final_equity": 627.3629739512264,
+            "intraday_drawdown_upper_pct": 40.35118482680716,
+            "max_drawdown_pct": 39.829975263937776,
+            "max_gross_pct": 50.39172766236813,
+            "max_margin_pct": 4.901035841316031,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -37.26370260487736,
+            "sharpe": -2.067322427908504,
+            "stops": 94,
+            "targets": 28,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -32.57423372824493,
+            "days": 730,
+            "final_equity": 454.62339573333435,
+            "intraday_drawdown_upper_pct": 56.32493860088892,
+            "max_drawdown_pct": 55.76234148693854,
+            "max_gross_pct": 46.579897749020624,
+            "max_margin_pct": 4.531207953467536,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -54.53766042666657,
+            "sharpe": -3.7136770350679487,
+            "stops": 94,
+            "targets": 28,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        }
+      },
+      "wave": "initial"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 2.5,
+        "signal": "donchian55",
+        "stop_atr": 1.0
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/drawdown",
+        "development/stress/intraday_drawdown",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/drawdown",
+        "validation_1/base/intraday_drawdown",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/drawdown",
+        "validation_1/stress/intraday_drawdown",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/drawdown",
+        "validation_2/base/intraday_drawdown",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/drawdown",
+        "validation_2/stress/intraday_drawdown",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/drawdown",
+        "full/base/intraday_drawdown",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/drawdown",
+        "full/stress/intraday_drawdown",
+        "full/stress/sharpe"
+      ],
+      "id": "63e30d7a76fea8222c35dae3919f1534d8ad5aed76f9f1153cbe2e032fe1f47c",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -2.040780371951967,
+            "days": 730,
+            "final_equity": 959.6008710136151,
+            "intraday_drawdown_upper_pct": 18.557700459528416,
+            "max_drawdown_pct": 18.018942871501853,
+            "max_gross_pct": 32.708638926351185,
+            "max_margin_pct": 3.1746834702124214,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -4.039912898638487,
+            "sharpe": -0.09412955736045218,
+            "stops": 103,
+            "targets": 12,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -12.185469888420142,
+            "days": 730,
+            "final_equity": 771.1391698717566,
+            "intraday_drawdown_upper_pct": 32.29540645116171,
+            "max_drawdown_pct": 31.613999555596827,
+            "max_gross_pct": 31.029997790862073,
+            "max_margin_pct": 3.0111529637086725,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -22.886083012824344,
+            "sharpe": -0.9688636611634219,
+            "stops": 103,
+            "targets": 12,
+            "trades": 730,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -10.632478321070538,
+            "days": 2191,
+            "final_equity": 509.26582338078344,
+            "intraday_drawdown_upper_pct": 56.16216371501213,
+            "max_drawdown_pct": 55.95529872748364,
+            "max_gross_pct": 53.26048340958164,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -49.07341766192166,
+            "sharpe": -0.8637013768509725,
+            "stops": 295,
+            "targets": 29,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -22.532048657716874,
+            "days": 2191,
+            "final_equity": 215.98751681988037,
+            "intraday_drawdown_upper_pct": 80.82276702488126,
+            "max_drawdown_pct": 80.65532854569373,
+            "max_gross_pct": 48.920408447813834,
+            "max_margin_pct": 4.805570470523151,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -78.40124831801197,
+            "sharpe": -2.1279243350685286,
+            "stops": 295,
+            "targets": 29,
+            "trades": 2191,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -7.911672960310101,
+            "days": 731,
+            "final_equity": 847.834523445645,
+            "intraday_drawdown_upper_pct": 25.458645574216664,
+            "max_drawdown_pct": 24.868024732929474,
+            "max_gross_pct": 53.26048340958165,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -15.216547655435498,
+            "sharpe": -0.6147680978762102,
+            "stops": 98,
+            "targets": 12,
+            "trades": 731,
+            "worst_loss_pct": 1.0000000000000002
+          },
+          "stress": {
+            "cagr_pct": -21.375090190927747,
+            "days": 731,
+            "final_equity": 617.7804831465462,
+            "intraday_drawdown_upper_pct": 42.404372236354035,
+            "max_drawdown_pct": 42.028363126897716,
+            "max_gross_pct": 48.920408447813834,
+            "max_margin_pct": 4.805570470523151,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -38.22195168534538,
+            "sharpe": -2.0054805403924205,
+            "stops": 98,
+            "targets": 12,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": -20.882710409690485,
+            "days": 730,
+            "final_equity": 625.9545512116897,
+            "intraday_drawdown_upper_pct": 40.442035946567024,
+            "max_drawdown_pct": 39.78409754440996,
+            "max_gross_pct": 51.31917390294688,
+            "max_margin_pct": 4.901035841316031,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -37.404544878831025,
+            "sharpe": -2.0318599554900416,
+            "stops": 94,
+            "targets": 5,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -32.66655236929898,
+            "days": 730,
+            "final_equity": 453.3793169836358,
+            "intraday_drawdown_upper_pct": 56.413408428925635,
+            "max_drawdown_pct": 55.755316466947114,
+            "max_gross_pct": 47.437188281770766,
+            "max_margin_pct": 4.531207953467536,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -54.662068301636424,
+            "sharpe": -3.6506453237923604,
+            "stops": 94,
+            "targets": 5,
+            "trades": 730,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        }
+      },
+      "wave": "initial"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 1.5,
+        "signal": "donchian55",
+        "stop_atr": 1.5
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/intraday_drawdown",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/drawdown",
+        "development/stress/intraday_drawdown",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/drawdown",
+        "validation_1/stress/intraday_drawdown",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/drawdown",
+        "validation_2/base/intraday_drawdown",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/drawdown",
+        "validation_2/stress/intraday_drawdown",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/drawdown",
+        "full/base/intraday_drawdown",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/drawdown",
+        "full/stress/intraday_drawdown",
+        "full/stress/sharpe"
+      ],
+      "id": "18a9a8f626efbcbdca254446d1042fab03b3ae858b538d5fa9174b6426742c62",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -5.624469456619985,
+            "days": 730,
+            "final_equity": 890.6740765344454,
+            "intraday_drawdown_upper_pct": 20.51739194793133,
+            "max_drawdown_pct": 19.53783630176814,
+            "max_gross_pct": 22.52548826939146,
+            "max_margin_pct": 2.154839607048424,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -10.93259234655546,
+            "sharpe": -0.44808955211372586,
+            "stops": 86,
+            "targets": 34,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -14.32997603722862,
+            "days": 730,
+            "final_equity": 733.9353005781823,
+            "intraday_drawdown_upper_pct": 33.14360733218705,
+            "max_drawdown_pct": 32.360648595519024,
+            "max_gross_pct": 21.722959780320195,
+            "max_margin_pct": 2.0776522038356915,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -26.606469942181775,
+            "sharpe": -1.3314704310971681,
+            "stops": 86,
+            "targets": 34,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -9.287225756168038,
+            "days": 2191,
+            "final_equity": 557.0506912411213,
+            "intraday_drawdown_upper_pct": 50.41878066196088,
+            "max_drawdown_pct": 49.849110706455356,
+            "max_gross_pct": 36.897180287985606,
+            "max_margin_pct": 3.5941664325264426,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -44.29493087588787,
+            "sharpe": -0.9697849187315349,
+            "stops": 173,
+            "targets": 57,
+            "trades": 2191,
+            "worst_loss_pct": 1.0000000000000002
+          },
+          "stress": {
+            "cagr_pct": -18.645841589546475,
+            "days": 2191,
+            "final_equity": 289.75637894245835,
+            "intraday_drawdown_upper_pct": 73.72735741548937,
+            "max_drawdown_pct": 73.44087465580608,
+            "max_gross_pct": 34.77083958473353,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -71.02436210575416,
+            "sharpe": -2.173714618294564,
+            "stops": 173,
+            "targets": 57,
+            "trades": 2191,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -6.726782329756409,
+            "days": 731,
+            "final_equity": 869.8233468272786,
+            "intraday_drawdown_upper_pct": 19.95282013269797,
+            "max_drawdown_pct": 19.319077552592802,
+            "max_gross_pct": 36.897180287985606,
+            "max_margin_pct": 3.5941664325264426,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -13.017665317272142,
+            "sharpe": -0.7447055138227234,
+            "stops": 49,
+            "targets": 15,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -16.699625790397832,
+            "days": 731,
+            "final_equity": 693.5479608480218,
+            "intraday_drawdown_upper_pct": 33.896547004227486,
+            "max_drawdown_pct": 33.600333164505756,
+            "max_gross_pct": 34.77083958473353,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -30.645203915197815,
+            "sharpe": -2.0936547824096694,
+            "stops": 49,
+            "targets": 15,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": -15.204574754359223,
+            "days": 730,
+            "final_equity": 719.0264142589052,
+            "intraday_drawdown_upper_pct": 30.961371917542422,
+            "max_drawdown_pct": 30.138188004324096,
+            "max_gross_pct": 35.02094390197286,
+            "max_margin_pct": 3.3597167944277198,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -28.097358574109478,
+            "sharpe": -1.9883200900203886,
+            "stops": 38,
+            "targets": 8,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -24.551716301127847,
+            "days": 730,
+            "final_equity": 569.2443513105497,
+            "intraday_drawdown_upper_pct": 44.92401884964662,
+            "max_drawdown_pct": 44.304699090168256,
+            "max_gross_pct": 33.16760110811265,
+            "max_margin_pct": 3.182553533640279,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -43.07556486894503,
+            "sharpe": -3.5476422090356925,
+            "stops": 38,
+            "targets": 8,
+            "trades": 730,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        }
+      },
+      "wave": "initial"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 2.5,
+        "signal": "donchian55",
+        "stop_atr": 1.5
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/drawdown",
+        "development/stress/intraday_drawdown",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/drawdown",
+        "validation_1/stress/intraday_drawdown",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/drawdown",
+        "validation_2/base/intraday_drawdown",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/drawdown",
+        "validation_2/stress/intraday_drawdown",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/drawdown",
+        "full/base/intraday_drawdown",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/drawdown",
+        "full/stress/intraday_drawdown",
+        "full/stress/sharpe"
+      ],
+      "id": "ec74e0483bce8f05619c34cb263de9d8f1b740329401f29d0d4d18cc130d618c",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -3.79310339735488,
+            "days": 730,
+            "final_equity": 925.576695391205,
+            "intraday_drawdown_upper_pct": 19.25859156120735,
+            "max_drawdown_pct": 18.88327388608193,
+            "max_gross_pct": 22.525488269391463,
+            "max_margin_pct": 2.154839607048424,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -7.442330460879498,
+            "sharpe": -0.2618780685297016,
+            "stops": 86,
+            "targets": 8,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -12.713654923272166,
+            "days": 730,
+            "final_equity": 761.890603685361,
+            "intraday_drawdown_upper_pct": 31.630940694014974,
+            "max_drawdown_pct": 30.99720527479447,
+            "max_gross_pct": 21.722959780320195,
+            "max_margin_pct": 2.0776522038356915,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -23.810939631463903,
+            "sharpe": -1.104341060160471,
+            "stops": 86,
+            "targets": 8,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -8.268248498543883,
+            "days": 2191,
+            "final_equity": 595.6833064910614,
+            "intraday_drawdown_upper_pct": 47.176926553527224,
+            "max_drawdown_pct": 46.97513184274909,
+            "max_gross_pct": 36.897180287985606,
+            "max_margin_pct": 3.5941664325264426,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -40.43166935089385,
+            "sharpe": -0.8199854791053063,
+            "stops": 173,
+            "targets": 10,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -17.759022351739663,
+            "days": 2191,
+            "final_equity": 309.2409163605277,
+            "intraday_drawdown_upper_pct": 71.86413942981531,
+            "max_drawdown_pct": 71.62598488746654,
+            "max_gross_pct": 34.77083958473353,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -69.07590836394724,
+            "sharpe": -1.9818120566104451,
+            "stops": 173,
+            "targets": 10,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -5.856255832966017,
+            "days": 731,
+            "final_equity": 886.157931293433,
+            "intraday_drawdown_upper_pct": 19.29573812259415,
+            "max_drawdown_pct": 18.656793349868128,
+            "max_gross_pct": 36.897180287985606,
+            "max_margin_pct": 3.5941664325264426,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -11.3842068706567,
+            "sharpe": -0.6166686148963613,
+            "stops": 49,
+            "targets": 2,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -15.948430792894918,
+            "days": 731,
+            "final_equity": 706.1304311887108,
+            "intraday_drawdown_upper_pct": 33.31174466956387,
+            "max_drawdown_pct": 33.012910292832686,
+            "max_gross_pct": 34.77083958473353,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -29.386956881128924,
+            "sharpe": -1.9238949456900971,
+            "stops": 49,
+            "targets": 2,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": -14.779133681408963,
+            "days": 730,
+            "final_equity": 726.2596056091165,
+            "intraday_drawdown_upper_pct": 30.266863902852602,
+            "max_drawdown_pct": 29.435399004899022,
+            "max_gross_pct": 35.97460660041719,
+            "max_margin_pct": 3.3597167944277198,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -27.37403943908835,
+            "sharpe": -1.897549586142122,
+            "stops": 38,
+            "targets": 0,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -24.184203318597508,
+            "days": 730,
+            "final_equity": 574.803502643576,
+            "intraday_drawdown_upper_pct": 44.386155428912076,
+            "max_drawdown_pct": 43.76078748949382,
+            "max_gross_pct": 34.0707950386425,
+            "max_margin_pct": 3.1825535336402795,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -42.519649735642396,
+            "sharpe": -3.4334263301252586,
+            "stops": 38,
+            "targets": 0,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        }
+      },
+      "wave": "initial"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 1.5,
+        "signal": "rsi_trend",
+        "stop_atr": 1.0
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/sharpe"
+      ],
+      "id": "0567a7f91040dce1d848318f611637523b33876ada0281a8d93b81c266a3f3a3",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -1.475458793202633,
+            "days": 730,
+            "final_equity": 970.7085220009914,
+            "intraday_drawdown_upper_pct": 6.647401972029698,
+            "max_drawdown_pct": 5.79252150918117,
+            "max_gross_pct": 30.9872259335295,
+            "max_margin_pct": 3.00228373501847,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -2.9291477999008664,
+            "sharpe": -0.732784193929388,
+            "stops": 5,
+            "targets": 0,
+            "trades": 30,
+            "worst_loss_pct": 0.9999999999999999
+          },
+          "stress": {
+            "cagr_pct": -1.9130172607954354,
+            "days": 730,
+            "final_equity": 962.1056182881015,
+            "intraday_drawdown_upper_pct": 6.752311472176464,
+            "max_drawdown_pct": 5.920105569563794,
+            "max_gross_pct": 29.478020953827478,
+            "max_margin_pct": 2.855488878632833,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -3.7894381711898517,
+            "sharpe": -0.9750976111055487,
+            "stops": 5,
+            "targets": 0,
+            "trades": 30,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -0.20490133816799538,
+            "days": 2191,
+            "final_equity": 987.7631740125493,
+            "intraday_drawdown_upper_pct": 6.822100021760679,
+            "max_drawdown_pct": 5.79252150918117,
+            "max_gross_pct": 53.26048340958165,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -1.2236825987450795,
+            "sharpe": -0.08942868971725991,
+            "stops": 11,
+            "targets": 3,
+            "trades": 76,
+            "worst_loss_pct": 0.9999999999999999
+          },
+          "stress": {
+            "cagr_pct": -0.7401284223688465,
+            "days": 2191,
+            "final_equity": 956.3864505192622,
+            "intraday_drawdown_upper_pct": 7.837191146258826,
+            "max_drawdown_pct": 6.555765706358119,
+            "max_gross_pct": 48.92040844781384,
+            "max_margin_pct": 4.8055704705231514,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -4.361354948073782,
+            "sharpe": -0.3663946837016895,
+            "stops": 11,
+            "targets": 3,
+            "trades": 76,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -0.36815398294197665,
+            "days": 731,
+            "final_equity": 992.6404433715362,
+            "intraday_drawdown_upper_pct": 3.8177908781996117,
+            "max_drawdown_pct": 2.6411994435043273,
+            "max_gross_pct": 53.26048340958166,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -0.735955662846377,
+            "sharpe": -0.16194656709323774,
+            "stops": 5,
+            "targets": 1,
+            "trades": 20,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -0.7815750523325393,
+            "days": 731,
+            "final_equity": 984.4084227232338,
+            "intraday_drawdown_upper_pct": 3.9540537689616406,
+            "max_drawdown_pct": 2.875284669982958,
+            "max_gross_pct": 48.92040844781384,
+            "max_margin_pct": 4.8055704705231514,
+            "max_planned_loss_pct": 0.9999999999999999,
+            "return_pct": -1.5591577276766189,
+            "sharpe": -0.37070601498223493,
+            "stops": 5,
+            "targets": 1,
+            "trades": 20,
+            "worst_loss_pct": 0.9999999999999999
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": 1.247896981586516,
+            "days": 730,
+            "final_equity": 1025.1136643193954,
+            "intraday_drawdown_upper_pct": 3.51253348422782,
+            "max_drawdown_pct": 2.658681837442034,
+            "max_gross_pct": 38.94369185074177,
+            "max_margin_pct": 3.7530738426973325,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": 2.5113664319395435,
+            "sharpe": 0.620709607233172,
+            "stops": 1,
+            "targets": 2,
+            "trades": 26,
+            "worst_loss_pct": 0.9999999999999999
+          },
+          "stress": {
+            "cagr_pct": 0.4888026442320781,
+            "days": 730,
+            "final_equity": 1009.7999456871423,
+            "intraday_drawdown_upper_pct": 3.9925583581209345,
+            "max_drawdown_pct": 3.1477682916155603,
+            "max_gross_pct": 36.65280645962197,
+            "max_margin_pct": 3.5330034026792982,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": 0.9799945687142264,
+            "sharpe": 0.2661439282137642,
+            "stops": 1,
+            "targets": 2,
+            "trades": 26,
+            "worst_loss_pct": 0.9999999999999999
+          }
+        }
+      },
+      "wave": "initial"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 2.5,
+        "signal": "rsi_trend",
+        "stop_atr": 1.0
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/sharpe"
+      ],
+      "id": "da001a4561bc4a098fa719cd9b09d2539121939b82c25802f59618340b3e55d5",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -1.475458793202633,
+            "days": 730,
+            "final_equity": 970.7085220009914,
+            "intraday_drawdown_upper_pct": 6.647401972029698,
+            "max_drawdown_pct": 5.79252150918117,
+            "max_gross_pct": 30.9872259335295,
+            "max_margin_pct": 3.00228373501847,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -2.9291477999008664,
+            "sharpe": -0.732784193929388,
+            "stops": 5,
+            "targets": 0,
+            "trades": 30,
+            "worst_loss_pct": 0.9999999999999999
+          },
+          "stress": {
+            "cagr_pct": -1.9130172607954354,
+            "days": 730,
+            "final_equity": 962.1056182881015,
+            "intraday_drawdown_upper_pct": 6.752311472176464,
+            "max_drawdown_pct": 5.920105569563794,
+            "max_gross_pct": 29.478020953827478,
+            "max_margin_pct": 2.855488878632833,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -3.7894381711898517,
+            "sharpe": -0.9750976111055487,
+            "stops": 5,
+            "targets": 0,
+            "trades": 30,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -0.17360799770563817,
+            "days": 2191,
+            "final_equity": 989.6239140964466,
+            "intraday_drawdown_upper_pct": 6.647401972029698,
+            "max_drawdown_pct": 5.79252150918117,
+            "max_gross_pct": 53.26048340958165,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -1.0376085903553434,
+            "sharpe": -0.07307640282074694,
+            "stops": 11,
+            "targets": 0,
+            "trades": 76,
+            "worst_loss_pct": 0.9999999999999999
+          },
+          "stress": {
+            "cagr_pct": -0.7100590271092555,
+            "days": 2191,
+            "final_equity": 958.1269063646292,
+            "intraday_drawdown_upper_pct": 7.623596759372697,
+            "max_drawdown_pct": 6.3392015176117695,
+            "max_gross_pct": 48.92040844781384,
+            "max_margin_pct": 4.8055704705231514,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -4.187309363537073,
+            "sharpe": -0.34674902420990406,
+            "stops": 11,
+            "targets": 0,
+            "trades": 76,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -0.24863397545532573,
+            "days": 731,
+            "final_equity": 995.0267159006361,
+            "intraday_drawdown_upper_pct": 3.586572248182951,
+            "max_drawdown_pct": 2.407152329279394,
+            "max_gross_pct": 53.26048340958166,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -0.4973284099363928,
+            "sharpe": -0.10094333818485421,
+            "stops": 5,
+            "targets": 0,
+            "trades": 20,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -0.6668257123981891,
+            "days": 731,
+            "final_equity": 986.6898648375992,
+            "intraday_drawdown_upper_pct": 3.7314599130096937,
+            "max_drawdown_pct": 2.6501906838032663,
+            "max_gross_pct": 48.92040844781384,
+            "max_margin_pct": 4.8055704705231514,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -1.331013516240076,
+            "sharpe": -0.3020029232684602,
+            "stops": 5,
+            "targets": 0,
+            "trades": 20,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": 1.221623517437176,
+            "days": 730,
+            "final_equity": 1024.581706750579,
+            "intraday_drawdown_upper_pct": 3.5125334842277867,
+            "max_drawdown_pct": 2.658681837442012,
+            "max_gross_pct": 39.890663897758095,
+            "max_margin_pct": 3.7530738426973325,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": 2.4581706750579135,
+            "sharpe": 0.6128810657957688,
+            "stops": 1,
+            "targets": 0,
+            "trades": 26,
+            "worst_loss_pct": 0.9999999999999999
+          },
+          "stress": {
+            "cagr_pct": 0.46384812510480433,
+            "days": 730,
+            "final_equity": 1009.2984780104124,
+            "intraday_drawdown_upper_pct": 3.9925583581209234,
+            "max_drawdown_pct": 3.147768291615538,
+            "max_gross_pct": 37.54407232355161,
+            "max_margin_pct": 3.5330034026792987,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": 0.9298478010412392,
+            "sharpe": 0.2550627748064961,
+            "stops": 1,
+            "targets": 0,
+            "trades": 26,
+            "worst_loss_pct": 0.9999999999999999
+          }
+        }
+      },
+      "wave": "initial"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 1.5,
+        "signal": "rsi_trend",
+        "stop_atr": 1.5
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/sharpe"
+      ],
+      "id": "fb474cf83e6062874685980012bfceb799b943f4a01ae60641237da5bb775bd8",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -1.7027765459926347,
+            "days": 730,
+            "final_equity": 966.2344138767056,
+            "intraday_drawdown_upper_pct": 6.61749496581071,
+            "max_drawdown_pct": 5.79252150918117,
+            "max_gross_pct": 21.337046623404795,
+            "max_margin_pct": 2.0358170215817486,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -3.376558612329439,
+            "sharpe": -0.8799036319312191,
+            "stops": 5,
+            "targets": 0,
+            "trades": 30,
+            "worst_loss_pct": 0.9999999999999999
+          },
+          "stress": {
+            "cagr_pct": -2.0641850566351483,
+            "days": 730,
+            "final_equity": 959.1423848621007,
+            "intraday_drawdown_upper_pct": 6.722140815617128,
+            "max_drawdown_pct": 5.920105569563794,
+            "max_gross_pct": 20.61666221185739,
+            "max_margin_pct": 1.966689981522222,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -4.085761513789931,
+            "sharpe": -1.0863752408903231,
+            "stops": 5,
+            "targets": 0,
+            "trades": 30,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -0.4773455095007706,
+            "days": 2191,
+            "final_equity": 971.6861517773901,
+            "intraday_drawdown_upper_pct": 6.61749496581071,
+            "max_drawdown_pct": 5.79252150918117,
+            "max_gross_pct": 36.8971802879856,
+            "max_margin_pct": 3.594166432526441,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -2.831384822260985,
+            "sharpe": -0.2643202891324556,
+            "stops": 10,
+            "targets": 0,
+            "trades": 76,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -0.8642032399914901,
+            "days": 2191,
+            "final_equity": 949.232678543937,
+            "intraday_drawdown_upper_pct": 7.19134319851732,
+            "max_drawdown_pct": 6.196563486365447,
+            "max_gross_pct": 34.77083958473352,
+            "max_margin_pct": 3.38636134398908,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -5.0767321456063,
+            "sharpe": -0.49959356649622005,
+            "stops": 10,
+            "targets": 0,
+            "trades": 76,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -0.38552236037820986,
+            "days": 731,
+            "final_equity": 992.2939143679995,
+            "intraday_drawdown_upper_pct": 2.846666540126397,
+            "max_drawdown_pct": 2.179473142019517,
+            "max_gross_pct": 36.8971802879856,
+            "max_margin_pct": 3.5941664325264426,
+            "max_planned_loss_pct": 0.9999999999999999,
+            "return_pct": -0.7706085632000481,
+            "sharpe": -0.2022762087636058,
+            "stops": 4,
+            "targets": 0,
+            "trades": 20,
+            "worst_loss_pct": 0.9999999999999999
+          },
+          "stress": {
+            "cagr_pct": -0.6836810021931483,
+            "days": 731,
+            "final_equity": 986.3545829132271,
+            "intraday_drawdown_upper_pct": 2.9327037199213923,
+            "max_drawdown_pct": 2.2007180642725777,
+            "max_gross_pct": 34.77083958473353,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -1.3645417086772915,
+            "sharpe": -0.37629859011237854,
+            "stops": 4,
+            "targets": 0,
+            "trades": 20,
+            "worst_loss_pct": 0.9999999999999999
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": 0.6703531202228774,
+            "days": 730,
+            "final_equity": 1013.4519997350369,
+            "intraday_drawdown_upper_pct": 2.7133043152562375,
+            "max_drawdown_pct": 2.1291197873057,
+            "max_gross_pct": 27.004424888887783,
+            "max_margin_pct": 2.555853202484732,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": 1.3451999735036857,
+            "sharpe": 0.4635575521302047,
+            "stops": 1,
+            "targets": 0,
+            "trades": 26,
+            "worst_loss_pct": 0.9999999999999999
+          },
+          "stress": {
+            "cagr_pct": 0.1678300176673586,
+            "days": 730,
+            "final_equity": 1003.3594170448303,
+            "intraday_drawdown_upper_pct": 3.0786190449407003,
+            "max_drawdown_pct": 2.4893392867474606,
+            "max_gross_pct": 25.907479277901928,
+            "max_margin_pct": 2.4525223050635176,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": 0.33594170448303373,
+            "sharpe": 0.1267908707719343,
+            "stops": 1,
+            "targets": 0,
+            "trades": 26,
+            "worst_loss_pct": 1.0
+          }
+        }
+      },
+      "wave": "initial"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 2.5,
+        "signal": "rsi_trend",
+        "stop_atr": 1.5
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/sharpe"
+      ],
+      "id": "67777eb3a336ef08fabfebdf95c4004440794e25162c9bf41234825dfe5e6144",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -1.7027765459926347,
+            "days": 730,
+            "final_equity": 966.2344138767056,
+            "intraday_drawdown_upper_pct": 6.61749496581071,
+            "max_drawdown_pct": 5.79252150918117,
+            "max_gross_pct": 21.337046623404795,
+            "max_margin_pct": 2.0358170215817486,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -3.376558612329439,
+            "sharpe": -0.8799036319312191,
+            "stops": 5,
+            "targets": 0,
+            "trades": 30,
+            "worst_loss_pct": 0.9999999999999999
+          },
+          "stress": {
+            "cagr_pct": -2.0641850566351483,
+            "days": 730,
+            "final_equity": 959.1423848621007,
+            "intraday_drawdown_upper_pct": 6.722140815617128,
+            "max_drawdown_pct": 5.920105569563794,
+            "max_gross_pct": 20.61666221185739,
+            "max_margin_pct": 1.966689981522222,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -4.085761513789931,
+            "sharpe": -1.0863752408903231,
+            "stops": 5,
+            "targets": 0,
+            "trades": 30,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -0.4773455095007706,
+            "days": 2191,
+            "final_equity": 971.6861517773901,
+            "intraday_drawdown_upper_pct": 6.61749496581071,
+            "max_drawdown_pct": 5.79252150918117,
+            "max_gross_pct": 36.8971802879856,
+            "max_margin_pct": 3.594166432526441,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -2.831384822260985,
+            "sharpe": -0.2643202891324556,
+            "stops": 10,
+            "targets": 0,
+            "trades": 76,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -0.8642032399914901,
+            "days": 2191,
+            "final_equity": 949.232678543937,
+            "intraday_drawdown_upper_pct": 7.19134319851732,
+            "max_drawdown_pct": 6.196563486365447,
+            "max_gross_pct": 34.77083958473352,
+            "max_margin_pct": 3.38636134398908,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -5.0767321456063,
+            "sharpe": -0.49959356649622005,
+            "stops": 10,
+            "targets": 0,
+            "trades": 76,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -0.38552236037820986,
+            "days": 731,
+            "final_equity": 992.2939143679995,
+            "intraday_drawdown_upper_pct": 2.846666540126397,
+            "max_drawdown_pct": 2.179473142019517,
+            "max_gross_pct": 36.8971802879856,
+            "max_margin_pct": 3.5941664325264426,
+            "max_planned_loss_pct": 0.9999999999999999,
+            "return_pct": -0.7706085632000481,
+            "sharpe": -0.2022762087636058,
+            "stops": 4,
+            "targets": 0,
+            "trades": 20,
+            "worst_loss_pct": 0.9999999999999999
+          },
+          "stress": {
+            "cagr_pct": -0.6836810021931483,
+            "days": 731,
+            "final_equity": 986.3545829132271,
+            "intraday_drawdown_upper_pct": 2.9327037199213923,
+            "max_drawdown_pct": 2.2007180642725777,
+            "max_gross_pct": 34.77083958473353,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -1.3645417086772915,
+            "sharpe": -0.37629859011237854,
+            "stops": 4,
+            "targets": 0,
+            "trades": 20,
+            "worst_loss_pct": 0.9999999999999999
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": 0.6703531202228774,
+            "days": 730,
+            "final_equity": 1013.4519997350369,
+            "intraday_drawdown_upper_pct": 2.7133043152562375,
+            "max_drawdown_pct": 2.1291197873057,
+            "max_gross_pct": 27.971760587760166,
+            "max_margin_pct": 2.555853202484732,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": 1.3451999735036857,
+            "sharpe": 0.4635575521302047,
+            "stops": 1,
+            "targets": 0,
+            "trades": 26,
+            "worst_loss_pct": 0.9999999999999999
+          },
+          "stress": {
+            "cagr_pct": 0.1678300176673586,
+            "days": 730,
+            "final_equity": 1003.3594170448303,
+            "intraday_drawdown_upper_pct": 3.0786190449407003,
+            "max_drawdown_pct": 2.4893392867474606,
+            "max_gross_pct": 26.835520873915463,
+            "max_margin_pct": 2.4525223050635176,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": 0.33594170448303373,
+            "sharpe": 0.1267908707719343,
+            "stops": 1,
+            "targets": 0,
+            "trades": 26,
+            "worst_loss_pct": 1.0
+          }
+        }
+      },
+      "wave": "initial"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 2.0,
+        "signal": "sma100",
+        "stop_atr": 1.0
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/drawdown",
+        "development/stress/intraday_drawdown",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/drawdown",
+        "validation_1/base/intraday_drawdown",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/drawdown",
+        "validation_1/stress/intraday_drawdown",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/drawdown",
+        "validation_2/base/intraday_drawdown",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/drawdown",
+        "validation_2/stress/intraday_drawdown",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/drawdown",
+        "full/base/intraday_drawdown",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/drawdown",
+        "full/stress/intraday_drawdown",
+        "full/stress/sharpe"
+      ],
+      "id": "c1ded331e1f6146461f8984fe47e303b831f0adcb8201ad28fa432f315a7e3a8",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -1.0559228669141052,
+            "days": 730,
+            "final_equity": 978.993039971805,
+            "intraday_drawdown_upper_pct": 13.692149089256,
+            "max_drawdown_pct": 12.970908742347875,
+            "max_gross_pct": 33.708604266784576,
+            "max_margin_pct": 3.180152946320485,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -2.100696002819491,
+            "sharpe": -0.021942400727280136,
+            "stops": 97,
+            "targets": 19,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -11.30476455644266,
+            "days": 730,
+            "final_equity": 786.6844790388071,
+            "intraday_drawdown_upper_pct": 28.99944497528766,
+            "max_drawdown_pct": 28.08172545847115,
+            "max_gross_pct": 32.016402385865895,
+            "max_margin_pct": 3.021110423659659,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -21.33155209611929,
+            "sharpe": -0.9236294261180317,
+            "stops": 97,
+            "targets": 19,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -7.286565311388815,
+            "days": 2191,
+            "final_equity": 634.9887077831308,
+            "intraday_drawdown_upper_pct": 45.91875608869882,
+            "max_drawdown_pct": 45.27798200349184,
+            "max_gross_pct": 53.26048340958164,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -36.50112922168691,
+            "sharpe": -0.5675888361940357,
+            "stops": 273,
+            "targets": 60,
+            "trades": 2191,
+            "worst_loss_pct": 1.0000000000000002
+          },
+          "stress": {
+            "cagr_pct": -19.774315222727534,
+            "days": 2191,
+            "final_equity": 266.45166696357825,
+            "intraday_drawdown_upper_pct": 76.65149468994528,
+            "max_drawdown_pct": 76.24548889844753,
+            "max_gross_pct": 48.92040844781385,
+            "max_margin_pct": 4.805570470523151,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -73.35483330364218,
+            "sharpe": -1.8467895918643613,
+            "stops": 273,
+            "targets": 60,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -8.856021617330278,
+            "days": 731,
+            "final_equity": 830.5114578893181,
+            "intraday_drawdown_upper_pct": 26.97193308399697,
+            "max_drawdown_pct": 26.310784692764898,
+            "max_gross_pct": 53.26048340958165,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -16.948854211068188,
+            "sharpe": -0.7062981385187505,
+            "stops": 96,
+            "targets": 23,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -22.193455574442478,
+            "days": 731,
+            "final_equity": 604.9697639857997,
+            "intraday_drawdown_upper_pct": 43.322073969325146,
+            "max_drawdown_pct": 42.95205601275246,
+            "max_gross_pct": 48.920408447813834,
+            "max_margin_pct": 4.805570470523151,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -39.503023601420026,
+            "sharpe": -2.1150027464508643,
+            "stops": 96,
+            "targets": 23,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": -11.626839960433333,
+            "days": 730,
+            "final_equity": 780.9815415378862,
+            "intraday_drawdown_upper_pct": 27.905151708505482,
+            "max_drawdown_pct": 26.68605047704773,
+            "max_gross_pct": 50.8554507826575,
+            "max_margin_pct": 4.9010358413160295,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -21.901845846211376,
+            "sharpe": -1.0188809529887384,
+            "stops": 80,
+            "targets": 18,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -25.175797758928574,
+            "days": 730,
+            "final_equity": 559.8661241012758,
+            "intraday_drawdown_upper_pct": 47.46052882030912,
+            "max_drawdown_pct": 46.33933357852743,
+            "max_gross_pct": 47.008543015395695,
+            "max_margin_pct": 4.531207953467536,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -44.01338758987242,
+            "sharpe": -2.5987902753555354,
+            "stops": 80,
+            "targets": 18,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        }
+      },
+      "wave": "feedback"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 3.0,
+        "signal": "sma100",
+        "stop_atr": 1.0
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/drawdown",
+        "development/stress/intraday_drawdown",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/drawdown",
+        "validation_1/base/intraday_drawdown",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/drawdown",
+        "validation_1/stress/intraday_drawdown",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/drawdown",
+        "validation_2/base/intraday_drawdown",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/drawdown",
+        "validation_2/stress/intraday_drawdown",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/drawdown",
+        "full/base/intraday_drawdown",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/drawdown",
+        "full/stress/intraday_drawdown",
+        "full/stress/sharpe"
+      ],
+      "id": "eaf6e0abcdf5fe14a5c6aedcd3855916fb8f2119dbb585909cd09a8d615b76cf",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -0.4694073816477462,
+            "days": 730,
+            "final_equity": 990.6338866960396,
+            "intraday_drawdown_upper_pct": 14.036513179707677,
+            "max_drawdown_pct": 12.864232156402466,
+            "max_gross_pct": 34.66532118561735,
+            "max_margin_pct": 3.180152946320485,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -0.9366113303960422,
+            "sharpe": 0.027223201807700752,
+            "stops": 97,
+            "targets": 5,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -10.803216282262229,
+            "days": 730,
+            "final_equity": 795.606622558889,
+            "intraday_drawdown_upper_pct": 29.28250148029813,
+            "max_drawdown_pct": 28.368440617683955,
+            "max_gross_pct": 32.925091265425905,
+            "max_margin_pct": 3.02111042365966,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -20.439337744111107,
+            "sharpe": -0.8561462809903096,
+            "stops": 97,
+            "targets": 5,
+            "trades": 730,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -6.442506129026626,
+            "days": 2191,
+            "final_equity": 670.4899030807559,
+            "intraday_drawdown_upper_pct": 42.56541507411817,
+            "max_drawdown_pct": 41.58058376596034,
+            "max_gross_pct": 53.26048340958166,
+            "max_margin_pct": 5.2329533690868395,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -32.95100969192441,
+            "sharpe": -0.4759071748792126,
+            "stops": 273,
+            "targets": 15,
+            "trades": 2191,
+            "worst_loss_pct": 1.0000000000000002
+          },
+          "stress": {
+            "cagr_pct": -19.088383916009523,
+            "days": 2191,
+            "final_equity": 280.4227401548831,
+            "intraday_drawdown_upper_pct": 75.29349934691179,
+            "max_drawdown_pct": 74.86387945392117,
+            "max_gross_pct": 48.920408447813834,
+            "max_margin_pct": 4.8055704705231514,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -71.95772598451168,
+            "sharpe": -1.7235272388630136,
+            "stops": 273,
+            "targets": 15,
+            "trades": 2191,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -6.811462102767962,
+            "days": 731,
+            "final_equity": 868.2425335567413,
+            "intraday_drawdown_upper_pct": 26.773546278498237,
+            "max_drawdown_pct": 26.11060182278253,
+            "max_gross_pct": 53.26048340958165,
+            "max_margin_pct": 5.232953369086838,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -13.17574664432587,
+            "sharpe": -0.4934873773933143,
+            "stops": 96,
+            "targets": 8,
+            "trades": 731,
+            "worst_loss_pct": 1.0000000000000002
+          },
+          "stress": {
+            "cagr_pct": -20.55134015957396,
+            "days": 731,
+            "final_equity": 630.811229981701,
+            "intraday_drawdown_upper_pct": 42.630819935084595,
+            "max_drawdown_pct": 41.858351535428454,
+            "max_gross_pct": 48.920408447813834,
+            "max_margin_pct": 4.805570470523151,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -36.9188770018299,
+            "sharpe": -1.8427775894579386,
+            "stops": 96,
+            "targets": 8,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": -11.708478178270642,
+            "days": 730,
+            "final_equity": 779.5392825596911,
+            "intraday_drawdown_upper_pct": 27.83012047029715,
+            "max_drawdown_pct": 26.609750484177084,
+            "max_gross_pct": 51.78289702323624,
+            "max_margin_pct": 4.90103584131603,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -22.046071744030893,
+            "sharpe": -1.0137505709092662,
+            "stops": 80,
+            "targets": 2,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -25.250599916619176,
+            "days": 730,
+            "final_equity": 558.7472812825333,
+            "intraday_drawdown_upper_pct": 47.4202292207636,
+            "max_drawdown_pct": 46.298173983282645,
+            "max_gross_pct": 47.86583354814582,
+            "max_margin_pct": 4.531207953467535,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -44.12527187174666,
+            "sharpe": -2.57750257261887,
+            "stops": 80,
+            "targets": 2,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        }
+      },
+      "wave": "feedback"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 2.0,
+        "signal": "sma100",
+        "stop_atr": 1.5
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/drawdown",
+        "development/stress/intraday_drawdown",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/drawdown",
+        "validation_1/base/intraday_drawdown",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/drawdown",
+        "validation_1/stress/intraday_drawdown",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/intraday_drawdown",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/drawdown",
+        "validation_2/stress/intraday_drawdown",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/drawdown",
+        "full/base/intraday_drawdown",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/drawdown",
+        "full/stress/intraday_drawdown",
+        "full/stress/sharpe"
+      ],
+      "id": "900bbcc33f246c9ea14b0f0d9fed1f8836646b8b47c14296e826f8f72481c36c",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -1.6742011423622194,
+            "days": 730,
+            "final_equity": 966.7962720992642,
+            "intraday_drawdown_upper_pct": 14.379203657798456,
+            "max_drawdown_pct": 13.396474126137626,
+            "max_gross_pct": 23.5299345108169,
+            "max_margin_pct": 2.158606584391,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -3.320372790073578,
+            "sharpe": -0.08485938001953315,
+            "stops": 82,
+            "targets": 13,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -10.837522014461353,
+            "days": 730,
+            "final_equity": 794.9947480521664,
+            "intraday_drawdown_upper_pct": 27.873434210617443,
+            "max_drawdown_pct": 27.00800764702336,
+            "max_gross_pct": 22.719941920338176,
+            "max_margin_pct": 2.084715659772609,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -20.500525194783357,
+            "sharpe": -0.9446367706717796,
+            "stops": 82,
+            "targets": 13,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -5.0062657286973895,
+            "days": 2191,
+            "final_equity": 734.6976537157468,
+            "intraday_drawdown_upper_pct": 35.851138545755035,
+            "max_drawdown_pct": 34.96179457846947,
+            "max_gross_pct": 36.8971802879856,
+            "max_margin_pct": 3.5941664325264417,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -26.53023462842532,
+            "sharpe": -0.47014531983976193,
+            "stops": 158,
+            "targets": 24,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -14.94258098004353,
+            "days": 2191,
+            "final_equity": 378.51285438864676,
+            "intraday_drawdown_upper_pct": 66.07816155201607,
+            "max_drawdown_pct": 65.6036045515453,
+            "max_gross_pct": 34.77083958473353,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -62.148714561135336,
+            "sharpe": -1.639798334330754,
+            "stops": 158,
+            "targets": 24,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -5.147530271909673,
+            "days": 731,
+            "final_equity": 899.5688455631371,
+            "intraday_drawdown_upper_pct": 20.793990456795086,
+            "max_drawdown_pct": 20.3086741647592,
+            "max_gross_pct": 36.897180287985606,
+            "max_margin_pct": 3.5941664325264426,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -10.04311544368629,
+            "sharpe": -0.5268541906037686,
+            "stops": 46,
+            "targets": 8,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -15.37869278567402,
+            "days": 731,
+            "final_equity": 715.7490400480168,
+            "intraday_drawdown_upper_pct": 33.18506145365438,
+            "max_drawdown_pct": 32.782576226780726,
+            "max_gross_pct": 34.77083958473353,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -28.425095995198323,
+            "sharpe": -1.8261615400679068,
+            "stops": 46,
+            "targets": 8,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": -8.088545312604989,
+            "days": 730,
+            "final_equity": 844.7715502753067,
+            "intraday_drawdown_upper_pct": 20.092221354252903,
+            "max_drawdown_pct": 18.85772835772819,
+            "max_gross_pct": 35.497775251195016,
+            "max_margin_pct": 3.3597167944277198,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -15.52284497246933,
+            "sharpe": -0.9672088879695895,
+            "stops": 30,
+            "targets": 3,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -18.439890626313694,
+            "days": 730,
+            "final_equity": 665.2051441047674,
+            "intraday_drawdown_upper_pct": 36.38418812110877,
+            "max_drawdown_pct": 35.47248698497122,
+            "max_gross_pct": 33.61919807337757,
+            "max_margin_pct": 3.1825535336402795,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -33.479485589523264,
+            "sharpe": -2.483597941403271,
+            "stops": 30,
+            "targets": 3,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        }
+      },
+      "wave": "feedback"
+    },
+    {
+      "config": {
+        "leverage": 10,
+        "reward_risk": 3.0,
+        "signal": "sma100",
+        "stop_atr": 1.5
+      },
+      "eligible": false,
+      "failed_gates": [
+        "development/base/cagr",
+        "development/base/sharpe",
+        "development/stress/cagr",
+        "development/stress/drawdown",
+        "development/stress/intraday_drawdown",
+        "development/stress/sharpe",
+        "validation_1/base/cagr",
+        "validation_1/base/drawdown",
+        "validation_1/base/intraday_drawdown",
+        "validation_1/base/sharpe",
+        "validation_1/stress/cagr",
+        "validation_1/stress/drawdown",
+        "validation_1/stress/intraday_drawdown",
+        "validation_1/stress/sharpe",
+        "validation_2/base/cagr",
+        "validation_2/base/intraday_drawdown",
+        "validation_2/base/sharpe",
+        "validation_2/stress/cagr",
+        "validation_2/stress/drawdown",
+        "validation_2/stress/intraday_drawdown",
+        "validation_2/stress/sharpe",
+        "full/base/cagr",
+        "full/base/drawdown",
+        "full/base/intraday_drawdown",
+        "full/base/sharpe",
+        "full/stress/cagr",
+        "full/stress/drawdown",
+        "full/stress/intraday_drawdown",
+        "full/stress/sharpe"
+      ],
+      "id": "5fd81fe611c942f1c7cb4c493a4cfa88cb43242e174a69f3628adadb31100a04",
+      "scenarios": {
+        "development": {
+          "base": {
+            "cagr_pct": -1.5063999791670168,
+            "days": 730,
+            "final_equity": 970.098924506383,
+            "intraday_drawdown_upper_pct": 14.524816670392049,
+            "max_drawdown_pct": 13.44570932651613,
+            "max_gross_pct": 24.50402701921975,
+            "max_margin_pct": 2.1586065843909994,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -2.990107549361698,
+            "sharpe": -0.06721138658204363,
+            "stops": 82,
+            "targets": 4,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -10.691853650800265,
+            "days": 730,
+            "final_equity": 797.5945004330079,
+            "intraday_drawdown_upper_pct": 28.286595917912592,
+            "max_drawdown_pct": 27.426126766509707,
+            "max_gross_pct": 23.66050234585807,
+            "max_margin_pct": 2.0847156597726086,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -20.240549956699216,
+            "sharpe": -0.9127324417615232,
+            "stops": 82,
+            "targets": 4,
+            "trades": 730,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "full": {
+          "base": {
+            "cagr_pct": -5.081344372798602,
+            "days": 2191,
+            "final_equity": 731.2189207124075,
+            "intraday_drawdown_upper_pct": 35.65641857889336,
+            "max_drawdown_pct": 34.6903920259961,
+            "max_gross_pct": 36.8971802879856,
+            "max_margin_pct": 3.5941664325264417,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -26.878107928759253,
+            "sharpe": -0.47380780248120746,
+            "stops": 158,
+            "targets": 5,
+            "trades": 2191,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -15.007538593924007,
+            "days": 2191,
+            "final_equity": 376.7809718229039,
+            "intraday_drawdown_upper_pct": 66.11572671474858,
+            "max_drawdown_pct": 65.64169524036261,
+            "max_gross_pct": 34.88842082073033,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -62.32190281770962,
+            "sharpe": -1.634564308527838,
+            "stops": 158,
+            "targets": 5,
+            "trades": 2191,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "validation_1": {
+          "base": {
+            "cagr_pct": -5.36110345957459,
+            "days": 731,
+            "final_equity": 895.5168733990346,
+            "intraday_drawdown_upper_pct": 20.635705475239142,
+            "max_drawdown_pct": 20.14941932901191,
+            "max_gross_pct": 36.897180287985606,
+            "max_margin_pct": 3.5941664325264426,
+            "max_planned_loss_pct": 1.0,
+            "return_pct": -10.448312660096537,
+            "sharpe": -0.5510325256400441,
+            "stops": 46,
+            "targets": 1,
+            "trades": 731,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -15.562230037905033,
+            "days": 731,
+            "final_equity": 712.6433560820644,
+            "intraday_drawdown_upper_pct": 33.05380932115687,
+            "max_drawdown_pct": 32.650533447079525,
+            "max_gross_pct": 34.88842082073033,
+            "max_margin_pct": 3.3863613439890807,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -28.73566439179356,
+            "sharpe": -1.8496278257739083,
+            "stops": 46,
+            "targets": 1,
+            "trades": 731,
+            "worst_loss_pct": 1.0000000000000002
+          }
+        },
+        "validation_2": {
+          "base": {
+            "cagr_pct": -8.255759009837604,
+            "days": 730,
+            "final_equity": 841.7005754860993,
+            "intraday_drawdown_upper_pct": 20.38270790485075,
+            "max_drawdown_pct": 19.152702626773166,
+            "max_gross_pct": 36.45143794963936,
+            "max_margin_pct": 3.3597167944277198,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -15.829942451390068,
+            "sharpe": -0.9923877178598784,
+            "stops": 30,
+            "targets": 0,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          },
+          "stress": {
+            "cagr_pct": -18.58258952499634,
+            "days": 730,
+            "final_equity": 662.8794728455237,
+            "intraday_drawdown_upper_pct": 36.60659990885783,
+            "max_drawdown_pct": 35.698086236239035,
+            "max_gross_pct": 34.522392003907434,
+            "max_margin_pct": 3.1825535336402795,
+            "max_planned_loss_pct": 1.0000000000000002,
+            "return_pct": -33.71205271544764,
+            "sharpe": -2.513267007265032,
+            "stops": 30,
+            "targets": 0,
+            "trades": 730,
+            "worst_loss_pct": 1.0
+          }
+        }
+      },
+      "wave": "feedback"
+    }
+  ],
+  "feedback_count": 4,
+  "gates": {
+    "cagr_pct_min": 50.0,
+    "drawdown_pct_max": 20.0,
+    "sharpe_min": 1.5,
+    "trades_min": 20
+  },
+  "generated_utc": "2026-12-10T08:51:44.341487+00:00",
+  "initial_count": 12,
+  "scenario_count": 128,
+  "schema": 1,
+  "source_id": "102a49198848439bc587dc9c713d9a7651b6485f98e6cf551983f6d50ec07f92",
+  "status": "complete",
+  "windows_utc_end_exclusive": {
+    "development": [
+      "2020-12-01",
+      "2022-12-01"
+    ],
+    "full": [
+      "2020-12-01",
+      "2026-12-01"
+    ],
+    "validation_1": [
+      "2022-12-01",
+      "2024-12-01"
+    ],
+    "validation_2": [
+      "2024-12-01",
+      "2026-12-01"
+    ]
+  }
+}
