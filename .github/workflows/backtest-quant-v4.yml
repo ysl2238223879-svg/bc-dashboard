@@ -1,0 +1,32 @@
+name: Quant V4 regime research
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'backtest/quant_v4.py'
+      - '.github/workflows/backtest-quant-v4.yml'
+permissions:
+  contents: read
+concurrency:
+  group: quant-v4-backtest
+  cancel-in-progress: false
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5
+      - run: python -m py_compile backtest/quant_v4.py
+      - run: python backtest/quant_v4.py
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quant-v4-backtest
+          path: quant-v4-output/
+          if-no-files-found: warn
+          retention-days: 14
