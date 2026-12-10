@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "mode": "delayed-archive-paper",
+  "start": "2026-12-11T00:00:00+00:00",
+  "generated_at": "2026-12-10T08:28:30.531184+00:00",
+  "accounts": [
+    {
+      "strategy": "risk-trend-combined",
+      "status": "not-started",
+      "cash": 1000.0,
+      "equity": 1000.0,
+      "positions": {
+        "BTCUSDT": 0.0,
+        "ETHUSDT": 0.0,
+        "SOLUSDT": 0.0,
+        "BNBUSDT": 0.0,
+        "DOGEUSDT": 0.0
+      },
+      "position_values": {
+        "BTCUSDT": 0.0,
+        "ETHUSDT": 0.0,
+        "SOLUSDT": 0.0,
+        "BNBUSDT": 0.0,
+        "DOGEUSDT": 0.0
+      },
+      "orders": 0,
+      "as_of": null,
+      "drawdown_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "guard_scale": 1.0,
+      "recent_orders": []
+    },
+    {
+      "strategy": "sma-fixed-10",
+      "status": "not-started",
+      "cash": 1000.0,
+      "equity": 1000.0,
+      "positions": {
+        "BTCUSDT": 0.0,
+        "ETHUSDT": 0.0,
+        "SOLUSDT": 0.0,
+        "BNBUSDT": 0.0,
+        "DOGEUSDT": 0.0
+      },
+      "position_values": {
+        "BTCUSDT": 0.0,
+        "ETHUSDT": 0.0,
+        "SOLUSDT": 0.0,
+        "BNBUSDT": 0.0,
+        "DOGEUSDT": 0.0
+      },
+      "orders": 0,
+      "as_of": null,
+      "drawdown_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "guard_scale": 1.0,
+      "recent_orders": []
+    },
+    {
+      "strategy": "basket-10",
+      "status": "not-started",
+      "cash": 1000.0,
+      "equity": 1000.0,
+      "positions": {
+        "BTCUSDT": 0.0,
+        "ETHUSDT": 0.0,
+        "SOLUSDT": 0.0,
+        "BNBUSDT": 0.0,
+        "DOGEUSDT": 0.0
+      },
+      "position_values": {
+        "BTCUSDT": 0.0,
+        "ETHUSDT": 0.0,
+        "SOLUSDT": 0.0,
+        "BNBUSDT": 0.0,
+        "DOGEUSDT": 0.0
+      },
+      "orders": 0,
+      "as_of": null,
+      "drawdown_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "guard_scale": 1.0,
+      "recent_orders": []
+    }
+  ]
+}
