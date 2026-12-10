@@ -130,8 +130,8 @@ def main():
     (OUT/"coverage.json").write_text(json.dumps(coverage,indent=2))
     if min(coverage["oi_fraction"],coverage["oi_change_fraction"])<.98:raise RuntimeError("OI coverage below 98%: "+str(coverage))
     common=(c.adx>=25)&(b.vr>=1.3)&(o>0)&recent.notna()
-    long=common&(c.e20>c.e50)&(h.score>=1)&(f.score>=0)&(b.score>=2)&b.rsi.between(50,70)&c.rsi.between(50,70)&(b.delta>0)&(b.hist>0)&(b.cvd>0)&(c.cvd>0)&(x.score>=0)&(b.c>b.hi)
-    short=common&(c.e20<c.e50)&(h.score<=-1)&(f.score<=0)&(b.score<=-2)&b.rsi.between(30,50)&c.rsi.between(30,50)&(b.delta<0)&(b.hist<0)&(b.cvd<0)&(c.cvd<0)&(x.score<=0)&(b.c<b.lo)
+    long=common&(c.e20>c.e50)&(h.score>=1)&(f.score>=0)&(b.score>=2)&b.rsi.between(50,70)&c.rsi.between(50,70)&(b.delta>0)&(b["hist"]>0)&(b.cvd>0)&(c.cvd>0)&(x.score>=0)&(b.c>b.hi)
+    short=common&(c.e20<c.e50)&(h.score<=-1)&(f.score<=0)&(b.score<=-2)&b.rsi.between(30,50)&c.rsi.between(30,50)&(b.delta<0)&(b["hist"]<0)&(b.cvd<0)&(c.cvd<0)&(x.score<=0)&(b.c<b.lo)
     side=np.where(long,1,np.where(short,-1,0));entry=x.c.to_numpy();atr=b.atr.to_numpy();level=np.where(side==1,b.hi,b.lo)
     stop=np.where(side==1,np.minimum(b.l,b.hi)-.25*atr,np.maximum(b.h,b.lo)+.25*atr)
     risk=side*(entry-stop);tp2=entry+side*2.5*risk
