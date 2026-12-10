@@ -1,0 +1,28 @@
+name: Quant V8 portfolio research
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'backtest/quant_v8.py'
+      - '.github/workflows/backtest-quant-v8.yml'
+permissions:
+  contents: read
+jobs:
+  portfolio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5
+      - run: python -m py_compile backtest/quant_v8.py
+      - run: python backtest/quant_v8.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quant-v8-portfolio
+          path: quant-v8-output/
+          if-no-files-found: warn
+          retention-days: 14
