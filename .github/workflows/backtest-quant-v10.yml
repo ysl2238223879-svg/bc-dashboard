@@ -1,0 +1,52 @@
+name: Quant V10 spot and prospective paper
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'backtest/quant_v10.py'
+      - '.github/workflows/backtest-quant-v10.yml'
+  schedule:
+    - cron: '25 8 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: quant-v10-${{ github.event_name }}
+  cancel-in-progress: false
+jobs:
+  spot:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5
+      - run: python -m py_compile backtest/quant_v10.py
+      - run: python backtest/quant_v10.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quant-v10-spot
+          path: quant-v10-output/
+          if-no-files-found: warn
+          retention-days: 30
+  paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5
+      - run: python -m py_compile backtest/quant_v10.py
+      - run: python backtest/quant_v10.py --paper
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quant-v10-paper
+          path: quant-v10-paper/
+          if-no-files-found: warn
+          retention-days: 30
