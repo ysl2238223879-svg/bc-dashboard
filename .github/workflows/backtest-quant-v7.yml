@@ -1,0 +1,57 @@
+name: Quant V7 historical and equity validation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'backtest/quant_v7_crypto.py'
+      - 'backtest/quant_v7_equity.py'
+      - '.github/workflows/backtest-quant-v7.yml'
+permissions:
+  contents: read
+jobs:
+  crypto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        symbol: [BTCUSDT, ETHUSDT, SOLUSDT]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5
+      - run: python -m py_compile backtest/quant_v7_crypto.py
+      - run: python backtest/quant_v7_crypto.py ${{ matrix.symbol }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v7-crypto-${{ matrix.symbol }}
+          path: quant-v7-output/
+          if-no-files-found: warn
+          retention-days: 14
+  equity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        symbol: [SPY, QQQ, GLD, AAPL, NVDA, TSLA]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.5 yfinance==0.2.66
+      - run: python -m py_compile backtest/quant_v7_equity.py
+      - run: python backtest/quant_v7_equity.py ${{ matrix.symbol }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v7-equity-${{ matrix.symbol }}
+          path: quant-v7-equity/
+          if-no-files-found: warn
+          retention-days: 14
