@@ -1,0 +1,33 @@
+name: V12 isolated cost 150 experiment
+on:
+  push:
+    branches: [research/v12-cost-150]
+    paths:
+      - .github/workflows/experiment-cost150.yml
+      - research/experiment_cost150.py
+permissions:
+  contents: read
+concurrency:
+  group: v12-isolated-cost150
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.repository == 'ysl2238223879-svg/bc-dashboard' && github.event.repository.visibility == 'public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --disable-pip-version-check numpy==2.2.6 pandas==2.2.3 requests==2.32.5
+      - run: python -m unittest discover -s research -p 'test_quant_v12*.py' -v
+      - run: |
+          set -o pipefail
+          cd "$RUNNER_TEMP"
+          PYTHONPATH="$GITHUB_WORKSPACE" python -m research.experiment_cost150 | tee cost150.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cost150
+          path: ${{ runner.temp }}/cost150.json
+          retention-days: 7
