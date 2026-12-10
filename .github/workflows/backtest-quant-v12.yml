@@ -1,0 +1,65 @@
+name: Quant V12 bounded research
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/backtest-quant-v12.yml
+      - backtest/quant_v12.py
+      - backtest/quant_v12_sim.py
+      - backtest/test_quant_v12.py
+      - backtest/v16.py
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quant-v12-research
+  cancel-in-progress: false
+
+jobs:
+  research:
+    if: github.repository == 'ysl2238223879-svg/bc-dashboard' && github.ref == 'refs/heads/main' && github.event.repository.visibility == 'public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install fixed research dependencies
+        run: python -m pip install --disable-pip-version-check --no-cache-dir numpy==2.2.6 pandas==2.2.3 requests==2.32.5
+      - name: Verify risk and queue behavior
+        run: python -m unittest discover -s backtest -p test_quant_v12.py -v
+      - name: Run bounded research
+        run: |
+          mkdir -p "$RUNNER_TEMP/quant-v12"
+          cd "$RUNNER_TEMP/quant-v12"
+          python "$GITHUB_WORKSPACE/backtest/quant_v12.py" \
+            --output report --previous "$GITHUB_WORKSPACE/backtest/quant-v12-report/latest.json"
+          if [ -f report/latest.md ]; then
+            cat report/latest.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            printf '%s\n' 'Identical fixed-window research already complete.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Publish V12-only report
+        run: |
+          report="$RUNNER_TEMP/quant-v12/report"
+          if [ ! -f "$report/latest.json" ]; then exit 0; fi
+          mkdir -p backtest/quant-v12-report
+          cp "$report/latest.json" "$report/latest.md" backtest/quant-v12-report/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add backtest/quant-v12-report/latest.json backtest/quant-v12-report/latest.md
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish Quant V12 research report"
+          if ! git push origin HEAD:main; then
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
