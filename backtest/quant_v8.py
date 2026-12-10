@@ -16,17 +16,44 @@ def load(symbol):
     original=data.archive
     data.archive=lambda p:original(p.replace("BTCUSDT",symbol))
     try:
+        manifest_start=len(data.manifest)
         raw=data.load("klines","1d")
+        for entry in data.manifest[manifest_start:]:entry["path"]=entry["path"].replace("BTCUSDT",symbol)
         a=data.kline(raw)
         idx=pd.date_range(data.WARM,data.END-pd.Timedelta(days=1),freq="D")
-        a=a.reindex(idx)
-        if a[["o","h","l","c","v"]].isna().any().any():raise RuntimeError("daily candle gaps "+symbol)
+        # Recover missing monthly records only from checksum-verified daily archives.
+        missing=idx.difference(a.index)
+        parts=[a]
+        for day in missing:
+            stamp=day.strftime("%Y-%m-%d")
+            path=f"daily/klines/{symbol}/1d/{symbol}-1d-{stamp}.zip"
+            rawday=original(path)
+            data.manifest.append(dict(path=path,ok=rawday is not None))
+            if rawday is not None:parts.append(data.kline(rawday))
+        a=pd.concat(parts).sort_index()
+        a=a[~a.index.duplicated(keep="last")].reindex(idx)
+        valid=a[["o","h","l","c","v"]].notna().all(axis=1)
+        first=valid[valid].index.min()
+        if pd.isna(first):raise RuntimeError("no valid daily candles "+symbol)
+        # Only leading absence is allowed; any gap after first valid day is fatal.
+        a=a.loc[first:]
+        bad=a.index[~valid.loc[first:]]
+        audit=dict(symbol=symbol,first_valid=str(first),missing_monthly=[str(t) for t in missing],remaining_internal_gaps=[str(t) for t in bad])
+        (OUT/f"{symbol}-coverage.json").write_text(json.dumps(audit,indent=2))
+        print("COVERAGE",json.dumps(audit),flush=True)
+        if len(bad):raise RuntimeError("internal daily gaps "+symbol+" "+str(list(bad[:10])))
         if not ((a.l>0)&(a.h>=a[["o","c"]].max(axis=1))&(a.l<=a[["o","c"]].min(axis=1))&(a.v>=0)).all():raise RuntimeError("invalid daily candles "+symbol)
         return a
     finally:
         data.archive=original
 def main():
     frames={s:load(s) for s in SYMS}
+    common_first=max(a.index[0] for a in frames.values())
+    original_start=data.START
+    data.START=max(original_start,common_first+pd.Timedelta(days=100))
+    if data.START>=pd.Timestamp("2023-12-01",tz="UTC"):raise RuntimeError("early period unavailable")
+    frames={s:a.loc[common_first:] for s,a in frames.items()}
+    print("COMMON_START",data.START.isoformat(),flush=True)
     c=pd.DataFrame({s:a.c for s,a in frames.items()})
     o=pd.DataFrame({s:a.o for s,a in frames.items()})
     hi=pd.DataFrame({s:a.h for s,a in frames.items()})
@@ -50,7 +77,7 @@ def main():
              "sma100":equal(trend),"donchian":equal(don),"mean-reversion":equal(mr),
              "relative-strength":equal(relative,2),"risk-trend":risk*trend,
              "ensemble":(equal(trend)+equal(don)+equal(mr)+equal(relative,2))/4}
-    periods=[("early",pd.Timestamp("2020-12-01",tz="UTC"),pd.Timestamp("2023-12-01",tz="UTC")),
+    periods=[("early",data.START,pd.Timestamp("2023-12-01",tz="UTC")),
              ("late",pd.Timestamp("2023-12-01",tz="UTC"),data.END),
              ("full",data.START,data.END)]
     results=[]
@@ -82,7 +109,7 @@ def main():
                 r=dict(strategy=name,period=label,cost_multiplier=mult,return_pct=float((curve[-1]/1000-1)*100),max_drawdown_pct=float(dd*100),sharpe=float(ret.mean()/ret.std()*np.sqrt(365)) if ret.std()>0 else None,orders=orders,turnover_usdt=turnover,mean_exposure_pct=float(np.mean(exposure)*100),final_equity=float(curve[-1]))
                 results.append(r);print(json.dumps(r,allow_nan=False),flush=True)
                 pd.DataFrame({"equity":curve},index=ix).to_csv(OUT/f"{name}-{label}-{mult}.csv")
-    report=dict(label="Shared cash daily unlevered long-only futures price proxy, weekly rebalance, no funding or spot execution verification; historical exploratory; daily-close drawdown only",symbols=SYMS,results=results)
+    report=dict(label="Shared cash daily unlevered long-only futures price proxy, weekly rebalance, no funding or spot execution verification; historical exploratory; daily-close drawdown only",symbols=SYMS,requested_start=original_start.isoformat(),actual_start=data.START.isoformat(),common_first=common_first.isoformat(),results=results)
     (OUT/"summary.json").write_text(json.dumps(report,indent=2,allow_nan=False))
     print("FINAL_PORTFOLIO",json.dumps(report,allow_nan=False),flush=True)
 if __name__=="__main__":
