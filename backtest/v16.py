@@ -6,8 +6,9 @@ import numpy as np
 import pandas as pd
 import requests
 
-START=pd.Timestamp("2023-12-10",tz="UTC")
-END=pd.Timestamp("2026-12-10",tz="UTC")
+# Use three complete archive years, ending at the latest complete calendar month.
+START=pd.Timestamp("2023-12-01",tz="UTC")
+END=pd.Timestamp("2026-12-01",tz="UTC")
 WARM=START-pd.Timedelta(days=40)
 BASE="https://data.binance.vision/data/futures/um/"
 OUT=Path("backtest-output"); OUT.mkdir(exist_ok=True)
@@ -57,7 +58,8 @@ def kline(raw,mark=False):
     return a.dropna().drop_duplicates("t").set_index("t").sort_index().loc[WARM:END-pd.Timedelta(minutes=1)]
 def combined(kind,mark=False):
     monthly=kline(load(kind,"1m"),mark)
-    missing=pd.date_range(WARM.floor("D"),END-pd.Timedelta(days=1),freq="D").difference(monthly.index.normalize().unique())
+    missing=monthly.index.to_series().groupby(monthly.index.normalize()).size().reindex(pd.date_range(WARM.floor("D"),END-pd.Timedelta(days=1),freq="D"),fill_value=0)
+    missing=missing[missing<1440].index
     parts=[monthly]
     for day in missing:
         stamp=day.strftime("%Y-%m-%d")
@@ -87,7 +89,17 @@ def main():
     a=combined("klines"); mark=combined("markPriceKlines",True)
     expected=pd.date_range(WARM,END-pd.Timedelta(minutes=1),freq="min")
     coverage={"expected_minutes":len(expected),"trade_minutes":len(a.index.intersection(expected)),"mark_minutes":len(mark.index.intersection(expected))}
-    if coverage["trade_minutes"]!=len(expected) or coverage["mark_minutes"]!=len(expected):raise RuntimeError("Kline gaps: "+str(coverage))
+    coverage["start_utc"]=START.isoformat()
+    coverage["end_exclusive_utc"]=END.isoformat()
+    coverage["missing_trade_sample"]=[str(t) for t in expected.difference(a.index)[:20]]
+    coverage["missing_mark_sample"]=[str(t) for t in expected.difference(mark.index)[:20]]
+    print("Kline coverage:",json.dumps(coverage),flush=True)
+    (OUT/"coverage.json").write_text(json.dumps(coverage,indent=2))
+    if coverage["trade_minutes"]!=len(expected):raise RuntimeError("Trade candle gaps: "+str(coverage))
+    if coverage["mark_minutes"]/len(expected)<.999:raise RuntimeError("Mark coverage below 99.9%")
+    a=a.reindex(expected)
+    mark=mark.reindex(expected) # missing mark candles remain NaN; no signals there
+    if not ((a.bv>=0)&(a.bv<=a.v)&(a.l>0)&(a.h>=a[["o","c"]].max(axis=1))&(a.l<=a[["o","c"]].min(axis=1))).all():raise RuntimeError("Invalid trade candle values")
     raw=load("metrics",daily=True)
     oi=pd.Series(pd.to_numeric(raw[2],errors="coerce").to_numpy(),index=pd.to_datetime(raw[0],utc=True,errors="coerce",format="mixed")).dropna()
     oi=oi[oi.index.notna()];oi=oi[~oi.index.duplicated(keep="last")].sort_index()
@@ -95,7 +107,7 @@ def main():
     oi=oi[oi>0]; change=oi/oi.reindex(oi.index-pd.Timedelta(hours=1)).set_axis(oi.index)-1
     fundingraw=load("fundingRate")
     funding=pd.Series(pd.to_numeric(fundingraw[2],errors="coerce").to_numpy(),index=timestamp(fundingraw[0])).dropna()
-    funding=funding[funding.index.notna()];funding=funding[~funding.index.duplicated(keep="last")].sort_index()
+    funding=funding[funding.index.notna()];funding.index=funding.index.round("min");funding=funding[~funding.index.duplicated(keep="last")].sort_index()
     # Daily funding settlement is not assumed to be zero when absent.
     intervals=funding.loc[START:END].index.to_series().diff().dropna()
     if len(intervals)==0 or intervals.max()>pd.Timedelta(hours=12) or funding.index.max()<END-pd.Timedelta(hours=12):raise RuntimeError("funding coverage incomplete")
@@ -107,13 +119,16 @@ def main():
         bars=bars[counts==n]
         joined[n]=indicators(bars).reindex(idx,method="ffill",tolerance=pd.Timedelta(minutes=n))
     x,b,c,h,f=[joined[n] for n in [1,5,15,60,240]]
-    oi.index+=pd.Timedelta(minutes=1);change.index+=pd.Timedelta(minutes=1)
+    oi.index+=pd.Timedelta(minutes=6);change.index+=pd.Timedelta(minutes=6) # conservative lag for archive timestamp convention changes
     o=change.reindex(idx,method="ffill",tolerance=pd.Timedelta(minutes=5))
     recent=oi.reindex(idx,method="ffill",tolerance=pd.Timedelta(minutes=5))
-    coverage["oi_minutes"]=int(recent.loc[START:END].notna().sum())
+    coverage["oi_minutes"]=int(recent.loc[START:END-pd.Timedelta(minutes=1)].notna().sum())
     coverage["oi_expected"]=int(((idx>=START)&(idx<END)).sum())
     coverage["oi_fraction"]=coverage["oi_minutes"]/coverage["oi_expected"]
-    if coverage["oi_fraction"]<.98:raise RuntimeError("OI coverage below 98%: "+str(coverage))
+    coverage["oi_change_fraction"]=float(o.loc[START:END-pd.Timedelta(minutes=1)].notna().mean())
+    print("OI coverage:",json.dumps(coverage),flush=True)
+    (OUT/"coverage.json").write_text(json.dumps(coverage,indent=2))
+    if min(coverage["oi_fraction"],coverage["oi_change_fraction"])<.98:raise RuntimeError("OI coverage below 98%: "+str(coverage))
     common=(c.adx>=25)&(b.vr>=1.3)&(o>0)&recent.notna()
     long=common&(c.e20>c.e50)&(h.score>=1)&(f.score>=0)&(b.score>=2)&b.rsi.between(50,70)&c.rsi.between(50,70)&(b.delta>0)&(b.hist>0)&(b.cvd>0)&(c.cvd>0)&(x.score>=0)&(b.c>b.hi)
     short=common&(c.e20<c.e50)&(h.score<=-1)&(f.score<=0)&(b.score<=-2)&b.rsi.between(30,50)&c.rsi.between(30,50)&(b.delta<0)&(b.hist<0)&(b.cvd<0)&(c.cvd<0)&(x.score<=0)&(b.c<b.lo)
@@ -136,12 +151,13 @@ def main():
         if pos:
             r=funding_map.get(t)
             if r is not None:
+                if not np.isfinite(mk[i-1]):raise RuntimeError("Missing settlement mark at "+str(t))
                 amount=-pos["s"]*pos["remain"]*mk[i-1]*r;cash+=amount;pos["net"]+=amount;pos["funding"]+=amount
         if pos is None and i>0 and i-1 in sigset:
             j=i-1;s=int(side[j]);key=(s,idx[j].floor("5min"))
             if key!=lastsignal:
                 lastsignal=key;en=op*(1+s*slip);st=stop[j];r=s*(en-st)
-                if r>0 and abs(en-entry[j])<=.25*atr[j] and s*(en-level[j])>=0:
+                if r>0 and r<=2*atr[j] and abs(en-entry[j])<=.25*atr[j] and s*(en-level[j])>=0 and (2.5*r-.0007*(en+en+s*2.5*r))/(r+.0007*(en+st))>=2:
                     q=min(cash*.01/(r+.0014*en),cash*5/en)
                     if q>0:
                         cost=q*en*fee;cash-=cost
@@ -170,7 +186,7 @@ def main():
     dd=eq.equity/eq.equity.cummax().clip(lower=1000)-1
     gains=tr.net[tr.net>0].sum();loss=-tr.net[tr.net<0].sum()
     daily=eq.equity.resample("D").last().pct_change().dropna()
-    result={"label":"V1.6 historical approximation: continuous EMA, minute mark, 5m OI, next open; not exact live parity","coverage":coverage,"signals":int(mask.sum()),"trades":len(tr),"final_equity":cash,"return_pct":(cash/1000-1)*100,"max_drawdown_pct":float(-dd.min()*100),"win_rate_pct":float((tr.net>0).mean()*100) if len(tr) else None,"profit_factor":float(gains/loss) if loss else None,"sharpe":float(daily.mean()/daily.std()*np.sqrt(365)) if daily.std()>0 else None,"funding_net":float(tr.funding.sum()),"long_trades":int((tr.side==1).sum()),"short_trades":int((tr.side==-1).sum())}
+    result={"label":"V1.6 historical approximation: continuous EMA, minute mark, 5m OI with 6m publication lag, next open; not exact live parity","coverage":coverage,"signals":int(mask.sum()),"trades":len(tr),"final_equity":cash,"return_pct":(cash/1000-1)*100,"max_drawdown_pct":float(-dd.min()*100),"win_rate_pct":float((tr.net>0).mean()*100) if len(tr) else None,"profit_factor":float(gains/loss) if loss else None,"sharpe":float(daily.mean()/daily.std()*np.sqrt(365)) if daily.std()>0 else None,"funding_net":float(tr.funding.sum()),"long_trades":int((tr.side==1).sum()),"short_trades":int((tr.side==-1).sum())}
     tr.to_csv(OUT/"trades.csv",index=False);eq.resample("D").last().to_csv(OUT/"equity_daily.csv")
     (OUT/"summary.json").write_text(json.dumps(result,indent=2,allow_nan=False))
     print(json.dumps(result,indent=2,allow_nan=False))
