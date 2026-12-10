@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "mode": "archive_based_frozen_prospective_paper",
+ "symbol": "BTCUSDT",
+ "model_sha256": "4ebde070e5facace862f456552b5d087b568a919afee091bd17a2530e99d26cc",
+ "prospective_start_utc": "2026-12-11",
+ "warmup_start_utc": "2026-08-13",
+ "cost_model": {
+  "name": "stress",
+  "fee": 0.001,
+  "slippage": 0.0004,
+  "daily_funding_charge": 0.0006
+ },
+ "frozen_candidates": [
+  {
+   "signal": "breakout20",
+   "stop_atr": 1.0,
+   "reward_risk": 2.0,
+   "leverage": 10
+  },
+  {
+   "signal": "breakout20_long_only",
+   "stop_atr": 1.0,
+   "reward_risk": 2.0,
+   "leverage": 10
+  },
+  {
+   "signal": "clearance_0.25",
+   "stop_atr": 1.0,
+   "reward_risk": 2.0,
+   "leverage": 10
+  },
+  {
+   "signal": "clearance_0.40",
+   "stop_atr": 1.0,
+   "reward_risk": 2.0,
+   "leverage": 10
+  }
+ ],
+ "readiness": {
+  "minimum_days": 180,
+  "minimum_trades_per_account": 20
+ },
+ "candle_checkpoint": {
+  "encoding": "zlib+base64/csv",
+  "sha256": "afe8f7c12f8cf74f040205e582ac7a3e21f023c0530def1ee91da380ee688763",
+  "data": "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"
+ },
+ "status": "awaiting_data",
+ "verified_through_utc": "2026-12-08",
+ "observed_days": 0,
+ "accounts": {
+  "breakout20": {
+   "final_equity": 1000.0,
+   "return_pct": 0.0,
+   "max_drawdown_pct": 0.0,
+   "trades": 0,
+   "closed_90_day_blocks": [],
+   "cagr_pct": null,
+   "sharpe": null
+  },
+  "breakout20_long_only": {
+   "final_equity": 1000.0,
+   "return_pct": 0.0,
+   "max_drawdown_pct": 0.0,
+   "trades": 0,
+   "closed_90_day_blocks": [],
+   "cagr_pct": null,
+   "sharpe": null
+  },
+  "clearance_0.25": {
+   "final_equity": 1000.0,
+   "return_pct": 0.0,
+   "max_drawdown_pct": 0.0,
+   "trades": 0,
+   "closed_90_day_blocks": [],
+   "cagr_pct": null,
+   "sharpe": null
+  },
+  "clearance_0.40": {
+   "final_equity": 1000.0,
+   "return_pct": 0.0,
+   "max_drawdown_pct": 0.0,
+   "trades": 0,
+   "closed_90_day_blocks": [],
+   "cagr_pct": null,
+   "sharpe": null
+  }
+ }
+}
