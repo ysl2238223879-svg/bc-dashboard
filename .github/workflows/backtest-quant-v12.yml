@@ -1,6 +1,9 @@
 name: Quant V12 bounded research
 on:
   workflow_dispatch:
+  schedule:
+    # 09:17 China time, with one later check for delayed monthly archives.
+    - cron: '17 1 8,15 * *'
   push:
     branches: [main]
     paths:
@@ -46,7 +49,7 @@ jobs:
           if [ -f report/latest.md ]; then
             cat report/latest.md >> "$GITHUB_STEP_SUMMARY"
           else
-            printf '%s\n' 'Identical fixed-window research already complete.' >> "$GITHUB_STEP_SUMMARY"
+            printf '%s\n' 'Identical source and completed monthly window already published.' >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Publish V12-only report
         run: |

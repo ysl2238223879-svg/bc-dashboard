@@ -101,6 +101,7 @@ def replay(market, candidate, window, costs):
     peak = INITIAL_EQUITY
     intraday_drawdown = 0.
     trades = stops = targets = 0
+    gross_pnl = modeled_cost = 0.
     max_margin = max_gross = max_risk = worst_loss = 0.
     bars = market.ohlc[window]
     for (op, hi, lo, close), atr, side in zip(
@@ -119,6 +120,9 @@ def replay(market, candidate, window, costs):
         exit_price = trade.stop if stopped else (target if reached_target else close)
 
         pnl = trade.quantity * net_per_unit(trade.entry, exit_price, side, costs)
+        gross = trade.quantity * side * (exit_price - op)
+        gross_pnl += gross
+        modeled_cost += gross - pnl
         net_equity = equity + pnl
         worst_mark = trade.stop if stopped else adverse
         best_mark = target if reached_target else favorable
@@ -143,7 +147,8 @@ def replay(market, candidate, window, costs):
         raise RuntimeError("simulated position risk constraint violated")
     return {
         **metrics(curve), "days": len(bars), "trades": trades, "stops": stops,
-        "targets": targets, "max_margin_pct": max_margin * 100,
+        "targets": targets, "gross_pnl_usdt": float(gross_pnl),
+        "modeled_cost_usdt": float(modeled_cost), "max_margin_pct": max_margin * 100,
         "max_gross_pct": max_gross * 100, "max_planned_loss_pct": max_risk * 100,
         "worst_loss_pct": worst_loss * 100,
         "intraday_drawdown_upper_pct": intraday_drawdown * 100,

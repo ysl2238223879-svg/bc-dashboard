@@ -1,10 +1,13 @@
+from datetime import date
 from hashlib import sha256
 import unittest
 
 import numpy as np
 import pandas as pd
 
-from research.quant_v12 import candle_id, feedback, queue, retry, unique
+from research.quant_v12 import (
+    candle_id, feedback, already_complete, next_open_signal, queue, retry, unique, windows_for,
+)
 from research.quant_v12_sim import Candidate, COSTS, Market, metrics, replay, size_trade
 
 
@@ -30,6 +33,37 @@ class RiskTests(unittest.TestCase):
 
     def test_initial_loss_is_counted_in_drawdown(self):
         self.assertAlmostEqual(metrics([1000, 990])["max_drawdown_pct"], 1.)
+
+
+class RollingResearchTests(unittest.TestCase):
+    def test_first_of_month_uses_only_previous_complete_months(self):
+        windows = windows_for(date(2027, 1, 1))
+        self.assertEqual(windows["full"], ("2021-01-01", "2027-01-01"))
+        self.assertEqual(windows["development"], ("2021-01-01", "2023-01-01"))
+        self.assertEqual(windows["validation_2"], ("2025-01-01", "2027-01-01"))
+
+    def test_new_month_reopens_queue_even_with_identical_source(self):
+        current = windows_for(date(2026, 12, 8))
+        old = {"status": "complete", "source_id": "abc", "windows_utc_end_exclusive":
+               {key: list(window) for key, window in current.items()}}
+        self.assertTrue(already_complete(old, "abc", current))
+        self.assertFalse(already_complete(old, "different", current))
+        self.assertFalse(already_complete(old, "abc", windows_for(date(2027, 1, 8))))
+
+    def test_persistent_condition_only_trades_at_next_open_after_each_transition(self):
+        long = pd.Series([False, True, True, True, False, True, True])
+        short = pd.Series([False, False, False, False, True, False, False])
+        self.assertEqual(next_open_signal(long, short).tolist(), [0, 0, 1, 0, 0, -1, 1])
+
+    def test_gross_and_cost_reconcile_without_changing_executed_trades(self):
+        market = Market(pd.date_range("2021-01-01", periods=1),
+                        np.array([[100., 104., 99., 103.]]),
+                        np.array([.02]), {"test": np.array([1])})
+        row = replay(market, Candidate("test", 1., 2., 10), slice(None), COSTS[0])
+        self.assertGreater(row["gross_pnl_usdt"], 0)
+        self.assertGreater(row["modeled_cost_usdt"], 0)
+        self.assertAlmostEqual(row["final_equity"] - 1000,
+                               row["gross_pnl_usdt"] - row["modeled_cost_usdt"])
 
 
 class QueueTests(unittest.TestCase):
