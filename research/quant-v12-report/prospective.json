@@ -1,5 +1,5 @@
 {
- "schema": 1,
+ "schema": 2,
  "mode": "archive_based_frozen_prospective_paper",
  "symbol": "BTCUSDT",
  "model_sha256": "4ebde070e5facace862f456552b5d087b568a919afee091bd17a2530e99d26cc",
@@ -53,38 +53,93 @@
   "breakout20": {
    "final_equity": 1000.0,
    "return_pct": 0.0,
-   "max_drawdown_pct": 0.0,
    "trades": 0,
+   "max_drawdown_pct": 0.0,
    "closed_90_day_blocks": [],
+   "open_90_day_block": null,
    "cagr_pct": null,
    "sharpe": null
   },
   "breakout20_long_only": {
    "final_equity": 1000.0,
    "return_pct": 0.0,
-   "max_drawdown_pct": 0.0,
    "trades": 0,
+   "max_drawdown_pct": 0.0,
    "closed_90_day_blocks": [],
+   "open_90_day_block": null,
    "cagr_pct": null,
    "sharpe": null
   },
   "clearance_0.25": {
    "final_equity": 1000.0,
    "return_pct": 0.0,
-   "max_drawdown_pct": 0.0,
    "trades": 0,
+   "max_drawdown_pct": 0.0,
    "closed_90_day_blocks": [],
+   "open_90_day_block": null,
    "cagr_pct": null,
    "sharpe": null
   },
   "clearance_0.40": {
    "final_equity": 1000.0,
    "return_pct": 0.0,
-   "max_drawdown_pct": 0.0,
    "trades": 0,
+   "max_drawdown_pct": 0.0,
    "closed_90_day_blocks": [],
+   "open_90_day_block": null,
    "cagr_pct": null,
    "sharpe": null
   }
- }
+ },
+ "comparisons": {
+  "breakout20": {
+   "vs_bilateral_pp": 0.0,
+   "vs_long_only_pp": 0.0
+  },
+  "breakout20_long_only": {
+   "vs_bilateral_pp": 0.0,
+   "vs_long_only_pp": 0.0
+  },
+  "clearance_0.25": {
+   "vs_bilateral_pp": 0.0,
+   "vs_long_only_pp": 0.0
+  },
+  "clearance_0.40": {
+   "vs_bilateral_pp": 0.0,
+   "vs_long_only_pp": 0.0
+  }
+ },
+ "short_audit": {
+  "clearance_0.25": {
+   "trades": [],
+   "avoided_losses_usdt": 0,
+   "foregone_profits_usdt": 0,
+   "omitted_baseline_net_usdt": 0
+  },
+  "clearance_0.40": {
+   "trades": [],
+   "avoided_losses_usdt": 0,
+   "foregone_profits_usdt": 0,
+   "omitted_baseline_net_usdt": 0
+  }
+ },
+ "contribution_sensitivity": {
+  "breakout20": {
+   "drop_1": null,
+   "drop_2": null
+  },
+  "breakout20_long_only": {
+   "drop_1": null,
+   "drop_2": null
+  },
+  "clearance_0.25": {
+   "drop_1": null,
+   "drop_2": null
+  },
+  "clearance_0.40": {
+   "drop_1": null,
+   "drop_2": null
+  }
+ },
+ "preliminary_review": null
 }
