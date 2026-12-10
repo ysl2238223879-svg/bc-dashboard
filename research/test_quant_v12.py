@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 
 from research.quant_v12 import (
-    candle_id, feedback, already_complete, next_open_signal, queue, retry, unique, windows_for,
+    candle_id, feedback, already_complete, next_open_signal, queue, retry, short_filter, unique, windows_for,
 )
 from research.quant_v12_sim import Candidate, COSTS, Market, metrics, replay, size_trade
 
@@ -55,15 +55,23 @@ class RollingResearchTests(unittest.TestCase):
         short = pd.Series([False, False, False, False, True, False, False])
         self.assertEqual(next_open_signal(long, short).tolist(), [0, 0, 1, 0, 0, -1, 1])
 
+    def test_short_confirmation_uses_signal_day_and_leaves_longs_untouched(self):
+        signals = pd.Series([0, -1, 0, -1, 1, 0])
+        confirmation = pd.Series([True, False, False, True, False, True])
+        self.assertEqual(short_filter(signals, confirmation).tolist(), [0, -1, 0, 0, 1, 0])
+
     def test_gross_and_cost_reconcile_without_changing_executed_trades(self):
         market = Market(pd.date_range("2021-01-01", periods=1),
                         np.array([[100., 104., 99., 103.]]),
                         np.array([.02]), {"test": np.array([1])})
-        row = replay(market, Candidate("test", 1., 2., 10), slice(None), COSTS[0])
+        trades = []
+        row = replay(market, Candidate("test", 1., 2., 10), slice(None), COSTS[0], trades)
         self.assertGreater(row["gross_pnl_usdt"], 0)
         self.assertGreater(row["modeled_cost_usdt"], 0)
         self.assertAlmostEqual(row["final_equity"] - 1000,
                                row["gross_pnl_usdt"] - row["modeled_cost_usdt"])
+        self.assertEqual((trades[0]["date"], trades[0]["side"]), ("2021-01-01", 1))
+        self.assertAlmostEqual(trades[0]["net_pnl_usdt"], row["final_equity"] - 1000)
 
 
 class QueueTests(unittest.TestCase):

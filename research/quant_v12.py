@@ -16,8 +16,10 @@ import pandas as pd
 from research.quant_v12_sim import Candidate, COSTS, Market, replay
 
 SYMBOL = "BTCUSDT"
-SIGNALS = ("breakout20", "breakout55", "pullback20", "pullback20_momentum",
-           "rsi_reclaim40", "rsi_reclaim45")
+CONTROL_SIGNALS = ("breakout20", "breakout20_long_only", "breakout20_short_only")
+FILTERED_SIGNALS = ("breakout20_short_slope", "breakout20_short_clearance",
+                    "breakout20_short_both")
+BASELINE = Candidate("breakout20", 1., 2., 10)
 WORKERS = 2
 MAX_EXPERIMENTS = 16
 MAX_DAILY_FALLBACK = 6
@@ -54,31 +56,28 @@ def next_open_signal(long, short):
                      index=long.index).shift(fill_value=0)
 
 
+def short_filter(signal, confirmation):
+    """Apply a close-of-signal-day filter to the already lagged entry events."""
+    return signal.where((signal != -1) | confirmation.shift(fill_value=False), 0)
+
+
 def research_signals(candles, indicators):
     close = candles.c
     average = close.rolling(100).mean()
-    uptrend = close > average
-    downtrend = close < average
-    momentum = close.pct_change(20)
-    above_fast = close > indicators.e20
-    below_fast = close < indicators.e20
-    reclaim = above_fast & ~above_fast.shift(fill_value=False)
-    reject = below_fast & ~below_fast.shift(fill_value=False)
-    signals = {}
-    for period in (20, 55):
-        upper = candles.h.shift().rolling(period).max()
-        lower = candles.l.shift().rolling(period).min()
-        signals[f"breakout{period}"] = next_open_signal(
-            uptrend & (close > upper), downtrend & (close < lower))
-    signals["pullback20"] = next_open_signal(uptrend & reclaim, downtrend & reject)
-    signals["pullback20_momentum"] = next_open_signal(
-        uptrend & reclaim & (momentum > 0), downtrend & reject & (momentum < 0))
-    rsi = indicators.rsi
-    for threshold in (40, 45):
-        ceiling = 100 - threshold
-        signals[f"rsi_reclaim{threshold}"] = next_open_signal(
-            uptrend & (rsi.shift() < threshold) & (rsi >= threshold),
-            downtrend & (rsi.shift() > ceiling) & (rsi <= ceiling))
+    upper = candles.h.shift().rolling(20).max()
+    lower = candles.l.shift().rolling(20).min()
+    baseline = next_open_signal((close > average) & (close > upper),
+                                (close < average) & (close < lower))
+    falling_average = average < average.shift(20)
+    clearance = lower - close >= .25 * indicators.atr.shift()
+    signals = {
+        "breakout20": baseline,
+        "breakout20_long_only": baseline.clip(lower=0),
+        "breakout20_short_only": baseline.clip(upper=0),
+        "breakout20_short_slope": short_filter(baseline, falling_average),
+        "breakout20_short_clearance": short_filter(baseline, clearance),
+        "breakout20_short_both": short_filter(baseline, falling_average & clearance),
+    }
     return {name: signal.to_numpy() for name, signal in signals.items()}
 
 
@@ -153,12 +152,14 @@ def unique(candidates):
 
 
 def queue():
-    return [Candidate(signal, stop, 2., 10) for signal, stop in product(SIGNALS, (1., 1.5))]
+    return [Candidate(signal, stop, 2., 10) for signal, stop in product(CONTROL_SIGNALS + FILTERED_SIGNALS, (1., 1.5))]
 
 
 def feedback(results):
     ranked = []
     for candidate, scenarios in results:
+        if candidate.signal not in FILTERED_SIGNALS:
+            continue
         early = scenarios["development"]
         stressed = early["stress"]
         if min(early["base"]["trades"], stressed["trades"]) >= MIN_TRADES and stressed["sharpe"] is not None:
@@ -181,6 +182,31 @@ def retry(task):
             time.sleep(.25)
 
 
+def direction_totals(trades):
+    totals = {}
+    for label, sign in (("long", 1), ("short", -1)):
+        side = [trade for trade in trades if trade["side"] == sign]
+        totals[label] = {
+            "trades": len(side),
+            **{field: sum(trade[field] for trade in side) for field in
+               ("gross_pnl_usdt", "modeled_cost_usdt", "net_pnl_usdt")},
+        }
+    return totals
+
+
+def baseline_attribution(trades, start, end, split_latest):
+    totals = {"total": direction_totals(trades)}
+    if split_latest:
+        midpoint = (pd.Timestamp(start) + pd.DateOffset(years=1)).date().isoformat()
+        totals["subperiods"] = {
+            f"{start} / {midpoint}": direction_totals(
+                [trade for trade in trades if trade["date"] < midpoint]),
+            f"{midpoint} / {end}": direction_totals(
+                [trade for trade in trades if trade["date"] >= midpoint]),
+        }
+    return totals
+
+
 def evaluate(market, candidate, windows, windows_to_run):
     def run():
         scenarios = {}
@@ -188,8 +214,14 @@ def evaluate(market, candidate, windows, windows_to_run):
             start, end = windows[name]
             left = market.dates.searchsorted(pd.Timestamp(start, tz="UTC"))
             right = market.dates.searchsorted(pd.Timestamp(end, tz="UTC"))
-            scenarios[name] = {costs.name: replay(market, candidate, slice(left, right), costs)
-                               for costs in COSTS}
+            scenarios[name] = {}
+            for costs in COSTS:
+                trades = [] if candidate == BASELINE else None
+                result = replay(market, candidate, slice(left, right), costs, trades)
+                if trades is not None:
+                    result["attribution"] = baseline_attribution(
+                        trades, start, end, split_latest=name == "validation_2")
+                scenarios[name][costs.name] = result
         return scenarios
 
     return retry(run)
@@ -244,7 +276,7 @@ def research(market, coverage, source, windows):
                      "wave": "initial" if candidate in initial else "feedback",
                      "eligible": not failures, "failed_gates": failures, "scenarios": scenarios})
     return {
-        "schema": 2, "strategy_revision": 2, "status": "complete", "source_id": source, "coverage": coverage,
+        "schema": 3, "strategy_revision": 3, "status": "complete", "source_id": source, "coverage": coverage,
         "windows_utc_end_exclusive": windows, "costs": [asdict(cost) for cost in COSTS],
         "gates": {"cagr_pct_min": CAGR_GATE, "drawdown_pct_max": DRAWDOWN_GATE,
                   "sharpe_min": SHARPE_GATE, "trades_min": MIN_TRADES},
@@ -255,13 +287,39 @@ def research(market, coverage, source, windows):
     }
 
 
+def attribution_markdown(report):
+    baseline = next(row["scenarios"] for row in report["experiments"]
+                    if row["config"] == asdict(BASELINE))
+    lines = [
+        "", "## 原版 20 日突破的多空归因", "",
+        "各成本档分别定仓。毛损益按各情景已模拟的数量和未加滑点的参考价计算，费用从对应毛损益扣除。"
+        "分段净损益是对应回放账户内的贡献。最近两年内的年度切片共享净值路径。", "",
+        "| 窗口（UTC，终点不含） | 成本 | 方向 | 笔数 | 毛损益 USDT | 模型成本 USDT | 净损益 USDT |",
+        "|---|---|---|---:|---:|---:|---:|",
+    ]
+    for window, models in baseline.items():
+        for cost, result in models.items():
+            start, end = report["windows_utc_end_exclusive"][window]
+            attribution = result["attribution"]
+            sections = {f"{start} / {end}": attribution["total"], **attribution.get("subperiods", {})}
+            for label, sides in sections.items():
+                for direction, row in sides.items():
+                    side = "多" if direction == "long" else "空"
+                    lines.append(
+                        f"| {label} | {cost} | {side} | {row['trades']} | "
+                        f"{row['gross_pnl_usdt']:.2f} | {row['modeled_cost_usdt']:.2f} | "
+                        f"{row['net_pnl_usdt']:.2f} |"
+                    )
+    return lines
+
+
 def markdown(report):
     coverage = report["coverage"]
     windows = report["windows_utc_end_exclusive"]
     start, split_1 = windows["development"]
     split_2, end = windows["validation_2"]
     lines = [
-        "# Quant V12 第二版策略滚动研究报告", "",
+        "# Quant V12 第三轮策略滚动研究报告", "",
         f"生成时间（UTC）{report['generated_utc']}。数据为 {SYMBOL} 永续合约 "
         f"{coverage['candles_including_warmup']} 根连续日线（含预热），归档下载校验 SHA-256。", "",
         f"初始实验 {report['initial_count']} 组，反馈实验 {report['feedback_count']} 组，"
@@ -270,11 +328,11 @@ def markdown(report):
         "模型内盘中回撤上界均 ≤20%、夏普 ≥1.5、至少交易 20 笔。夏普以零无风险利率和 365 天年化。", "",
         f"本轮六年窗口为 {start} 至 {end}（UTC，终点不含）。反馈只用 {start} 至 {split_1} "
         f"开发段的压力夏普。后续分别在 {split_1} 至 {split_2}、{split_2} 至 {end} 两段独立重置净值，"
-        "并另跑连续六年。首轮归因影响了本轮的策略设计，重叠历史窗口只用于探索。", "",
-        "第二轮以新突破、趋势回踩后重新穿越 EMA20、RSI 回归作进场事件。"
-        "趋势方向由 100 日均线确定，另比较带 20 日动量确认的回踩。"
-        "条件持续成立期间保持空仓，直到出现新事件。"
-        "首轮成本归因及策略变更依据见 [第二轮研究记录](../quant-v12-round-02.md)。", "",
+        "并另跑连续六年。前两轮归因影响了本轮的策略设计，重叠历史窗口只用于探索。", "",
+        "第三轮保留原版双向 20 日突破，以及纯多、纯空对照。过滤候选只调整空头，"
+        "分别要求 SMA100 较 20 日前下降、收盘价低于突破线至少 0.25 倍上一日 ATR，或同时满足两项。"
+        "确认使用产生突破信号的当日收盘数据，隔日开盘执行，被过滤的信号不延期补单。"
+        "只有过滤方案参与开发段反馈选参。调整依据见 [第三轮研究记录](../quant-v12-round-03.md)。", "",
         "| 信号 | 止损 ATR | 目标 R | 批次 | 六年基础笔数 | 毛损益 USDT | 模型成本 USDT | 基础 CAGR | 基础日回撤 | 压力 CAGR | 压力夏普 | 全部通过 |",
         "|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---|",
     ]
@@ -289,6 +347,7 @@ def markdown(report):
             f"{base['cagr_pct']:.2f}% | {base['max_drawdown_pct']:.2f}% | {stress['cagr_pct']:.2f}% | "
             f"{sharpe} | {'是' if row['eligible'] else '否'} |"
         )
+    lines.extend(attribution_markdown(report))
     lines.extend([
         "", "信号按上一日收盘计算，下一日开盘模拟成交，每日收盘前平仓。逐仓单持仓，"
         "保证金 ≤净值 10%，杠杆 ≤10 倍，合计名义敞口 ≤净值 100%，计划单笔损失含模型成本 ≤净值 1%。"

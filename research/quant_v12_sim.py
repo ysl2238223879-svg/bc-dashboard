@@ -95,7 +95,7 @@ def metrics(curve):
     }
 
 
-def replay(market, candidate, window, costs):
+def replay(market, candidate, window, costs, trade_log=None):
     """Enter at the next open, then stop, take profit, or exit at the daily close."""
     curve = [INITIAL_EQUITY]
     peak = INITIAL_EQUITY
@@ -104,8 +104,9 @@ def replay(market, candidate, window, costs):
     gross_pnl = modeled_cost = 0.
     max_margin = max_gross = max_risk = worst_loss = 0.
     bars = market.ohlc[window]
-    for (op, hi, lo, close), atr, side in zip(
-            bars, market.atr_fraction[window], market.signals[candidate.signal][window]):
+    for day, (op, hi, lo, close), atr, side in zip(
+            market.dates[window], bars, market.atr_fraction[window],
+            market.signals[candidate.signal][window]):
         equity = curve[-1]
         if side == 0:
             curve.append(equity)
@@ -123,6 +124,12 @@ def replay(market, candidate, window, costs):
         gross = trade.quantity * side * (exit_price - op)
         gross_pnl += gross
         modeled_cost += gross - pnl
+        if trade_log is not None:
+            trade_log.append({
+                "date": day.date().isoformat(), "side": int(side), "gross_pnl_usdt": float(gross),
+                "modeled_cost_usdt": float(gross - pnl), "net_pnl_usdt": float(pnl),
+                "exit": "stop" if stopped else ("target" if reached_target else "close"),
+            })
         net_equity = equity + pnl
         worst_mark = trade.stop if stopped else adverse
         best_mark = target if reached_target else favorable
