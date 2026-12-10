@@ -165,7 +165,7 @@ def main():
         approved=passed(hold,60,1.2) and passed(stress,60,1.1)
         # Full-period curve is descriptive only, after candidate lock.
         run(selected,("full-descriptive",data.START,data.END))
-    report=dict(label="Quant V3 historical temporal split; previously studied history; not prospective validation",candidate_count=len(configs),oi_coverage=oi_coverage,train_pass=[c["name"] for c in eligible],validation_tested=[c["name"] for c in top],selected=selected["name"] if selected else None,holdout_and_stress_pass=approved,results=results)
+    report=dict(label="Quant V3 historical temporal split; previously studied history; not prospective validation",candidate_count=len(configs),oi_coverage=oi_coverage,train_pass=[c["name"] for c in eligible],validation_tested=[c["name"] for c in top],selected=selected["name"] if selected else None,holdout_and_stress_pass=bool(approved),results=results)
     (OUT/"summary.json").write_text(json.dumps(report,indent=2,allow_nan=False))
     print("FINAL_SELECTION",json.dumps({k:v for k,v in report.items() if k!="results"}),flush=True)
 if __name__=="__main__":
