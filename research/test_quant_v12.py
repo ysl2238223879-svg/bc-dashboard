@@ -1,10 +1,11 @@
+from hashlib import sha256
 import unittest
 
 import numpy as np
 import pandas as pd
 
-from quant_v12 import feedback, queue, retry, unique
-from quant_v12_sim import Candidate, COSTS, Market, metrics, replay, size_trade
+from research.quant_v12 import candle_id, feedback, queue, retry, unique
+from research.quant_v12_sim import Candidate, COSTS, Market, metrics, replay, size_trade
 
 
 class RiskTests(unittest.TestCase):
@@ -32,6 +33,10 @@ class RiskTests(unittest.TestCase):
 
 
 class QueueTests(unittest.TestCase):
+    def test_candle_digest_uses_canonical_lf(self):
+        candles = pd.DataFrame({"o": [100.], "h": [101.], "l": [99.], "c": [100.]})
+        expected = sha256(b",o,h,l,c\n0,100,101,99,100\n").hexdigest()
+        self.assertEqual(candle_id(candles), expected)
     def test_duplicate_candidates_do_not_reenter_followup(self):
         first = queue()
         self.assertEqual(unique(first + first), first)

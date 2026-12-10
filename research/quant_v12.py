@@ -12,7 +12,7 @@ import time
 import numpy as np
 import pandas as pd
 
-from quant_v12_sim import Candidate, COSTS, Market, replay
+from research.quant_v12_sim import Candidate, COSTS, Market, replay
 
 SYMBOL = "BTCUSDT"
 START = "2020-12-01"
@@ -43,8 +43,13 @@ def digest(value):
 
 def source_id():
     folder = Path(__file__).resolve().parent
-    return digest({name: (folder / name).read_text(encoding="utf-8")
-                   for name in ("quant_v12.py", "quant_v12_sim.py", "v16.py")})
+    paths = (folder / "quant_v12.py", folder / "quant_v12_sim.py", folder.parent / "backtest/v16.py")
+    return digest({path.name: path.read_text(encoding="utf-8") for path in paths})
+
+
+def candle_id(ohlc):
+    payload = ohlc.to_csv(float_format="%.12g", lineterminator="\n")
+    return sha256(payload.encode("utf-8")).hexdigest()
 
 
 def archive_path(day):
@@ -52,7 +57,7 @@ def archive_path(day):
 
 
 def load_market(cache):
-    import v16 as archive
+    from backtest import v16 as archive
 
     archive.CACHE = cache
     cache.mkdir(parents=True, exist_ok=True)
@@ -102,7 +107,7 @@ def load_market(cache):
     coverage = {
         "source": archive.BASE, "symbol": SYMBOL, "candles_including_warmup": len(expected),
         "warmup_start": expected[0].isoformat(), "end_exclusive": archive.END.isoformat(),
-        "normalized_ohlc_sha256": sha256(ohlc.to_csv(float_format="%.12g").encode()).hexdigest(),
+        "normalized_ohlc_sha256": candle_id(ohlc),
         "archive_files": archive.manifest, "daily_fallback_count": len(paths),
     }
     return market, coverage
