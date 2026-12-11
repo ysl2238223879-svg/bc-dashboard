@@ -1,0 +1,22 @@
+name: V12 isolated risk buffer 01
+on:
+  push:
+    branches: [research/v12-risk-buffer-01]
+    paths: ['research/v12_risk_buffer_01.py', '.github/workflows/v12-risk-buffer-01.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 pandas==2.2.3 requests==2.32.3
+      - run: python -m research.v12_risk_buffer_01
+      - uses: actions/upload-artifact@v4
+        with:
+          name: risk-buffer-results
+          path: risk-buffer-results.json
