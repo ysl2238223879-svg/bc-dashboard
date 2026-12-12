@@ -2,7 +2,7 @@
   "schema": 1,
   "mode": "delayed-archive-paper",
   "start": "2026-12-11T00:00:00+00:00",
-  "generated_at": "2026-12-10T08:28:30.531184+00:00",
+  "generated_at": "2026-12-12T01:43:06.329620+00:00",
   "accounts": [
     {
       "strategy": "risk-trend-combined",
