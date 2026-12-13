@@ -5,6 +5,8 @@ on:
     paths:
       - '.github/workflows/research-short-sample.yml'
       - 'research/test_short_sample_volatility.py'
+      - 'backtest/quant_v10.py'
+      - 'backtest/quant_v11.py'
 permissions:
   contents: read
 jobs:
@@ -18,5 +20,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - run: pip install numpy pandas
+      - run: |
+          python - <<'PY'
+          import ast, json, pathlib
+          import numpy as np
+          import pandas as pd
+          for path in ('backtest/quant_v10.py', 'backtest/quant_v11.py'):
+              tree = ast.parse(pathlib.Path(path).read_text())
+              matches = [n.value for n in ast.walk(tree) if isinstance(n, ast.keyword) and n.arg == 'realized_vol_pct']
+              assert len(matches) == 1, path
+              code = compile(ast.Expression(matches[0]), path, 'eval')
+              for values, expected in [([], None), ([0.01], None), ([0.,0.], 0.), ([0.01,-0.01], np.sqrt(2)*0.01*np.sqrt(365)*100)]:
+                  result = eval(code, {'np':np,'rets':pd.Series(values,dtype=float)})
+                  assert (result is None if expected is None else np.isclose(result,expected)), (path,values,result)
+                  print(path, len(values), json.dumps({'vol':result},allow_nan=False))
+          PY
       - run: python research/test_short_sample_volatility.py
       - run: python research/audit_v12_report_identities.py
