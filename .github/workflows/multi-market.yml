@@ -5,8 +5,6 @@ on:
     paths:
       - 'market/multi_market.py'
       - '.github/workflows/multi-market.yml'
-  schedule:
-    - cron: '12 * * * *'
 permissions:
   contents: write
 concurrency:
