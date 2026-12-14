@@ -42,7 +42,19 @@ def ticker(e,s):
 def candles(e,s,i):
     minutes,ok,bit=FRAMES[i];dur=minutes*60000;p=params(e,s)
     if e=="OKX":raw=get(e,"/api/v5/market/candles",**p,bar=ok,limit=250)
-    else:raw=get(e,"/api/v2/mix/market/candles",**p,granularity=bit,limit=200)
+    else:
+        raw=get(e,"/api/v2/mix/market/candles",**p,granularity=bit,limit=200)
+        # Daily requests can be capped at 100; fetch preceding pages, no synthetic bars.
+        if i=="1d":
+            merged={int(row[0]):row for row in raw}
+            for _ in range(3):
+                if len(merged)>=200:break
+                end=min(merged)
+                older=get(e,"/api/v2/mix/market/history-candles",**p,granularity=bit,limit=100,endTime=end)
+                additions={int(row[0]):row for row in older if int(row[0])<end}
+                if not additions:break
+                merged.update(additions)
+            raw=list(merged.values())
     wall=now()
     rows=sorted([r for r in raw if int(r[0])+dur<=wall and (e!="OKX" or str(r[8])=="1")],key=lambda r:int(r[0]))
     if len(rows)<145:raise ValueError("fewer than 145 closed candles")
