@@ -1,0 +1,115 @@
+name: One-off exchange connectivity probe
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/exchange-connectivity-probe.yml'
+permissions:
+  contents: read
+concurrency:
+  group: exchange-connectivity-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        exchange: [okx, bitget, bybit]
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.5 websocket-client==1.8.0
+      - name: Probe public market endpoints
+        env:
+          EXCHANGE: ${{ matrix.exchange }}
+        run: |
+          python - <<'PY'
+          import os, json, time, requests, websocket
+          e=os.environ["EXCHANGE"]
+          syms=["XAUUSDT","XAGUSDT","ETHUSDT","BTCUSDT"]
+          base={"okx":"https://www.okx.com","bitget":"https://api.bitget.com","bybit":"https://api.bybit.com"}[e]
+          def probe(path,params,check):
+              start=time.monotonic()
+              try:
+                  r=requests.get(base+path,params=params,timeout=8)
+                  r.raise_for_status()
+                  j=r.json()
+                  code=j.get("code",j.get("retCode"))
+                  if str(code) not in ("0","00000"):raise ValueError("API "+str(code)+" "+str(j.get("msg",j.get("retMsg",""))))
+                  data=j["result"]["list"] if e=="bybit" else j["data"]
+                  if not data:raise ValueError("empty")
+                  result=check(data,j)
+                  return {"ok":True,"ms":round((time.monotonic()-start)*1000),"http":r.status_code,**result}
+              except Exception as ex:
+                  return {"ok":False,"error":str(ex)[:200]}
+          def timestamp(v,maxage):
+              ts=int(v)
+              age=round(time.time()-ts/1000,1)
+              return {"ts":ts,"age_s":age,"fresh":-10<=age<=maxage}
+          def ticker(d,j,s):
+              x=d[0]
+              if x.get("instId",x.get("symbol"))!=s:raise ValueError("symbol mismatch")
+              p=float(x.get("last",x.get("lastPr",x.get("lastPrice"))))
+              if not p>0:raise ValueError("invalid price")
+              return {"last":p,**timestamp(x.get("ts",j.get("time")),60),**{k:x[k] for k in ("markPrice","fundingRate","openInterest","holdingAmount","indexPrice") if k in x}}
+          def bars(d,j,m):
+              newest=max(int(x[0]) for x in d)
+              for x in d:
+                  if not float(x[3])<=min(float(x[1]),float(x[4]))<=max(float(x[1]),float(x[4]))<=float(x[2]):raise ValueError("invalid OHLC")
+              return {"rows":len(d),**timestamp(newest,m*60+120)}
+          def field(d,j,keys):
+              x=d[0]
+              val={k:x[k] for k in keys if k in x and x[k] not in ("",None)}
+              if not val:raise ValueError("missing field")
+              t=x.get("ts",x.get("timestamp",x.get("time",j.get("time",j.get("requestTime")))))
+              return {**val,**(timestamp(t,120) if t else {"fresh":None})}
+          def trades(d,j):
+              x=d[0];side=x.get("side",x.get("S"))
+              if side is None:raise ValueError("missing trade side")
+              t=x.get("ts",x.get("time",x.get("T")))
+              return {"rows":len(d),"side":side,**(timestamp(t,120) if t else {"fresh":None})}
+          for sym in syms:
+              s=sym.replace("USDT","-USDT-SWAP") if e=="okx" else sym
+              p={"instId":s} if e=="okx" else {"symbol":s,"productType":"USDT-FUTURES"} if e=="bitget" else {"symbol":s,"category":"linear"}
+              pre={"okx":"/api/v5/market/","bitget":"/api/v2/mix/market/","bybit":"/v5/market/"}[e]
+              r={"ticker":probe(pre+("tickers" if e=="bybit" else "ticker"),p,lambda d,j:ticker(d,j,s))}
+              for label,m,ok,bit,by in [("1m",1,"1m","1m","1"),("5m",5,"5m","5m","5"),("15m",15,"15m","15m","15"),("1h",60,"1H","1H","60"),("4h",240,"4H","4H","240"),("1d",1440,"1D","1D","D")]:
+                  q={**p,"limit":5,**({"bar":ok} if e=="okx" else {"granularity":bit} if e=="bitget" else {"interval":by})}
+                  r[label]=probe(pre+("kline" if e=="bybit" else "candles"),q,lambda d,j,m=m:bars(d,j,m))
+              if e=="okx":
+                  r["oi"]=probe("/api/v5/public/open-interest",{**p,"instType":"SWAP"},lambda d,j:field(d,j,("oi","oiCcy","oiUsd")))
+                  r["funding"]=probe("/api/v5/public/funding-rate",p,lambda d,j:field(d,j,("fundingRate","fundingTime")))
+                  r["mark"]=probe("/api/v5/public/mark-price",{**p,"instType":"SWAP"},lambda d,j:field(d,j,("markPx",)))
+              elif e=="bitget":
+                  # Ticker contains markPrice, fundingRate and holdingAmount.
+                  r["oi_funding_mark"]={k:r["ticker"][k] for k in ("markPrice","fundingRate","holdingAmount","fresh") if k in r["ticker"]}
+              else:
+                  r["oi_funding_mark"]={k:r["ticker"][k] for k in ("markPrice","fundingRate","openInterest","fresh") if k in r["ticker"]}
+              r["trades"]=probe(pre+({"okx":"trades","bitget":"fills","bybit":"recent-trade"}[e]),{**p,"limit":10},trades)
+              print("PROBE",e,sym,json.dumps(r,separators=(",",":")),flush=True)
+          # Public ticker WS; verify instrument and event timestamp, not merely handshake.
+          url={"okx":"wss://ws.okx.com:8443/ws/v5/public","bitget":"wss://ws.bitget.com/v2/ws/public","bybit":"wss://stream.bybit.com/v5/public/linear"}[e]
+          seen={}
+          try:
+              ws=websocket.create_connection(url,timeout=8)
+              args=[{"channel":"tickers","instId":s.replace("USDT","-USDT-SWAP")} for s in syms] if e=="okx" else [{"instType":"USDT-FUTURES","channel":"ticker","instId":s} for s in syms] if e=="bitget" else ["tickers."+s for s in syms]
+              ws.send(json.dumps({"op":"subscribe","args":args}))
+              until=time.monotonic()+12
+              while time.monotonic()<until and len(seen)<4:
+                  ws.settimeout(max(0.1,until-time.monotonic()))
+                  j=json.loads(ws.recv())
+                  if not j.get("data"):continue
+                  x=j["data"][0] if isinstance(j["data"],list) else j["data"]
+                  s=x.get("instId",x.get("symbol",j.get("arg",{}).get("instId")))
+                  if s:s=s.replace("-USDT-SWAP","USDT")
+                  v=x.get("last",x.get("lastPr",x.get("lastPrice")))
+                  t=x.get("ts",j.get("ts"))
+                  if s in syms and v and t and float(v)>0:
+                      seen[s]={"last":float(v),**timestamp(t,60)}
+              ws.close()
+          except Exception as ex:print("WS_ERROR",e,str(ex)[:200],flush=True)
+          print("WS_PROBE",e,json.dumps(seen),flush=True)
+          PY
