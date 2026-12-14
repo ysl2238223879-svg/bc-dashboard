@@ -1,0 +1,37 @@
+name: One-off multi-market publication check
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/multi-market-public-check.yml'
+permissions:
+  contents: read
+jobs:
+  public-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check browser JS syntax and published JSON
+        run: |
+          node --check market/multi-market.js
+          python - <<'PY'
+          import json, time, urllib.request
+          urls={
+            "page":"https://ysl2238223879-svg.github.io/bc-dashboard/",
+            "script":"https://ysl2238223879-svg.github.io/bc-dashboard/market/multi-market.js?v=2",
+            "pages_json":"https://ysl2238223879-svg.github.io/bc-dashboard/multi-market.json",
+            "raw_json":"https://raw.githubusercontent.com/ysl2238223879-svg/bc-dashboard/main/multi-market.json"
+          }
+          for k,url in urls.items():
+              try:
+                  req=urllib.request.Request(url+("&" if "?" in url else "?")+"verify="+str(int(time.time())),headers={"User-Agent":"MultiMarketValidation/1.0","Cache-Control":"no-cache"})
+                  with urllib.request.urlopen(req,timeout=12) as r:
+                      s=r.read().decode();out={"http":r.status}
+                  if k=="page":out.update(panel='id="multiMarket"' in s,version2='multi-market.js?v=2' in s,paper='id="quantPaper"' in s)
+                  elif k=="script":out.update(dual="Bitget" in s,bybit="Bybit" in s,failover="function schedule" in s)
+                  else:
+                      j=json.loads(s);out.update(schema=j["schema"],age_seconds=round(time.time()-j["generated_at"]/1000,1),assets={sym:{e:v["status"] for e,v in a["venues"].items()} for sym,a in j["assets"].items()})
+                  print("PUBLIC_CHECK",k,json.dumps(out),flush=True)
+              except Exception as e:print("PUBLIC_CHECK",k,json.dumps({"error":str(e)}),flush=True)
+          PY
