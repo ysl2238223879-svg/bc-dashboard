@@ -2,11 +2,12 @@
   "schema": 1,
   "mode": "delayed-archive-paper",
   "start": "2026-12-11T00:00:00+00:00",
-  "generated_at": "2026-12-12T01:43:06.329620+00:00",
+  "generated_at": "2026-12-15T05:25:44.486477+00:00",
   "accounts": [
     {
       "strategy": "risk-trend-combined",
-      "status": "not-started",
+      "status": "active",
+      "as_of": "2026-12-13T00:00:00+00:00",
       "cash": 1000.0,
       "equity": 1000.0,
       "positions": {
@@ -23,16 +24,17 @@
         "BNBUSDT": 0.0,
         "DOGEUSDT": 0.0
       },
+      "guard_scale": 1.0,
+      "peak": 1000.0,
       "orders": 0,
-      "as_of": null,
       "drawdown_pct": 0.0,
       "max_drawdown_pct": 0.0,
-      "guard_scale": 1.0,
       "recent_orders": []
     },
     {
       "strategy": "sma-fixed-10",
-      "status": "not-started",
+      "status": "active",
+      "as_of": "2026-12-13T00:00:00+00:00",
       "cash": 1000.0,
       "equity": 1000.0,
       "positions": {
@@ -49,38 +51,80 @@
         "BNBUSDT": 0.0,
         "DOGEUSDT": 0.0
       },
+      "guard_scale": 1.0,
+      "peak": 1000.0,
       "orders": 0,
-      "as_of": null,
       "drawdown_pct": 0.0,
       "max_drawdown_pct": 0.0,
-      "guard_scale": 1.0,
       "recent_orders": []
     },
     {
       "strategy": "basket-10",
-      "status": "not-started",
-      "cash": 1000.0,
-      "equity": 1000.0,
+      "status": "active",
+      "as_of": "2026-12-13T00:00:00+00:00",
+      "cash": 899.93,
+      "equity": 1001.1075265893533,
       "positions": {
-        "BTCUSDT": 0.0,
-        "ETHUSDT": 0.0,
-        "SOLUSDT": 0.0,
-        "BNBUSDT": 0.0,
-        "DOGEUSDT": 0.0
+        "BTCUSDT": 0.000426248193240471,
+        "ETHUSDT": 0.013799003711932,
+        "SOLUSDT": 0.3448870494912917,
+        "BNBUSDT": 0.045379257141560596,
+        "DOGEUSDT": 425.9850905218318
       },
       "position_values": {
-        "BTCUSDT": 0.0,
-        "ETHUSDT": 0.0,
-        "SOLUSDT": 0.0,
-        "BNBUSDT": 0.0,
-        "DOGEUSDT": 0.0
+        "BTCUSDT": 20.28992975856024,
+        "ETHUSDT": 20.28260359602037,
+        "SOLUSDT": 19.820658734264534,
+        "BNBUSDT": 20.383908515417605,
+        "DOGEUSDT": 20.400425985090525
       },
-      "orders": 0,
-      "as_of": null,
+      "guard_scale": 1.0,
+      "peak": 1001.1075265893533,
+      "orders": 5,
       "drawdown_pct": 0.0,
       "max_drawdown_pct": 0.0,
-      "guard_scale": 1.0,
-      "recent_orders": []
+      "recent_orders": [
+        {
+          "date": "2026-12-11T00:00:00+00:00",
+          "symbol": "BTCUSDT",
+          "side": "BUY",
+          "qty": 0.000426248193240471,
+          "reference_open": 46921.02,
+          "cost": 0.014000000000000002
+        },
+        {
+          "date": "2026-12-11T00:00:00+00:00",
+          "symbol": "ETHUSDT",
+          "side": "BUY",
+          "qty": 0.013799003711932,
+          "reference_open": 1449.38,
+          "cost": 0.014000000000000002
+        },
+        {
+          "date": "2026-12-11T00:00:00+00:00",
+          "symbol": "SOLUSDT",
+          "side": "BUY",
+          "qty": 0.3448870494912917,
+          "reference_open": 57.99,
+          "cost": 0.014000000000000002
+        },
+        {
+          "date": "2026-12-11T00:00:00+00:00",
+          "symbol": "BNBUSDT",
+          "side": "BUY",
+          "qty": 0.045379257141560596,
+          "reference_open": 440.73,
+          "cost": 0.014000000000000002
+        },
+        {
+          "date": "2026-12-11T00:00:00+00:00",
+          "symbol": "DOGEUSDT",
+          "side": "BUY",
+          "qty": 425.9850905218318,
+          "reference_open": 0.04695,
+          "cost": 0.014000000000000002
+        }
+      ]
     }
   ]
 }
