@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BC 行情台 V2.0 · 模拟交易</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/charts.js"></script>
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M5 11v20M15 5v22M25 1v20" stroke="currentColor" stroke-width="2" />
+          <path d="M5 16v10M15 10v12M25 5v11" stroke="currentColor" stroke-width="6" /></svg
+        ><em>BC</em> 行情台 V2.0
+      </h1>
+      <b class="badge">模拟交易</b>
+      <div class="system">
+        <span id="scan">正在连接</span><em id="timer"></em><span id="robot">AI</span
+        ><button id="switch" disabled>暂停</button>
+      </div>
+    </header>
+    <div id="alert" role="status" hidden></div>
+    <main>
+      <section class="market">
+        <div id="ticker"><strong>正在加载永续合约…</strong></div>
+        <nav id="frames">
+          <button>1m</button><button>5m</button><button>15m</button><button class="active">1H</button
+          ><button>4H</button><button>1D</button><button id="ma" title="显示或隐藏均线">ƒx 均线</button
+          ><button id="expand" title="切换全屏" aria-label="切换全屏">⛶</button>
+        </nav>
+        <div class="plot">
+          <div id="chart"></div>
+          <div id="legend"></div>
+        </div>
+      </section>
+      <aside>
+        <h2>行情列表 <small id="count"></small></h2>
+        <input
+          id="search"
+          type="search"
+          placeholder="搜索币种（如 BTC、ETH、SOL）"
+          aria-label="搜索币种"
+        />
+        <div class="row head">
+          <button id="fav">☆ 自选</button><button data-sort="last">最新价</button
+          ><button data-sort="change">24h涨跌 ↕</button>
+        </div>
+        <div id="list"></div>
+      </aside>
+    </main>
+    <div class="bottom">
+      <section class="order">
+        <h2>个人下单（模拟）</h2>
+        <div class="line"><span id="pair">逐仓</span><span>市价开仓</span></div>
+        <label
+          >保证金 <input type="number" id="margin" min="0" step="any" placeholder="输入金额" /><span
+            >USDT</span
+          ></label
+        >
+        <label
+          >杠杆 <input type="number" id="lever" step="1" min="1" value="1" /><span id="max"
+            >倍</span
+          ></label
+        >
+        <div class="line"><span>可用保证金</span><strong id="free">—</strong></div>
+        <div class="buttons">
+          <button id="long" disabled>开多（做多）</button
+          ><button id="short" disabled>开空（做空）</button>
+        </div>
+        <div id="hint"></div>
+      </section>
+      <section class="records">
+        <nav id="tabs">
+          <button class="active">当前持仓</button><button>成交历史</button><button>账户对比</button
+          ><button>AI 决策</button><button>亏损复盘</button><button>旧版归档</button>
+        </nav>
+        <div id="data"></div>
+      </section>
+    </div>
+    <footer>
+      仅模拟成交 · USDT 永续逐仓 · 价格与强平按采样计算
+      <span>TradingView Lightweight Charts™ © 2026 TradingView, Inc.</span>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+exclude:
+  - archive/.github/
+  - archive/backtest/
+  - archive/index.html
+  - archive/market/
+  - archive/research/
+  - archive/multi-market.json
+  - server/
+  - test/
+  - node_modules/
+  - public/app.js
+  - public/index.html
+  - package.json
+  - package-lock.json
+  - launch.cmd
