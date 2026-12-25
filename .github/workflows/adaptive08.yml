@@ -1,0 +1,22 @@
+name: Adaptive 08
+on:
+  push:
+    branches: [research/v2-spot-exit-01]
+    paths: [research/adaptive08.py, .github/workflows/adaptive08.yml]
+permissions:
+  contents: read
+concurrency: adaptive08
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 -u research/adaptive08.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adaptive08
+          path: review.json
+          if-no-files-found: error
