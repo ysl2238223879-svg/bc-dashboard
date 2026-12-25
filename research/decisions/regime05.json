@@ -1,0 +1,18 @@
+{
+  "experiment": "regime05",
+  "run": 51816755740,
+  "commit": "5f2649ffd8cb376005410efe4552c76d3ab6d2bc",
+  "decision": "reject",
+  "baseline": "vol_entry.py",
+  "test_window_used": [
+    "2026-01-01",
+    "2026-12-01 exclusive"
+  ],
+  "reuse": "exploratory only; reserve fresh data for future confirmation",
+  "reason": "Underperformed baseline and lost money across all validation costs",
+  "net_pct_1_5": {
+    "adaptive": -0.9011,
+    "baseline": 4.0629
+  },
+  "scope": "historical spot simulation only"
+}
