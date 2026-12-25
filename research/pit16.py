@@ -18,18 +18,18 @@ def read(u):
         except OSError:
             if i==4: raise
         time.sleep(2**i)
-def members():
+def members(kind):
     keys=[]
     marker=''
     while True:
-        u='https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?'+urlencode(dict(prefix='data/futures/um/monthly/fundingRate/',marker=marker))
+        u='https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?'+urlencode(dict(prefix='data/futures/um/monthly/'+kind+'/',marker=marker))
         tree=ET.fromstring(read(u))
         page=[x.text for x in tree.findall('.//{*}Key')]
         keys.extend(page)
         if tree.find('{*}IsTruncated').text=='false': break
         assert page[-1]>marker
         marker=page[-1]
-    return {(x.split('/')[-2],x[-11:-4]) for x in keys if x.endswith('.zip') and x.split('/')[-2].endswith('USDT')}
+    return {(x.split('/')[5],x[-11:-4]) for x in keys if x.endswith('.zip') and x.split('/')[5].endswith('USDT') and (kind=='fundingRate' or x.split('/')[-2]=='1d')}
 def download(job):
     s,d,f=job
     name=f"{s}-{'fundingRate' if f else '1d'}-{d}.zip"
@@ -52,9 +52,10 @@ def day(d): return (dt.date.fromisoformat(d)-dt.date(1970,1,1)).days
 start=day('2021-02-01')
 end=day('2026-12-01')
 def load():
-    keys=members()
+    keys=members('klines')
+    funding_keys=members('fundingRate')
     cohort=sorted(s for s,d in keys if d=='2021-01')
-    print('ARCHIVE',len(keys),len(cohort),cohort[:5])
+    print('ARCHIVE',len(keys),len(cohort),cohort[:5], 'KLINE_ONLY',len(keys-funding_keys))
     assert len(cohort)>=30
     bars={s:{} for s in cohort}
     rates={s:{} for s in cohort}
@@ -65,7 +66,7 @@ def load():
         names=sorted(eligible,key=lambda s:-st.median(x[1] for x in bars[s].values()))[:50]
         print('COHORT',len(names),names)
         assert len(names)>=30
-        jobs=[(s,d,f) for s in names for d in [f'{y}-{m:02}' for y in range(2020,2027) for m in range(1,13)] if '2020-12'<=d<'2026-12' and (s,d) in keys for f in (False,True)]
+        jobs=[(s,d,f) for s in names for d in [f'{y}-{m:02}' for y in range(2020,2027) for m in range(1,13)] if '2020-12'<=d<'2026-12' for f in (False,True) if (s,d) in (funding_keys if f else keys)]
         for i,(s,f,a) in enumerate(pool.map(download,jobs)):
             if not i%1000: print('FETCH',i,len(jobs))
             if f:
