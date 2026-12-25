@@ -1,0 +1,26 @@
+name: Alternatives 15
+on:
+  push:
+    branches: [research/v2-spot-exit-01]
+    paths: [research/alt15.py, .github/workflows/alt15.yml]
+permissions:
+  contents: read
+concurrency: alt15
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/cache@v4
+        with:
+          path: .market13
+          key: market13-202611-v1
+      - run: python3 -u research/alt15.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alt15
+          path: review.json
+          if-no-files-found: error
