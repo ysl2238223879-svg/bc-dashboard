@@ -1,0 +1,154 @@
+{
+  "run": 51818571502,
+  "sha": "ca244ef6363815ff4a645cbfe7d6e7e11a427106",
+  "scope": "reused history only",
+  "periods": {
+    "2022-25": {
+      "1": {
+        "base": {
+          "net": 133.9777,
+          "dd4h": 20.1413
+        },
+        "strength": {
+          "net": 71.6715,
+          "dd4h": 14.1977
+        },
+        "trail": {
+          "net": 63.1254,
+          "dd4h": 20.769
+        },
+        "both": {
+          "net": 35.2909,
+          "dd4h": 10.8089
+        }
+      },
+      "2": {
+        "base": {
+          "net": 128.9308,
+          "dd4h": 20.4313
+        },
+        "strength": {
+          "net": 69.6147,
+          "dd4h": 14.2611
+        },
+        "trail": {
+          "net": 59.1578,
+          "dd4h": 21.1254
+        },
+        "both": {
+          "net": 33.5415,
+          "dd4h": 11.0151
+        }
+      },
+      "1.5": {
+        "base": {
+          "net": 131.4392,
+          "dd4h": 20.2864,
+          "early": 0,
+          "n": 72,
+          "positive_peak": 67,
+          "mean_giveback_pct": 11.8617
+        },
+        "strength": {
+          "net": 70.6395,
+          "dd4h": 14.2294,
+          "early": 0,
+          "n": 72,
+          "positive_peak": 67,
+          "mean_giveback_pct": 6.1179
+        },
+        "trail": {
+          "net": 61.1287,
+          "dd4h": 20.9475,
+          "early": 24,
+          "n": 72,
+          "positive_peak": 67,
+          "mean_giveback_pct": 8.0146
+        },
+        "both": {
+          "net": 34.413,
+          "dd4h": 10.9121,
+          "early": 24,
+          "n": 72,
+          "positive_peak": 67,
+          "mean_giveback_pct": 4.1944
+        }
+      }
+    },
+    "2026JanNov": {
+      "1": {
+        "base": {
+          "net": 4.3938,
+          "dd4h": 14.1724
+        },
+        "strength": {
+          "net": 2.4982,
+          "dd4h": 7.388
+        },
+        "trail": {
+          "net": 9.4025,
+          "dd4h": 10.6662
+        },
+        "both": {
+          "net": 4.9455,
+          "dd4h": 5.4823
+        }
+      },
+      "2": {
+        "base": {
+          "net": 3.733,
+          "dd4h": 14.4927
+        },
+        "strength": {
+          "net": 2.1706,
+          "dd4h": 7.5579
+        },
+        "trail": {
+          "net": 8.7082,
+          "dd4h": 10.8398
+        },
+        "both": {
+          "net": 4.6078,
+          "dd4h": 5.5785
+        }
+      },
+      "1.5": {
+        "base": {
+          "net": 4.0629,
+          "dd4h": 14.3327,
+          "early": 0,
+          "n": 18,
+          "positive_peak": 17,
+          "mean_giveback_pct": 7.1154
+        },
+        "strength": {
+          "net": 2.3342,
+          "dd4h": 7.473,
+          "early": 0,
+          "n": 18,
+          "positive_peak": 17,
+          "mean_giveback_pct": 3.5577
+        },
+        "trail": {
+          "net": 9.0548,
+          "dd4h": 10.739,
+          "early": 5,
+          "n": 18,
+          "positive_peak": 17,
+          "mean_giveback_pct": 6.0199
+        },
+        "both": {
+          "net": 4.7764,
+          "dd4h": 5.52,
+          "early": 5,
+          "n": 18,
+          "positive_peak": 17,
+          "mean_giveback_pct": 3.01
+        }
+      }
+    }
+  },
+  "candidates": [],
+  "units": "Cumulative net and 4h close drawdown in percent. Giveback is peak-to-exit in sleeve percentage points conditional on positive net peak.",
+  "decision": "Keep base. Trail improves Jan-Nov 2026 on only five early exits but materially reduces 2022-25 returns. No forward evidence."
+}
