@@ -110,6 +110,13 @@ def main():
     for s in SYMS:
         r,m,f=[data[s][k] for k in kinds]
         for x in [r,m]:
+            expected=set(range(utc(2021,12),utc(2026,12),STEP if x is r else 3600))
+            actual=set(b[0] for b in x)
+            print('AUDIT',s,len(x),len(expected),len(expected-actual),sorted(expected-actual)[:4],sorted(actual-expected)[:4],len(x)-len(actual))
+        print('GAPS',s,[(a,b) for a,b in zip(f,f[1:]) if b[0]-a[0]!=b[2]*3600][:5])
+    for s in SYMS:
+        r,m,f=[data[s][k] for k in kinds]
+        for x in [r,m]:
             assert [b[0] for b in x]==list(range(utc(2021,12),utc(2026,12),STEP if x is r else 3600)),s
         assert f[0][0]==utc(2022,1) and utc(2026,12)-f[-1][0]<=28800
         for a,b in zip(f,f[1:]):
