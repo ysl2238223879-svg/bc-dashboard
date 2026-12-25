@@ -1,0 +1,22 @@
+name: Vol entry 03
+on:
+  push:
+    branches: [research/v2-spot-exit-01]
+    paths: [research/vol_entry.py, .github/workflows/vol-entry.yml]
+permissions:
+  contents: read
+concurrency: vol-entry-03
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 -u research/vol_entry.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vol-entry-03
+          path: review.json
+          if-no-files-found: error
