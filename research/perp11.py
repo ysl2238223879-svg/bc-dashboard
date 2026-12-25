@@ -11,8 +11,12 @@ def fetch(job):
     s,y,m,k=job
     fund=k=='fundingRate'
     part='' if fund else '4h'
-    url=f'https://data.binance.vision/data/futures/um/monthly/{k}/{s}/'+(part+'/' if part else '')+s+'-'+(part+'-' if part else '')+f'{y}-{m:02}.zip'
-    raw=get(url)
+    url=f'https://data.binance.vision/data/futures/um/monthly/{k}/{s}/'+(part+'/' if part else '')+s+'-'+(part+'-' if part else 'fundingRate-')+f'{y}-{m:02}.zip'
+    try:
+        raw=get(url)
+    except Exception:
+        print("FAILED",url)
+        raise
     h=hashlib.sha256(raw).hexdigest()
     assert h==get(url+'.CHECKSUM').decode().split()[0].lower(),url
     z=zipfile.ZipFile(io.BytesIO(raw))
