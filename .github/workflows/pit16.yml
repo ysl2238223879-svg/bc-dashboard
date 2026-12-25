@@ -1,0 +1,26 @@
+name: PIT 16
+on:
+  push:
+    branches: [research/v2-spot-exit-01]
+    paths: [research/pit16.py, .github/workflows/pit16.yml]
+permissions:
+  contents: read
+concurrency: pit16
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/cache@v4
+        with:
+          path: .pit16
+          key: pit16-202611-v1
+      - run: python3 -u research/pit16.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pit16
+          path: review.json
+          if-no-files-found: error
