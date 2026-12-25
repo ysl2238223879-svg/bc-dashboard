@@ -1,0 +1,95 @@
+{
+  "run": 51823342730,
+  "sha": "2ded3798c8a34edac0a59329759cf0460c8db297",
+  "periods": {
+    "2022-25": {
+      "1": {
+        "long": {
+          "net": 112.0031,
+          "dd4h": 21.7364
+        },
+        "short": {
+          "net": -27.4247,
+          "dd4h": 55.4619
+        },
+        "both": {
+          "net": 46.6379,
+          "dd4h": 44.2017
+        }
+      },
+      "2": {
+        "long": {
+          "net": 107.6356,
+          "dd4h": 22.1918
+        },
+        "short": {
+          "net": -29.1739,
+          "dd4h": 56.2946
+        },
+        "both": {
+          "net": 40.3968,
+          "dd4h": 44.9492
+        }
+      },
+      "1.5": {
+        "long": {
+          "net": 109.8075,
+          "dd4h": 21.9644
+        },
+        "short": {
+          "net": -28.3048,
+          "dd4h": 55.8803
+        },
+        "both": {
+          "net": 43.4815,
+          "dd4h": 44.5771
+        }
+      }
+    },
+    "2026JanNov": {
+      "1": {
+        "long": {
+          "net": 8.6123,
+          "dd4h": 14.0945
+        },
+        "short": {
+          "net": 66.106,
+          "dd4h": 9.662
+        },
+        "both": {
+          "net": 76.5895,
+          "dd4h": 13.2574
+        }
+      },
+      "2": {
+        "long": {
+          "net": 7.962,
+          "dd4h": 14.4245
+        },
+        "short": {
+          "net": 65.4928,
+          "dd4h": 9.7677
+        },
+        "both": {
+          "net": 74.8705,
+          "dd4h": 13.545
+        }
+      },
+      "1.5": {
+        "long": {
+          "net": 8.2868,
+          "dd4h": 14.2596
+        },
+        "short": {
+          "net": 65.7992,
+          "dd4h": 9.7149
+        },
+        "both": {
+          "net": 75.7281,
+          "dd4h": 13.4013
+        }
+      }
+    }
+  },
+  "decision": "Exploratory only. Reject always enabling shorts. No change to spot reference. Funding uses hourly mark open. 2% maintenance stress only, no tier model. SOL interval transition uses actual timestamps."
+}
