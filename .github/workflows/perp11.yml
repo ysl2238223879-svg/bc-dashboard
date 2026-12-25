@@ -1,0 +1,22 @@
+name: Perp 11
+on:
+  push:
+    branches: [research/v2-spot-exit-01]
+    paths: [research/perp11.py, .github/workflows/perp11.yml]
+permissions:
+  contents: read
+concurrency: perp11
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 -u research/perp11.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: perp11
+          path: review.json
+          if-no-files-found: error
