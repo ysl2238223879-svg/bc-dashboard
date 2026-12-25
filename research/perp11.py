@@ -1,0 +1,130 @@
+"""11 Linear perpetual replay. Monthly archives only. No orders."""
+from regime05 import get,SYMS,STEP
+from exit_review import metrics
+from concurrent.futures import ThreadPoolExecutor
+import csv,calendar,hashlib,io,zipfile,json,statistics as st,os,math
+
+def utc(y,m):
+    return calendar.timegm((y,m,1,0,0,0))
+
+def fetch(job):
+    s,y,m,k=job
+    fund=k=='fundingRate'
+    part='' if fund else '4h'
+    url=f'https://data.binance.vision/data/futures/um/monthly/{k}/{s}/'+(part+'/' if part else '')+s+'-'+(part+'-' if part else '')+f'{y}-{m:02}.zip'
+    raw=get(url)
+    h=hashlib.sha256(raw).hexdigest()
+    assert h==get(url+'.CHECKSUM').decode().split()[0].lower(),url
+    z=zipfile.ZipFile(io.BytesIO(raw))
+    a=[]
+    for row in csv.reader(z.read(z.namelist()[0]).decode('utf-8-sig').splitlines()):
+        if not row[0].isdigit():
+            continue
+        t=int(row[0])//1000
+        if fund:
+            slot=round(t/STEP)*STEP
+            assert abs(slot-t)<120 and math.isfinite(float(row[2])),(url,row)
+            a.append((slot,float(row[2]),float(row[1])))
+        else:
+            o,hi,lo,c=map(float,row[1:5])
+            assert 0<lo<=min(o,c)<=max(o,c)<=hi<math.inf
+            a.append((t,o,hi,lo,c))
+    assert a,url
+    return s,k,a,url,h
+
+def simulate(rows,k,mode):
+    fee=.0007*k
+    cash=1.
+    q=entry=0.
+    path=[1.]
+    n=0
+    funding=0.
+    cushion=1.
+    for i in range(181,len(rows)):
+        t,o,hi,lo,c,mo,mh,ml,mc,rate=rows[i]
+        # Settle previous position before any new fill. Mark open approximates settlement.
+        if q:
+            flow=-q*mo*rate
+            funding+=flow
+            cash+=flow
+            assert cash+q*(mo-entry)>.02*abs(q)*mo,(t,'open maintenance')
+        last=rows[i-1][4]
+        if q:
+            if (q>0 and last<min(x[3] for x in rows[i-61:i-1])) or (q<0 and last>max(x[2] for x in rows[i-61:i-1])):
+                cash+=q*(o-entry)-abs(q)*o*fee
+                q=0.
+        else:
+            side=0
+            if mode!='short' and last>max(x[2] for x in rows[i-121:i-1]):
+                side=1
+            elif mode!='long' and last<min(x[3] for x in rows[i-121:i-1]):
+                side=-1
+            if side:
+                vol=st.stdev(rows[j][4]/rows[j-1][4]-1 for j in range(i-180,i))*math.sqrt(2190)
+                entry=o
+                q=side*cash*min(1.,.4/vol if vol else 1.)/o
+                cash-=abs(q)*o*fee
+                n+=1
+        if q:
+            adverse=ml if q>0 else mh
+            margin=cash+q*(adverse-entry)-.02*abs(q)*adverse
+            assert margin>0,(t,'intrabar maintenance')
+            cushion=min(cushion,margin/cash)
+        path.append(cash+q*(mc-entry))
+    path[-1]=cash+q*(c-entry)-abs(q)*c*fee
+    return path,dict(n=n,funding=round(funding,6),min_buffer=round(cushion,5))
+
+def test():
+    for side in (1,-1):
+        r=[(i,100,100,100,100,100,100,100,100,0.) for i in range(182)]
+        v=100+side
+        r[180]=(180,v,v,v,v,v,v,v,v,.01)
+        r.append((182,100,100,100,100,100,100,100,100,.001))
+        p,d=simulate(r,1,'both')
+        assert d['n']==1 and abs(p[-1]-(1-.0014-side*.001))<1e-9
+    print('PASS funding signs and two fills')
+
+def main():
+    test()
+    kinds=['klines','markPriceKlines','fundingRate']
+    jobs=[(s,y,m,k) for s in SYMS for y in range(2021,2027) for m in range(1,13)
+          if (2021,12)<=(y,m)<=(2026,11) for k in kinds if y>=2022 or k!='fundingRate']
+    data={s:{k:[] for k in kinds} for s in SYMS}
+    sources={}
+    with ThreadPoolExecutor(8) as pool:
+        for s,k,a,url,h in pool.map(fetch,jobs):
+            data[s][k]+=a
+            sources[url]=h
+    books=[]
+    for s in SYMS:
+        r,m,f=[data[s][k] for k in kinds]
+        for x in [r,m]:
+            assert [b[0] for b in x]==list(range(utc(2021,12),utc(2026,12),STEP)),s
+        assert f[0][0]==utc(2022,1) and utc(2026,12)-f[-1][0]<=28800
+        for a,b in zip(f,f[1:]):
+            assert b[0]-a[0]==b[2]*3600,(s,a,b)
+        rates={a:b for a,b,_ in f}
+        books.append([a+b[1:]+(rates.get(a[0],0.),) for a,b in zip(r,m)])
+        print('CHECK',s,len(r),len(f))
+    result=dict(sha=os.getenv('GITHUB_SHA'),periods={})
+    detail={}
+    for name,start,end in [('2022-25',utc(2022,1),utc(2026,1)),('2026JanNov',utc(2026,1),utc(2026,12))]:
+        report={}
+        for k in (1,1.5,2):
+            report[k]={}
+            for mode in ('long','short','both'):
+                paths=[]
+                for s,r in zip(SYMS,books):
+                    # 181 warmup bars for 180 returns
+                    rows=[a for a in r if start-181*STEP<=a[0]<end]
+                    p,d=simulate(rows,k,mode)
+                    paths.append(p)
+                    detail[f'{name}-{s}-{mode}-{k}']=dict(d,**metrics(p))
+                report[k][mode]=metrics([st.fmean(v) for v in zip(*paths,strict=True)])
+        result['periods'][name]=report
+    print('REVIEW',json.dumps(result))
+    with open('review.json','w') as out:
+        json.dump(dict(result,detail=detail,sources=sources),out)
+
+if __name__=='__main__':
+    main()
