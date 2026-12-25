@@ -1,0 +1,17 @@
+{
+  "run": 51824934489,
+  "sha": "2a673de6b07435788c4e08a6795a2a293f3750b2",
+  "decision": "Reject dynamic. Matched controls cash allocation only, not gross exposure. 14 half cash months, 16 wins vs matched, 28 losses. Reused simulation. Rerun matched all results.",
+  "lines": [
+    "COUNTS 14 16 28",
+    "YEAR 2021 {'long': 36.33, 'short': -12.42, 'both': 14.77, 'winner': 36.33, 'fixed': 23.77, 'dynamic': 32.07, 'matched': 36.33, 'core': 17.84}",
+    "YEAR 2022 {'long': -14.43, 'short': 40.96, 'both': 19.23, 'winner': 11.82, 'fixed': -0.95, 'dynamic': -5.22, 'matched': -12.72, 'core': -7.33}",
+    "YEAR 2023 {'long': 59.54, 'short': -22.97, 'both': 24.57, 'winner': -2.85, 'fixed': 36.9, 'dynamic': 25.01, 'matched': 62.36, 'core': 27.99}",
+    "YEAR 2024 {'long': 36.05, 'short': -20.64, 'both': 5.54, 'winner': 3.23, 'fixed': 20.09, 'dynamic': 15.67, 'matched': 22.85, 'core': 17.99}",
+    "YEAR 2025 {'long': 0.6, 'short': -18.24, 'both': -17.68, 'winner': -5.11, 'fixed': -5.51, 'dynamic': -7.58, 'matched': 1.8, 'core': 0.57}",
+    "YEAR 2026 {'long': 6.0, 'short': 48.29, 'both': 56.91, 'winner': 45.16, 'fixed': 20.62, 'dynamic': 24.89, 'matched': 6.0, 'core': 3.37}",
+    "RESULT 1.5 {\"long\": {\"net\": 170.0022, \"dd4h\": 26.9924}, \"short\": {\"net\": -8.4914, \"dd4h\": 57.5412}, \"both\": {\"net\": 132.3889, \"dd4h\": 36.655}, \"winner\": {\"net\": 110.5872, \"dd4h\": 29.4694}, \"fixed\": {\"net\": 129.7241, \"dd4h\": 23.5434}, \"dynamic\": {\"net\": 108.9101, \"dd4h\": 22.6}, \"matched\": {\"net\": 156.1077, \"dd4h\": 26.1232}, \"core\": {\"net\": 71.4601, \"dd4h\": 14.5996}}",
+    "RESULT 2 {\"long\": {\"net\": 164.0853, \"dd4h\": 27.2861}, \"short\": {\"net\": -10.3663, \"dd4h\": 58.0301}, \"both\": {\"net\": 122.7612, \"dd4h\": 37.1349}, \"winner\": {\"net\": 106.4549, \"dd4h\": 29.849}, \"fixed\": {\"net\": 123.9647, \"dd4h\": 23.8918}, \"dynamic\": {\"net\": 109.6806, \"dd4h\": 23.1374}, \"matched\": {\"net\": 150.9199, \"dd4h\": 26.4161}, \"core\": {\"net\": 69.5441, \"dd4h\": 14.7695}}",
+    "RESULT 5 {\"long\": {\"net\": 131.1624, \"dd4h\": 29.0267}, \"short\": {\"net\": -20.8502, \"dd4h\": 60.8637}, \"both\": {\"net\": 72.752, \"dd4h\": 39.9436}, \"winner\": {\"net\": 61.1799, \"dd4h\": 34.2955}, \"fixed\": {\"net\": 92.2828, \"dd4h\": 25.9521}, \"dynamic\": {\"net\": 83.3027, \"dd4h\": 26.9849}, \"matched\": {\"net\": 128.0395, \"dd4h\": 27.6487}, \"core\": {\"net\": 58.4817, \"dd4h\": 15.7829}}"
+  ]
+}
