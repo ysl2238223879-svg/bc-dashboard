@@ -3,7 +3,7 @@ import statistics as st, json, math, os
 
 
 def replay(legs,k,carry=False):
-    # 30% notional per paired leg, 60% standalone. Separate collateral.
+    # 15% notional per paired leg, 30% standalone. Separate collateral.
     fee=.0007*k
     cash=1.
     p=[cash]
@@ -30,9 +30,9 @@ def replay(legs,k,carry=False):
         elif not side and target:
             side=target
             entry=[b[1] for b in bars]
-            q=[side*.6*cash/len(legs)/entry[0]]
+            q=[side*.3*cash/len(legs)/entry[0]]
             if len(legs)==2:
-                q.append(-q[0] if carry else -side*.3*cash/entry[1])
+                q.append(-q[0] if carry else -side*.15*cash/entry[1])
             margin=[cash/len(legs)-abs(x)*e*fee for x,e in zip(q,entry)]
             cash-=sum(abs(x)*e*fee for x,e in zip(q,entry))
             if carry: assert q[1]*entry[1]<margin[1]
@@ -56,7 +56,7 @@ def check():
     r=[(i,100,100,100,100,100,100,100,100,0.,[]) for i in range(184)]
     f=list(r)
     f[-1]=f[-1][:9]+(.001,[])
-    assert abs(replay([f,r],1,True)[-1]-(1+.0003-.0014*.6))<1e-10
+    assert abs(replay([f,r],1,True)[-1]-(1+.00015-.0014*.3))<1e-10
     assert replay([r,r],1)[-1]==1
     r[180]=(180,90,90,90,90,90,90,90,90,0.,[])
     r[179]=(179,101,101,101,101,101,101,101,101,0.,[])
