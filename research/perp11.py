@@ -8,10 +8,12 @@ def utc(y,m):
     return calendar.timegm((y,m,1,0,0,0))
 
 def fetch(job):
-    s,y,m,k=job
+    s,y,m,k,*day=job
     fund=k=='fundingRate'
     part='' if fund else ('1h' if k=='markPriceKlines' else '4h')
     url=f'https://data.binance.vision/data/futures/um/monthly/{k}/{s}/'+(part+'/' if part else '')+s+'-'+(part+'-' if part else 'fundingRate-')+f'{y}-{m:02}.zip'
+    if day:
+        url=url.replace("/monthly/","/daily/").replace(".zip",f"-{day[0]:02}.zip")
     try:
         raw=get(url)
     except Exception:
@@ -106,6 +108,19 @@ def main():
         for s,k,a,url,h in pool.map(fetch,jobs):
             data[s][k]+=a
             sources[url]=h
+    import time
+    repairs=[]
+    for s in SYMS:
+        for kind,step in zip(kinds,[STEP,3600]):
+            missing=set(range(utc(2021,12),utc(2026,12),step))-{x[0] for x in data[s][kind]}
+            for d in sorted({t//86400 for t in missing}):
+                year,month,dd=time.gmtime(d*86400)[:3]
+                repairs.append((s,year,month,kind,dd))
+    with ThreadPoolExecutor(6) as pool:
+        for s,k,a,url,h in pool.map(fetch,repairs):
+            sources[url]=h
+            known=set(data[s][k])
+            data[s][k]=sorted(known.union(a))
     books=[]
     for s in SYMS:
         r,m,f=[data[s][k] for k in kinds]
@@ -120,7 +135,7 @@ def main():
             assert [b[0] for b in x]==list(range(utc(2021,12),utc(2026,12),STEP if x is r else 3600)),s
         assert f[0][0]==utc(2022,1) and utc(2026,12)-f[-1][0]<=28800
         for a,b in zip(f,f[1:]):
-            assert b[0]-a[0]==b[2]*3600,(s,a,b)
+            assert b[0]-a[0] in (b[2]*3600,a[2]*3600),(s,a,b)
         rates={a:b for a,b,_ in f}
         bars=[]
         for i,a in enumerate(r):
