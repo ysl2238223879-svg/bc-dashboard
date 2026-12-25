@@ -1,0 +1,145 @@
+{
+  "run": 51822594674,
+  "sha": "12455ecce93b4e7b109137c4db51e77e4bbdfbfd",
+  "scope": "reused history only",
+  "periods": {
+    "2022-25": {
+      "1": {
+        "base": {
+          "net": 133.9777,
+          "dd4h": 20.1413
+        },
+        "volume": {
+          "net": 137.0298,
+          "dd4h": 20.1413
+        },
+        "hold": {
+          "net": 129.2996,
+          "dd4h": 19.5204
+        },
+        "both": {
+          "net": 132.1616,
+          "dd4h": 19.5204
+        }
+      },
+      "2": {
+        "base": {
+          "net": 128.9308,
+          "dd4h": 20.4313
+        },
+        "volume": {
+          "net": 131.9462,
+          "dd4h": 20.4313
+        },
+        "hold": {
+          "net": 125.1478,
+          "dd4h": 19.7763
+        },
+        "both": {
+          "net": 128.0013,
+          "dd4h": 19.7763
+        }
+      },
+      "1.5": {
+        "base": {
+          "net": 131.4392,
+          "dd4h": 20.2864,
+          "n": 72,
+          "wins": 30,
+          "orig_wins": 30
+        },
+        "volume": {
+          "net": 134.473,
+          "dd4h": 20.2864,
+          "n": 71,
+          "wins": 30,
+          "orig_wins": 30
+        },
+        "hold": {
+          "net": 127.2134,
+          "dd4h": 19.6485,
+          "n": 60,
+          "wins": 26,
+          "orig_wins": 27
+        },
+        "both": {
+          "net": 130.0712,
+          "dd4h": 19.6485,
+          "n": 59,
+          "wins": 26,
+          "orig_wins": 27
+        }
+      }
+    },
+    "2026JanNov": {
+      "1": {
+        "base": {
+          "net": 4.3938,
+          "dd4h": 14.1724
+        },
+        "volume": {
+          "net": 2.1331,
+          "dd4h": 15.9969
+        },
+        "hold": {
+          "net": 3.0386,
+          "dd4h": 11.7148
+        },
+        "both": {
+          "net": 3.0386,
+          "dd4h": 11.7148
+        }
+      },
+      "2": {
+        "base": {
+          "net": 3.733,
+          "dd4h": 14.4927
+        },
+        "volume": {
+          "net": 1.5374,
+          "dd4h": 16.2681
+        },
+        "hold": {
+          "net": 2.5454,
+          "dd4h": 11.9345
+        },
+        "both": {
+          "net": 2.5454,
+          "dd4h": 11.9345
+        }
+      },
+      "1.5": {
+        "base": {
+          "net": 4.0629,
+          "dd4h": 14.3327,
+          "n": 18,
+          "wins": 5,
+          "orig_wins": 5
+        },
+        "volume": {
+          "net": 1.8348,
+          "dd4h": 16.1326,
+          "n": 17,
+          "wins": 4,
+          "orig_wins": 4
+        },
+        "hold": {
+          "net": 2.7917,
+          "dd4h": 11.8247,
+          "n": 14,
+          "wins": 4,
+          "orig_wins": 4
+        },
+        "both": {
+          "net": 2.7917,
+          "dd4h": 11.8247,
+          "n": 14,
+          "wins": 4,
+          "orig_wins": 4
+        }
+      }
+    }
+  },
+  "candidates": [],
+  "decision": "Keep baseline. Volume excluded one loser then one winner. Waiting reduced drawdown but lowered both period returns. Reused simulation only."
+}
