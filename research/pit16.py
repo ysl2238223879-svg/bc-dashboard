@@ -73,7 +73,74 @@ def load():
             else: bars[s].update(a)
     return names,bars,rates
 
-if __name__=='__main__':
+# Independent adaptation of ayushk2s/crypto-momentum-survivorship-audit-CRYPTO_XSMOM-
+def target(t,names,bars):
+    scores=[]
+    for s in names:
+        a=bars[s]
+        if any(j not in a for j in range(t-60,t)): continue
+        vol=st.stdev(a[j][0]/a[j-1][0]-1 for j in range(t-20,t))
+        adv=st.median(a[j][1] for j in range(t-30,t))
+        if vol>0: scores.append((-adv,s,a[t-1][0]/a[t-29][0],1/vol))
+    ranked=sorted(sorted(scores)[:30],key=lambda x:(x[2],x[1]))
+    n=round(len(ranked)*.2)
+    w={}
+    if n>=2:
+        for group,sign in [(ranked[:n],-1),(ranked[-n:],1)]:
+            z=sum(x[3] for x in group)
+            for _,s,_,iv in group: w[s]=sign*.5*iv/z
+        assert abs(sum(w.values()))<1e-9
+    return w
+
+def book(w,bars,rates,offset,k,hair):
+    h={}
+    cap=1.
+    p=[cap]
+    missing=exits=skip=0
+    cost=.0007*k
+    for t in range(start,end):
+        worst=cap
+        for s,v in list(h.items()):
+            a=bars[s]
+            if t not in a:
+                cap-=abs(v)*(cost+hair)
+                worst-=abs(v)*(cost+hair)
+                del h[s]
+                exits+=1
+                continue
+            prev=a[t-1][0]
+            price,_,hi,lo=a[t]
+            if t not in rates[s]: missing+=1
+            funding=v*rates[s][t] if t in rates[s] else abs(v)*.003
+            worst+=v*((lo if v>0 else hi)/prev-1)-max(funding,0)-.02*abs(v)*hi/prev
+            cap+=v*(price/prev-1)-funding
+            h[s]=v*price/prev
+        assert worst>0,(t,worst)
+        if (t-start)%7==offset or t==end-1:
+            target_w={} if t==end-1 else w[t]
+            skip+=sum(t not in bars[s] for s in target_w)
+            new={s:cap*v for s,v in target_w.items() if t in bars[s]}
+            cap-=cost*sum(abs(new.get(s,0)-h.get(s,0)) for s in sorted(new.keys()|h.keys()))
+            h=new
+        assert cap>0
+        p.append(cap)
+    return p,dict(missing=missing,exits=exits,skip=skip)
+
+def main():
     names,bars,rates=load()
-    print('COVER',len(names),[s for s in names if end-1 not in bars[s]])
-    Path('review.json').write_text(json.dumps(names))
+    active=[s for s in names if end-1 in bars[s]]
+    print('COVER',len(names),len(active),sorted(set(names)-set(active)))
+    results={}
+    for label,group in [('historical',names),('survivors',active)]:
+        w={t:target(t,group,bars) for t in range(start,end)}
+        for k,hair in [(1.5,.1),(2,.1),(1.5,0.)]:
+            runs=[book(w,bars,rates,o,k,hair) for o in range(7)]
+            curves=[p for p,_ in runs]
+            m=metrics([st.fmean(v) for v in zip(*curves,strict=True)])
+            m.update({n:sum(d[n] for _,d in runs) for n in ('missing','exits','skip')})
+            m['offset_net']=[metrics(p)['net'] for p in curves]
+            key=f'{label}-{k}-{hair}'
+            results[key]=m
+            print('RESULT',key,json.dumps(m))
+    Path('review.json').write_text(json.dumps(dict(names=names,active=active,results=results,sha=os.getenv('GITHUB_SHA'))))
+if __name__=='__main__': main()
