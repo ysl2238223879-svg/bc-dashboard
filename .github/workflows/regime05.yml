@@ -1,0 +1,25 @@
+name: Regime 05
+on:
+  push:
+    branches: [research/v2-spot-exit-01]
+    paths: [research/regime05.py, .github/workflows/regime05.yml]
+permissions:
+  contents: read
+concurrency: regime05
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 -u research/regime05.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: regime05
+          path: |
+            review.json
+            explore.json
+            check.json
+          if-no-files-found: error
