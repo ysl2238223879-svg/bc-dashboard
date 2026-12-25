@@ -1,0 +1,22 @@
+name: Compression 06
+on:
+  push:
+    branches: [research/v2-spot-exit-01]
+    paths: [research/compression06.py, .github/workflows/compression06.yml]
+permissions:
+  contents: read
+concurrency: compression06
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 -u research/compression06.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compression06
+          path: review.json
+          if-no-files-found: error
