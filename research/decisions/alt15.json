@@ -1,0 +1,11 @@
+{
+  "run": 51825407129,
+  "failed60pct": 51825308957,
+  "sha": "3e3389e804912498e4681b3a73e4cf0ec4f7b1d2",
+  "decision": "Standalone mean reverted through 2% maintenance stress at 60% gross. Exploratory rerun at 30% gross for all alternatives. Reject all three 25% mixes. Carry sensitive to costs. No forward validation.",
+  "lines": [
+    "RESULT 1.5 {\"long\": {\"net\": 170.0022, \"dd4h\": 26.9924, \"loss_months\": 32, \"positive\": 0, \"avg_pct\": -3.106}, \"mean\": {\"net\": -67.2346, \"dd4h\": 67.8017, \"loss_months\": 32, \"positive\": 24, \"avg_pct\": 1.481}, \"pair\": {\"net\": -24.3159, \"dd4h\": 27.1768, \"loss_months\": 32, \"positive\": 14, \"avg_pct\": -0.13}, \"carry\": {\"net\": 4.2786, \"dd4h\": 1.6979, \"loss_months\": 32, \"positive\": 14, \"avg_pct\": 0.008}, \"meanMix\": {\"net\": 73.3833, \"dd4h\": 20.9692, \"loss_months\": 32, \"positive\": 3, \"avg_pct\": -1.96}, \"pairMix\": {\"net\": 103.3697, \"dd4h\": 21.7942, \"loss_months\": 32, \"positive\": 0, \"avg_pct\": -2.362}, \"carryMix\": {\"net\": 119.4516, \"dd4h\": 21.1395, \"loss_months\": 32, \"positive\": 0, \"avg_pct\": -2.328}}",
+    "RESULT 2 {\"long\": {\"net\": 164.0853, \"dd4h\": 27.2861}, \"mean\": {\"net\": -68.0763, \"dd4h\": 68.625}, \"pair\": {\"net\": -26.1802, \"dd4h\": 28.914}, \"carry\": {\"net\": 2.7168, \"dd4h\": 2.0662}, \"meanMix\": {\"net\": 69.4106, \"dd4h\": 21.2913}, \"pairMix\": {\"net\": 98.7666, \"dd4h\": 22.1112}, \"carryMix\": {\"net\": 115.0094, \"dd4h\": 21.4255}}",
+    "RESULT 5 {\"long\": {\"net\": 131.1624, \"dd4h\": 29.0267}, \"mean\": {\"net\": -72.6939, \"dd4h\": 73.1439}, \"pair\": {\"net\": -36.4474, \"dd4h\": 38.507}, \"carry\": {\"net\": -6.1819, \"dd4h\": 8.9621}, \"meanMix\": {\"net\": 47.3898, \"dd4h\": 23.1992}, \"pairMix\": {\"net\": 73.2286, \"dd4h\": 24.0662}, \"carryMix\": {\"net\": 90.1525, \"dd4h\": 23.1357}}"
+  ]
+}
