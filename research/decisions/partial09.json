@@ -1,0 +1,123 @@
+{
+  "run": 51822296584,
+  "sha": "611bb7148a79a56b62c5c964c5d22d7ac056f911",
+  "scope": "reused history only",
+  "periods": {
+    "2022-25": {
+      "1": {
+        "base": {
+          "net": 133.9777,
+          "dd4h": 20.1413
+        },
+        "trail": {
+          "net": 63.1254,
+          "dd4h": 20.769
+        },
+        "half": {
+          "net": 101.5966,
+          "dd4h": 18.5897
+        }
+      },
+      "2": {
+        "base": {
+          "net": 128.9308,
+          "dd4h": 20.4313
+        },
+        "trail": {
+          "net": 59.1578,
+          "dd4h": 21.1254
+        },
+        "half": {
+          "net": 97.0377,
+          "dd4h": 18.8812
+        }
+      },
+      "1.5": {
+        "base": {
+          "net": 131.4392,
+          "dd4h": 20.2864,
+          "early": 0,
+          "n": 72,
+          "positive_peak": 67,
+          "mean_giveback_pct": 11.8617
+        },
+        "trail": {
+          "net": 61.1287,
+          "dd4h": 20.9475,
+          "early": 24,
+          "n": 72,
+          "positive_peak": 67,
+          "mean_giveback_pct": 8.0146
+        },
+        "half": {
+          "net": 99.3031,
+          "dd4h": 18.7356,
+          "early": 24,
+          "n": 72,
+          "positive_peak": 67,
+          "mean_giveback_pct": 9.6271,
+          "helped": 17
+        }
+      }
+    },
+    "2026JanNov": {
+      "1": {
+        "base": {
+          "net": 4.3938,
+          "dd4h": 14.1724
+        },
+        "trail": {
+          "net": 9.4025,
+          "dd4h": 10.6662
+        },
+        "half": {
+          "net": 6.9003,
+          "dd4h": 12.3295
+        }
+      },
+      "2": {
+        "base": {
+          "net": 3.733,
+          "dd4h": 14.4927
+        },
+        "trail": {
+          "net": 8.7082,
+          "dd4h": 10.8398
+        },
+        "half": {
+          "net": 6.2227,
+          "dd4h": 12.6569
+        }
+      },
+      "1.5": {
+        "base": {
+          "net": 4.0629,
+          "dd4h": 14.3327,
+          "early": 0,
+          "n": 18,
+          "positive_peak": 17,
+          "mean_giveback_pct": 7.1154
+        },
+        "trail": {
+          "net": 9.0548,
+          "dd4h": 10.739,
+          "early": 5,
+          "n": 18,
+          "positive_peak": 17,
+          "mean_giveback_pct": 6.0199
+        },
+        "half": {
+          "net": 6.561,
+          "dd4h": 12.4934,
+          "early": 5,
+          "n": 18,
+          "positive_peak": 17,
+          "mean_giveback_pct": 6.4466,
+          "helped": 4
+        }
+      }
+    }
+  },
+  "candidates": [],
+  "decision": "Keep baseline. Half exits improved 17/24 and 4/5 triggered trades at 1.5x costs but reduced 2022-25 net by 32.14 percentage points. Both close drawdowns fell. Reused simulation only."
+}
