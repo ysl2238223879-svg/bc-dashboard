@@ -136,7 +136,7 @@ def main():
     print('WINDOWS',windows[0][0],windows[-1][0],len(windows))
     modes=['long','short','both']
     results={}
-    for k in [1.5,2]:
+    for k in [1.5,2,5]:
         paths={m:[1.] for m in modes+['winner']}
         picks=[]
         for d,start,end,begin in windows:
@@ -154,6 +154,21 @@ def main():
                 p.extend([cap*x for x in live[m][1:]])
         results[k]={m:metrics(p) for m,p in paths.items()}
         detail[str(k)]=picks
+        if k==1.5:
+            assert len(windows)==70
+            for sym in SYMS:
+                series=books[sym]
+                for label,fn in [('crash',min),('surge',max)]:
+                    change,t=fn((v[4]/series[t-6*STEP][4]-1,t) for t,v in series.items()
+                                if t-6*STEP in series and t>=windows[0][1]+6*STEP)
+                    idx=1+(t-windows[0][1])//STEP
+                    stress={m:round(100*(p[idx]/p[idx-6]-1),3) for m,p in paths.items()}
+                    print('EXTREME',sym,label,date(t),round(change*100,2),stress)
+                    detail[sym+label]=[t,change,stress]
+            for y in range(2021,2027):
+                annual={m:round(100*(math.prod(1+v[m] for d,_,_,v in picks if d.startswith(str(y)))-1),2) for m in paths}
+                print('YEAR',y,annual)
+                detail[str(y)+'annual']=annual
         print('RESULT',k,json.dumps(results[k]))
     with open('review.json','w') as out:
         json.dump(dict(detail=detail,results=results,sources=sources),out)
