@@ -1,0 +1,85 @@
+{
+  "run": 51817864818,
+  "sha": "1ec245f51f8a307635da0e41a1a85879b7cc54f4",
+  "scope": "reused history only",
+  "periods": {
+    "2022-25": {
+      "1": [
+        {
+          "net": 133.9777,
+          "dd4h": 20.1413
+        },
+        {
+          "net": -5.1682,
+          "dd4h": 7.1197
+        }
+      ],
+      "2": [
+        {
+          "net": 128.9308,
+          "dd4h": 20.4313
+        },
+        {
+          "net": -5.3392,
+          "dd4h": 7.2538
+        }
+      ],
+      "1.5": [
+        {
+          "net": 131.4392,
+          "dd4h": 20.2864
+        },
+        {
+          "net": -5.2538,
+          "dd4h": 7.1868
+        }
+      ]
+    },
+    "2026JanNov": {
+      "1": [
+        {
+          "net": 4.3938,
+          "dd4h": 14.1724
+        },
+        {
+          "net": -2.6277,
+          "dd4h": 3.8778
+        }
+      ],
+      "2": [
+        {
+          "net": 3.733,
+          "dd4h": 14.4927
+        },
+        {
+          "net": -2.7304,
+          "dd4h": 3.9491
+        }
+      ],
+      "1.5": [
+        {
+          "net": 4.0629,
+          "dd4h": 14.3327
+        },
+        {
+          "net": -2.6791,
+          "dd4h": 3.9065
+        }
+      ]
+    }
+  },
+  "retain": false,
+  "order": [
+    "dynamic sizing",
+    "compression only"
+  ],
+  "units": "cumulative net and 4h close drawdown in percent",
+  "groups_at_1_5x": [
+    "2022-25 True 7 3 -2.3037",
+    "2022-25 False 65 27 6.1164",
+    "2026JanNov True 3 0 -2.6967",
+    "2026JanNov False 15 5 1.6021"
+  ],
+  "fields": "period kept count winners mean_sleeve_return_pct",
+  "decision": "Reject compression-only filter. Skipped trades had positive mean in both periods. No inference of inverse edge from ten retained trades."
+}
