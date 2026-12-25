@@ -10,7 +10,7 @@ def utc(y,m):
 def fetch(job):
     s,y,m,k=job
     fund=k=='fundingRate'
-    part='' if fund else '4h'
+    part='' if fund else ('1h' if k=='markPriceKlines' else '4h')
     url=f'https://data.binance.vision/data/futures/um/monthly/{k}/{s}/'+(part+'/' if part else '')+s+'-'+(part+'-' if part else 'fundingRate-')+f'{y}-{m:02}.zip'
     try:
         raw=get(url)
@@ -26,7 +26,7 @@ def fetch(job):
             continue
         t=int(row[0])//1000
         if fund:
-            slot=round(t/STEP)*STEP
+            slot=round(t/3600)*3600
             assert abs(slot-t)<120 and math.isfinite(float(row[2])),(url,row)
             a.append((slot,float(row[2]),float(row[1])))
         else:
@@ -45,7 +45,7 @@ def simulate(rows,k,mode):
     funding=0.
     cushion=1.
     for i in range(181,len(rows)):
-        t,o,hi,lo,c,mo,mh,ml,mc,rate=rows[i]
+        t,o,hi,lo,c,mo,mh,ml,mc,rate,*extra=rows[i]
         # Settle previous position before any new fill. Mark open approximates settlement.
         if q:
             flow=-q*mo*rate
@@ -69,9 +69,16 @@ def simulate(rows,k,mode):
                 q=side*cash*min(1.,.4/vol if vol else 1.)/o
                 cash-=abs(q)*o*fee
                 n+=1
+        credit=0.
+        if q and extra:
+            for price,fr in extra[0]:
+                flow=-q*price*fr
+                credit+=max(0.,flow)
+                funding+=flow
+                cash+=flow
         if q:
             adverse=ml if q>0 else mh
-            margin=cash+q*(adverse-entry)-.02*abs(q)*adverse
+            margin=cash-credit+q*(adverse-entry)-.02*abs(q)*adverse
             assert margin>0,(t,'intrabar maintenance')
             cushion=min(cushion,margin/cash)
         path.append(cash+q*(mc-entry))
@@ -103,12 +110,17 @@ def main():
     for s in SYMS:
         r,m,f=[data[s][k] for k in kinds]
         for x in [r,m]:
-            assert [b[0] for b in x]==list(range(utc(2021,12),utc(2026,12),STEP)),s
+            assert [b[0] for b in x]==list(range(utc(2021,12),utc(2026,12),STEP if x is r else 3600)),s
         assert f[0][0]==utc(2022,1) and utc(2026,12)-f[-1][0]<=28800
         for a,b in zip(f,f[1:]):
             assert b[0]-a[0]==b[2]*3600,(s,a,b)
         rates={a:b for a,b,_ in f}
-        books.append([a+b[1:]+(rates.get(a[0],0.),) for a,b in zip(r,m)])
+        bars=[]
+        for i,a in enumerate(r):
+            z=m[4*i:4*i+4]
+            extra=[(x[1],rates.get(x[0],0.)) for x in z[1:]]
+            bars.append(a+(z[0][1],max(x[2] for x in z),min(x[3] for x in z),z[-1][4],rates.get(a[0],0.),extra))
+        books.append(bars)
         print('CHECK',s,len(r),len(f))
     result=dict(sha=os.getenv('GITHUB_SHA'),periods={})
     detail={}
