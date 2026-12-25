@@ -1,5 +1,5 @@
 """14 Fixed long core plus positive trailing sleeves. Reused history only."""
-from history13 import test,utc,collect,data,date,build,SYMS,STEP,simulate,metrics
+from history13 import sources,test,utc,collect,data,date,build,SYMS,STEP,simulate,metrics
 import statistics as st, json, math, os
 
 def weights(score):
