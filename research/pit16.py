@@ -18,18 +18,34 @@ def read(u):
         except OSError:
             if i==4: raise
         time.sleep(2**i)
-def members(kind):
-    keys=[]
+def inventory(prefix, folders=False):
     marker=''
     while True:
-        u='https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?'+urlencode(dict(prefix='data/futures/um/monthly/'+kind+'/',marker=marker))
-        tree=ET.fromstring(read(u))
-        page=[x.text for x in tree.findall('.//{*}Key')]
-        keys.extend(page)
-        if tree.find('{*}IsTruncated').text=='false': break
-        assert page[-1]>marker
-        marker=page[-1]
-    return {(x.split('/')[5],x[-11:-4]) for x in keys if x.endswith('.zip') and x.split('/')[5].endswith('USDT') and (kind=='fundingRate' or x.split('/')[-2]=='1d')}
+        params=dict(prefix=prefix,marker=marker)
+        if folders: params['delimiter']='/'
+        raw=read('https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?'+urlencode(params))
+        if raw is None: raise RuntimeError('Missing archive listing: '+prefix)
+        tree=ET.fromstring(raw)
+        path='./{*}CommonPrefixes/{*}Prefix' if folders else './{*}Contents/{*}Key'
+        page=[x.text for x in tree.findall(path)]
+        yield from page
+        if tree.findtext('{*}IsTruncated')=='false': return
+        nxt=tree.findtext('{*}NextMarker') or (page[-1] if page else '')
+        if nxt<=marker: raise RuntimeError('Archive pagination stalled: '+prefix)
+        marker=nxt
+
+def months(folder):
+    symbol=folder.rstrip('/').split('/')[-1]
+    return {(symbol,x[-11:-4]) for x in inventory(folder+'1d/') if x.endswith('.zip')}
+
+def members(kind):
+    prefix='data/futures/um/monthly/'+kind+'/'
+    if kind=='klines':
+        folders=sorted({p for p in inventory(prefix,True) if p.endswith('USDT/')})
+        with ThreadPoolExecutor(8) as pool:
+            return set().union(*pool.map(months,folders))
+    return {(x.split('/')[5],x[-11:-4]) for x in inventory(prefix)
+            if x.endswith('.zip') and x.split('/')[5].endswith('USDT')}
 def download(job):
     s,d,f=job
     name=f"{s}-{'fundingRate' if f else '1d'}-{d}.zip"
