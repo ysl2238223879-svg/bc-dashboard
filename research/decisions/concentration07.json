@@ -1,0 +1,100 @@
+{
+  "2022-25": {
+    "asset": {
+      "BTC": {
+        "net_pp": 43.40753687892701,
+        "wins": 10,
+        "losses": 14,
+        "best_fraction_of_positive": 0.2746766459818954
+      },
+      "ETH": {
+        "net_pp": 9.589692179805873,
+        "wins": 11,
+        "losses": 15,
+        "best_fraction_of_positive": 0.2202808864134075
+      },
+      "SOL": {
+        "net_pp": 78.44199972461715,
+        "wins": 9,
+        "losses": 13,
+        "best_fraction_of_positive": 0.5218427532877992
+      }
+    },
+    "exit_year": {
+      "2022": {
+        "net_pp": -14.30701379128076,
+        "wins": 4,
+        "losses": 11,
+        "best_fraction_of_positive": 0.4916621678284413
+      },
+      "2023": {
+        "net_pp": 13.823583923894866,
+        "wins": 8,
+        "losses": 10,
+        "best_fraction_of_positive": 0.2396704784250465
+      },
+      "2024": {
+        "net_pp": 131.60237766296467,
+        "wins": 11,
+        "losses": 11,
+        "best_fraction_of_positive": 0.34386217811981445
+      },
+      "2025": {
+        "net_pp": 0.3202809877712466,
+        "wins": 7,
+        "losses": 10,
+        "best_fraction_of_positive": 0.2397491452664213
+      }
+    },
+    "without_top_net_pct": {
+      "1": 54.79623698853604,
+      "2": 31.360297734268293,
+      "3": 17.65283123934205
+    },
+    "cash_instead_net_pct": {
+      "BTC": 88.03169190442304,
+      "ETH": 121.84953660354414,
+      "SOL": 52.9972290587329
+    }
+  },
+  "2026JanNov": {
+    "asset": {
+      "BTC": {
+        "net_pp": 5.282100542740183,
+        "wins": 2,
+        "losses": 3,
+        "best_fraction_of_positive": 0.7509990826407831
+      },
+      "ETH": {
+        "net_pp": -0.5020272517679437,
+        "wins": 1,
+        "losses": 5,
+        "best_fraction_of_positive": 1.0
+      },
+      "SOL": {
+        "net_pp": -0.7172096993987314,
+        "wins": 2,
+        "losses": 5,
+        "best_fraction_of_positive": 0.8857997875114089
+      }
+    },
+    "exit_year": {
+      "2026": {
+        "net_pp": 4.0628635915735085,
+        "wins": 5,
+        "losses": 13,
+        "best_fraction_of_positive": 0.33654859787525276
+      }
+    },
+    "without_top_net_pct": {
+      "1": -1.8172136153785323,
+      "2": -7.1137443915041505,
+      "3": -10.748862489843525
+    },
+    "cash_instead_net_pct": {
+      "BTC": -1.21923695116668,
+      "ETH": 4.56489084334144,
+      "SOL": 4.780073290972231
+    }
+  }
+}

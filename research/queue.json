@@ -325,7 +325,27 @@
         "decisions/recheck07.json": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699"
       },
       "finished": "2026-12-29T05:32:16+00:00"
+    },
+    {
+      "id": "07Q",
+      "title": "退出年份和资产集中度",
+      "status": "done",
+      "script": "concentration07.py",
+      "dependencies": [
+        "protocol07q.md",
+        "concentration07.py",
+        "decisions/recheck07.json"
+      ],
+      "output": "decisions/concentration07.json",
+      "started": "2026-12-29T05:33:25+00:00",
+      "result_sha": "946ea84ee17144180f8d34a4684baa77588aa6f66d8589c7c4a09f302e73c344",
+      "source_sha": {
+        "protocol07q.md": "f92e4db3faefc0ef6d60a3ac0d3195598addbd32798cf61f864dfbf7fb7d4889",
+        "concentration07.py": "07d164eec2c4bfeaa6b8545c5312c7ebce83cedce1487d96ba5e8b03fe2a1bbc",
+        "decisions/recheck07.json": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699"
+      },
+      "finished": "2026-12-29T05:33:25+00:00"
     }
   ],
-  "last_tick": "2026-12-29T05:32:16+00:00"
+  "last_tick": "2026-12-29T05:33:25+00:00"
 }
