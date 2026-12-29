@@ -270,7 +270,23 @@
     {
       "id": "07L",
       "title": "先预登记再实现成交延迟、滑点与深度压力，保留07P冻结规则",
-      "status": "design"
+      "status": "ready",
+      "script": "stress07.py",
+      "output": "decisions/stress07.json",
+      "files": 558,
+      "dependencies": [
+        "protocol07l.md",
+        "stress07.py",
+        "check07l.py",
+        "archive_cache.py",
+        "venue07.py",
+        "recheck07.py",
+        "vol_entry.py",
+        "exit_review.py",
+        "lab.py",
+        "decisions/recheck07.json",
+        "decisions/venue07.json"
+      ]
     }
   ],
   "last_tick": "2026-12-29T01:21:26+00:00"

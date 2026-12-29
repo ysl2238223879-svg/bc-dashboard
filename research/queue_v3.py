@@ -29,7 +29,10 @@ def lock():
 def validate(j):
     p=HOME/j['output']
     d=json.loads(p.read_text())
-    if j['id'] in ('17B','17C','17E','17F','17FX','17G','17H'):
+    if j['id']=='07L':
+        from check07l import check
+        check(d)
+    elif j['id'] in ('17B','17C','17E','17F','17FX','17G','17H'):
         if len(d['results'])!=15 or len(d['inputs'])!=j['files']: raise ValueError('incomplete experiment')
         for r in d['results']:
             if sum(a[0] for a in r['annual'].values())!=r['n'] or abs(r['gross']-r.get('cost',14)-r['net'])>1e-7:
@@ -62,7 +65,14 @@ def tick(s,runner=None):
             else:
                 path=(HOME/j['script']).resolve()
                 if path.parent!=HOME or path.suffix!='.py': raise ValueError('invalid job')
-                subprocess.run([sys.executable,str(path)],check=True,timeout=1500)
+                output=HOME/j['output']
+                before=output.stat().st_mtime_ns if output.exists() else None
+                cp=subprocess.run([sys.executable,str(path)],timeout=1500,stderr=subprocess.PIPE,text=True)
+                if cp.returncode:
+                    print(cp.stderr,file=sys.stderr)
+                    raise RuntimeError(cp.stderr.strip().splitlines()[-1][:280] if cp.stderr.strip() else 'exit '+str(cp.returncode))
+                if not output.exists() or output.stat().st_mtime_ns==before:
+                    raise ValueError('no fresh output for '+j['id'])
             checked(j)
             made=True
             j['finished']=stamp()
@@ -75,12 +85,17 @@ def tick(s,runner=None):
     persist(s)
     return made
 def status(s):
-    return {'idle':s['idle'],'alert':s['idle']>=2,'open':[(j['id'],j['status'],j.get('error',j['title'])) for j in s['jobs'] if j['status']!='done']}
+    pending=next((j for k in ('running','ready','design') for j in s['jobs'] if j['status']==k),None)
+    action=None if not pending else [pending['id'],'implement' if pending['status']=='design' else 'tick']
+    return {'next':action,'idle':s['idle'],'alert':s['idle']>=2,'open':[(j['id'],j['status'],j.get('error',j['title'])) for j in s['jobs'] if j['status']!='done']}
 if __name__=='__main__':
     with lock():
         s=json.loads(STATE.read_text())
-        if sys.argv[1:]==['tick']: tick(s)
+        if sys.argv[1:]==['tick']:
+            made=tick(s)
         elif sys.argv[1:]==['check']: verify(s)
         elif sys.argv[1:]: raise SystemExit('usage: queue_v3.py [check|tick]')
         print(json.dumps(status(s),ensure_ascii=False))
         if s['idle']>=2: raise SystemExit(2)
+
+        if sys.argv[1:]==['tick'] and not made: raise SystemExit(3)
