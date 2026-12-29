@@ -308,15 +308,24 @@
       "id": "07K",
       "title": "币安逐笔独立重定价核对",
       "script": "ledger07k.py",
-      "status": "ready",
+      "status": "done",
       "dependencies": [
         "ledger07k.py",
         "protocol07k.md",
         "decisions/stress07.json",
         "decisions/recheck07.json"
       ],
-      "output": "decisions/ledger07k.json"
+      "output": "decisions/ledger07k.json",
+      "started": "2026-12-29T05:32:16+00:00",
+      "result_sha": "10bfcce21a168d6c172701ba180cce9b75a30c8bfb66365f181338fa1ea9a698",
+      "source_sha": {
+        "ledger07k.py": "d9262ef3796c44d08fd02244e5711ed4405882a4eaf4d72b9159858b60ada3ee",
+        "protocol07k.md": "29e7ad037fa357f124e4721251b49a4c00418295bf30c28a1b7792a861d999ac",
+        "decisions/stress07.json": "c02b9187517c3baf6d63d59c9e4b5697e527cc226c214ae3d95c30aa20c3bc2b",
+        "decisions/recheck07.json": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699"
+      },
+      "finished": "2026-12-29T05:32:16+00:00"
     }
   ],
-  "last_tick": "2026-12-29T05:31:51+00:00"
+  "last_tick": "2026-12-29T05:32:16+00:00"
 }
