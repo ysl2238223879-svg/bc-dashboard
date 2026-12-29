@@ -303,6 +303,19 @@
         "decisions/venue07.json": "db97d31fca60270ce57589adfbc6de98beac1dea5872fb0a2d7ec66bf609f95b"
       },
       "finished": "2026-12-29T05:31:51+00:00"
+    },
+    {
+      "id": "07K",
+      "title": "币安逐笔独立重定价核对",
+      "script": "ledger07k.py",
+      "status": "ready",
+      "dependencies": [
+        "ledger07k.py",
+        "protocol07k.md",
+        "decisions/stress07.json",
+        "decisions/recheck07.json"
+      ],
+      "output": "decisions/ledger07k.json"
     }
   ],
   "last_tick": "2026-12-29T05:31:51+00:00"
