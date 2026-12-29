@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "idle": 2,
+  "idle": 0,
   "jobs": [
     {
       "id": "07R",
@@ -185,18 +185,79 @@
     {
       "id": "17G",
       "title": "交易时段",
-      "status": "design"
+      "status": "done",
+      "script": "signal17g.py",
+      "dependencies": [
+        "signal17g.py",
+        "time_lead.py",
+        "signal17b.py",
+        "lab.py",
+        "inputs17b.py",
+        "archive_cache.py",
+        "protocol17gh.md"
+      ],
+      "output": "decisions/signal17g.json",
+      "files": 96,
+      "started": "2026-12-29T01:20:22+00:00",
+      "result_sha": "bad3e86c2366471929842e7cd9e63c3f80cff9b80538a6f166c8c7a535b5c3df",
+      "source_sha": {
+        "signal17g.py": "13937d2110386b3623cfce4d2ba5293960ea9cbfb05e0fd0cdb5810cb43c29b2",
+        "time_lead.py": "c3a616aae313c3af301777ddeebaf8aaa51182d47512644ef95a486ac03fbaa5",
+        "signal17b.py": "02fa819f9e55613c7eddc196ad701a266a66290c9fb9e8f5536cb687126cc78a",
+        "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf",
+        "inputs17b.py": "39617cd113d751824ea47a5cbe03541ee18f0b952becd83b4a59ee80aafc12f2",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "protocol17gh.md": "b7d77624b8b84f7b21564e03125dee9c514fa53c71df07db7f611485e0636efa"
+      },
+      "finished": "2026-12-29T01:20:29+00:00"
     },
     {
       "id": "17H",
       "title": "跨币领先滞后",
-      "status": "design"
+      "status": "done",
+      "script": "signal17h.py",
+      "dependencies": [
+        "signal17h.py",
+        "time_lead.py",
+        "signal17b.py",
+        "lab.py",
+        "inputs17b.py",
+        "archive_cache.py",
+        "protocol17gh.md"
+      ],
+      "output": "decisions/signal17h.json",
+      "files": 192,
+      "started": "2026-12-29T01:20:30+00:00",
+      "result_sha": "25f52bcc0acfa3092fd21c6046de4d8c54b359d2dedb5dbf9c51521ab3b00245",
+      "source_sha": {
+        "signal17h.py": "60edd324536ccc6c430cc986ae119a5ac63b3811eccab372d43581a06a7cfaef",
+        "time_lead.py": "c3a616aae313c3af301777ddeebaf8aaa51182d47512644ef95a486ac03fbaa5",
+        "signal17b.py": "02fa819f9e55613c7eddc196ad701a266a66290c9fb9e8f5536cb687126cc78a",
+        "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf",
+        "inputs17b.py": "39617cd113d751824ea47a5cbe03541ee18f0b952becd83b4a59ee80aafc12f2",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "protocol17gh.md": "b7d77624b8b84f7b21564e03125dee9c514fa53c71df07db7f611485e0636efa"
+      },
+      "finished": "2026-12-29T01:20:35+00:00"
     },
     {
       "id": "17I",
       "title": "增量价值，需有合格信号",
       "status": "conditional"
+    },
+    {
+      "id": "07M",
+      "title": "波动率匹配持有对照",
+      "status": "ready",
+      "script": "risk07.py",
+      "output": "decisions/risk07.json",
+      "dependencies": [
+        "risk07.py",
+        "recheck07.py",
+        "lab.py",
+        "archive_cache.py"
+      ]
     }
   ],
-  "last_tick": "2026-12-29T01:18:54+00:00"
+  "last_tick": "2026-12-29T01:20:35+00:00"
 }

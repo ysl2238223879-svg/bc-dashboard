@@ -1,0 +1,1120 @@
+{
+ "results": [
+  {
+   "n": 383,
+   "months": 46,
+   "net": -16.996810020615566,
+   "edge": -3.6375664603894355,
+   "win": 0.4699738903394256,
+   "q05_50_95": [
+    -310.84848392323903,
+    -7.386463463331514,
+    282.2364302693904
+   ],
+   "ci95": [
+    [
+     -40.1216,
+     -28.7942
+    ],
+    [
+     5.5557,
+     20.4292
+    ]
+   ],
+   "adjusted15": [
+    [
+     -51.5998,
+     -43.2748
+    ],
+    [
+     17.3025,
+     32.3442
+    ]
+   ],
+   "annual": {
+    "2022": [
+     83,
+     -53.57772178411307,
+     -66.0717127513007
+    ],
+    "2023": [
+     54,
+     -0.22041704327907674,
+     13.693722528706774
+    ],
+    "2024": [
+     137,
+     -12.653358077439496,
+     18.229619432252647
+    ],
+    "2025": [
+     109,
+     -2.912061952918309,
+     7.833443351009408
+    ]
+   },
+   "level": 0.005,
+   "minutes": 240,
+   "gross": -2.9968100206155652,
+   "hour_fallback": 0,
+   "random_net": -13.132899829978923,
+   "net_1_5x": -23.996810020615566,
+   "net_2x": -30.996810020615566
+  },
+  {
+   "n": 383,
+   "months": 46,
+   "net": -11.35135278645327,
+   "edge": 1.617353895175559,
+   "win": 0.33159268929503916,
+   "q05_50_95": [
+    -83.52025499112663,
+    -14.0,
+    82.64165123570412
+   ],
+   "ci95": [
+    [
+     -17.3579,
+     -5.7465
+    ],
+    [
+     -5.339,
+     8.731
+    ]
+   ],
+   "adjusted15": [
+    [
+     -20.491,
+     -9.2046
+    ],
+    [
+     -2.2606,
+     12.3893
+    ]
+   ],
+   "annual": {
+    "2022": [
+     83,
+     -7.743353312208376,
+     1.162419384704772
+    ],
+    "2023": [
+     54,
+     -17.833534127936435,
+     -2.9683708564417173
+    ],
+    "2024": [
+     137,
+     -8.13204543707792,
+     9.040729318654114
+    ],
+    "2025": [
+     109,
+     -14.933658023028126,
+     -5.094698692532276
+    ]
+   },
+   "level": 0.005,
+   "minutes": 15,
+   "gross": 2.648647213546727,
+   "hour_fallback": 0,
+   "random_net": -13.01125757705931,
+   "net_1_5x": -18.35135278645327,
+   "net_2x": -25.35135278645327
+  },
+  {
+   "n": 383,
+   "months": 46,
+   "net": -10.940392045115864,
+   "edge": 3.0186189869372173,
+   "win": 0.370757180156658,
+   "q05_50_95": [
+    -119.10924585975204,
+    -18.504459078334378,
+    111.99912776835595
+   ],
+   "ci95": [
+    [
+     -20.9129,
+     -8.3713
+    ],
+    [
+     0.715,
+     15.4633
+    ]
+   ],
+   "adjusted15": [
+    [
+     -24.932,
+     -13.3869
+    ],
+    [
+     7.9605,
+     23.1981
+    ]
+   ],
+   "annual": {
+    "2022": [
+     83,
+     -17.650912828134505,
+     -4.689044154839416
+    ],
+    "2023": [
+     54,
+     -2.758094287054174,
+     8.67700288663985
+    ],
+    "2024": [
+     137,
+     -8.79428120594363,
+     9.627040909866217
+    ],
+    "2025": [
+     109,
+     -12.58156671402761,
+     -2.2214772814825423
+    ]
+   },
+   "level": 0.005,
+   "minutes": 30,
+   "gross": 3.0596079548841373,
+   "hour_fallback": 0,
+   "random_net": -13.950807129242854,
+   "net_1_5x": -17.940392045115864,
+   "net_2x": -24.940392045115864
+  },
+  {
+   "n": 383,
+   "months": 46,
+   "net": -13.793361524917454,
+   "edge": 2.359084292669139,
+   "win": 0.38642297650130547,
+   "q05_50_95": [
+    -157.15766785094843,
+    -18.3309991262456,
+    160.7924343208242
+   ],
+   "ci95": [
+    [
+     -24.2164,
+     -9.314
+    ],
+    [
+     -1.8381,
+     14.8973
+    ]
+   ],
+   "adjusted15": [
+    [
+     -28.4473,
+     -14.816
+    ],
+    [
+     5.5668,
+     21.9951
+    ]
+   ],
+   "annual": {
+    "2022": [
+     83,
+     -17.86232104628098,
+     -5.3993098689875625
+    ],
+    "2023": [
+     54,
+     -9.903370430095013,
+     3.9090706599448817
+    ],
+    "2024": [
+     137,
+     -14.353190671410218,
+     7.104755856181505
+    ],
+    "2025": [
+     109,
+     -11.91849258709848,
+     1.5342260117830964
+    ]
+   },
+   "level": 0.005,
+   "minutes": 60,
+   "gross": 0.2066384750825426,
+   "hour_fallback": 0,
+   "random_net": -16.04167493901002,
+   "net_1_5x": -20.793361524917454,
+   "net_2x": -27.793361524917454
+  },
+  {
+   "n": 383,
+   "months": 46,
+   "net": -46.94691735128582,
+   "edge": -25.158239850421275,
+   "win": 0.4725848563968668,
+   "q05_50_95": [
+    -820.3898263313401,
+    -14.80546791508572,
+    505.78875061135307
+   ],
+   "ci95": [
+    [
+     -94.4571,
+     -73.2724
+    ],
+    [
+     -3.0597,
+     17.8295
+    ]
+   ],
+   "adjusted15": [
+    [
+     -122.0307,
+     -99.6052
+    ],
+    [
+     15.4935,
+     36.1616
+    ]
+   ],
+   "annual": {
+    "2022": [
+     83,
+     -87.96332809733947,
+     -77.25256602803483
+    ],
+    "2023": [
+     54,
+     -24.994105013522553,
+     -9.28233142956591
+    ],
+    "2024": [
+     137,
+     -49.44945015539219,
+     -17.345050017559814
+    ],
+    "2025": [
+     109,
+     -23.44455753618663,
+     -3.175459933781689
+    ]
+   },
+   "level": 0.005,
+   "minutes": 1440,
+   "gross": -32.94691735128582,
+   "hour_fallback": 0,
+   "random_net": -21.38875906296583,
+   "net_1_5x": -53.94691735128582,
+   "net_2x": -60.94691735128582
+  },
+  {
+   "n": 1229,
+   "months": 48,
+   "net": -10.365008176481982,
+   "edge": 2.1823233877410484,
+   "win": 0.4597233523189585,
+   "q05_50_95": [
+    -250.63637349615166,
+    -12.914850387882678,
+    249.07545133293542
+   ],
+   "ci95": [
+    [
+     -18.2331,
+     -6.9195
+    ],
+    [
+     -2.0264,
+     11.4145
+    ]
+   ],
+   "adjusted15": [
+    [
+     -21.861,
+     -11.4842
+    ],
+    [
+     2.7369,
+     15.9401
+    ]
+   ],
+   "annual": {
+    "2022": [
+     273,
+     -4.386616795933429,
+     -1.1714325438093782
+    ],
+    "2023": [
+     199,
+     -19.220866702744196,
+     -3.712684082895285
+    ],
+    "2024": [
+     434,
+     -12.812763157014935,
+     11.626667004414456
+    ],
+    "2025": [
+     323,
+     -6.6729318254363905,
+     -4.041092320204347
+    ]
+   },
+   "level": 0.0025,
+   "minutes": 240,
+   "gross": 3.634991823518019,
+   "hour_fallback": 0,
+   "random_net": -12.61794766349485,
+   "net_1_5x": -17.365008176481982,
+   "net_2x": -24.365008176481982
+  },
+  {
+   "n": 1229,
+   "months": 48,
+   "net": -13.962008261484275,
+   "edge": -0.5583134367824937,
+   "win": 0.3002441008950366,
+   "q05_50_95": [
+    -80.17931116459295,
+    -15.976406645668357,
+    50.8213157865248
+   ],
+   "ci95": [
+    [
+     -16.2692,
+     -3.2407
+    ],
+    [
+     -11.5387,
+     2.0627
+    ]
+   ],
+   "adjusted15": [
+    [
+     -17.4336,
+     -4.752
+    ],
+    [
+     -10.3294,
+     3.3113
+    ]
+   ],
+   "annual": {
+    "2022": [
+     273,
+     -16.24058838987525,
+     -4.87586339633374
+    ],
+    "2023": [
+     199,
+     -15.5479243895356,
+     -0.053637951377251324
+    ],
+    "2024": [
+     434,
+     -12.099452900864645,
+     3.9758257506609724
+    ],
+    "2025": [
+     323,
+     -13.56169662673496,
+     -3.3123558206481802
+    ]
+   },
+   "level": 0.0025,
+   "minutes": 15,
+   "gross": 0.037991738515723204,
+   "hour_fallback": 0,
+   "random_net": -13.418528118080195,
+   "net_1_5x": -20.962008261484275,
+   "net_2x": -27.962008261484275
+  },
+  {
+   "n": 1229,
+   "months": 48,
+   "net": -13.337007795843963,
+   "edge": 1.686264722527366,
+   "win": 0.3417412530512612,
+   "q05_50_95": [
+    -104.70529463910295,
+    -16.94108996794212,
+    86.37756728533184
+   ],
+   "ci95": [
+    [
+     -17.1996,
+     -2.3668
+    ],
+    [
+     -8.9156,
+     5.9626
+    ]
+   ],
+   "adjusted15": [
+    [
+     -18.8709,
+     -4.1412
+    ],
+    [
+     -6.5019,
+     8.2708
+    ]
+   ],
+   "annual": {
+    "2022": [
+     273,
+     -19.42126058326154,
+     -5.248597789215199
+    ],
+    "2023": [
+     199,
+     -10.828165372739644,
+     4.894806142735875
+    ],
+    "2024": [
+     434,
+     -12.718562297140693,
+     5.32429172533746
+    ],
+    "2025": [
+     323,
+     -10.571261596679824,
+     0.6825929078668274
+    ]
+   },
+   "level": 0.0025,
+   "minutes": 30,
+   "gross": 0.662992204156035,
+   "hour_fallback": 0,
+   "random_net": -15.035972473751144,
+   "net_1_5x": -20.337007795843963,
+   "net_2x": -27.337007795843963
+  },
+  {
+   "n": 1229,
+   "months": 48,
+   "net": -13.200419969705697,
+   "edge": 1.8548702469435578,
+   "win": 0.3775427176566314,
+   "q05_50_95": [
+    -139.2502374293459,
+    -14.99666449615348,
+    110.17682459211112
+   ],
+   "ci95": [
+    [
+     -17.3772,
+     -2.6516
+    ],
+    [
+     -8.8635,
+     6.3993
+    ]
+   ],
+   "adjusted15": [
+    [
+     -19.2343,
+     -4.7065
+    ],
+    [
+     -6.6387,
+     8.74
+    ]
+   ],
+   "annual": {
+    "2022": [
+     273,
+     -18.317192586330012,
+     -5.71938611852368
+    ],
+    "2023": [
+     199,
+     -13.597374214654534,
+     4.903169216020006
+    ],
+    "2024": [
+     434,
+     -11.995179602101366,
+     6.353914230407157
+    ],
+    "2025": [
+     323,
+     -10.250579413845086,
+     0.333431869553899
+    ]
+   },
+   "level": 0.0025,
+   "minutes": 60,
+   "gross": 0.799580030294303,
+   "hour_fallback": 0,
+   "random_net": -15.008844333996018,
+   "net_1_5x": -20.2004199697057,
+   "net_2x": -27.2004199697057
+  },
+  {
+   "n": 1229,
+   "months": 48,
+   "net": -25.807957226690334,
+   "edge": -13.710527458458936,
+   "win": 0.4662327095199349,
+   "q05_50_95": [
+    -666.7421199864306,
+    -24.092702698175565,
+    590.8480814027852
+   ],
+   "ci95": [
+    [
+     -49.7946,
+     -40.2294
+    ],
+    [
+     -3.4976,
+     10.8184
+    ]
+   ],
+   "adjusted15": [
+    [
+     -62.3272,
+     -54.6919
+    ],
+    [
+     7.0972,
+     21.6458
+    ]
+   ],
+   "annual": {
+    "2022": [
+     273,
+     -32.78375380159821,
+     -19.88983832768718
+    ],
+    "2023": [
+     199,
+     -36.133285727870316,
+     -34.250631314748354
+    ],
+    "2024": [
+     434,
+     -22.795926283276927,
+     -8.572501513541331
+    ],
+    "2025": [
+     323,
+     -17.597705191881502,
+     -2.7367526144754635
+    ]
+   },
+   "level": 0.0025,
+   "minutes": 1440,
+   "gross": -11.80795722669033,
+   "hour_fallback": 0,
+   "random_net": -12.833191417619776,
+   "net_1_5x": -32.807957226690334,
+   "net_2x": -39.807957226690334
+  },
+  {
+   "n": 154,
+   "months": 37,
+   "net": -24.51985681459903,
+   "edge": -4.125066720654931,
+   "win": 0.44155844155844154,
+   "q05_50_95": [
+    -421.4977492645702,
+    -10.37518879293566,
+    296.4931081571084
+   ],
+   "ci95": [
+    [
+     -69.6745,
+     -50.873
+    ],
+    [
+     21.2686,
+     42.543
+    ]
+   ],
+   "adjusted15": [
+    [
+     -92.0182,
+     -73.2958
+    ],
+    [
+     44.6527,
+     66.6524
+    ]
+   ],
+   "annual": {
+    "2022": [
+     29,
+     -45.53720058270645,
+     -38.02634364914383
+    ],
+    "2023": [
+     22,
+     -43.98341554951646,
+     -25.507035579114596
+    ],
+    "2024": [
+     60,
+     -13.82684769403839,
+     26.64028035973359
+    ],
+    "2025": [
+     43,
+     -15.307747181816246,
+     -13.250194139515886
+    ]
+   },
+   "level": 0.0075,
+   "minutes": 240,
+   "gross": -10.519856814599033,
+   "hour_fallback": 0,
+   "random_net": -20.383529490746845,
+   "net_1_5x": -31.51985681459903,
+   "net_2x": -38.51985681459903
+  },
+  {
+   "n": 154,
+   "months": 37,
+   "net": -3.048578485679689,
+   "edge": 10.828241529276676,
+   "win": 0.38961038961038963,
+   "q05_50_95": [
+    -87.95131101587333,
+    -10.224393588523787,
+    145.00057692513238
+   ],
+   "ci95": [
+    [
+     -14.4678,
+     -2.5846
+    ],
+    [
+     7.9538,
+     23.4665
+    ]
+   ],
+   "adjusted15": [
+    [
+     -20.4518,
+     -9.8012
+    ],
+    [
+     13.3335,
+     30.0024
+    ]
+   ],
+   "annual": {
+    "2022": [
+     29,
+     26.458345801216545,
+     33.84979163971203
+    ],
+    "2023": [
+     22,
+     -14.44793633185239,
+     2.592022159242992
+    ],
+    "2024": [
+     60,
+     -2.1654627009123875,
+     16.41066927116335
+    ],
+    "2025": [
+     43,
+     -18.348622178475722,
+     -8.273474553864832
+    ]
+   },
+   "level": 0.0075,
+   "minutes": 15,
+   "gross": 10.95142151432031,
+   "hour_fallback": 0,
+   "random_net": -13.774994093873946,
+   "net_1_5x": -10.04857848567969,
+   "net_2x": -17.048578485679688
+  },
+  {
+   "n": 154,
+   "months": 37,
+   "net": -7.9466266697598,
+   "edge": 5.940191139470318,
+   "win": 0.37662337662337664,
+   "q05_50_95": [
+    -127.17759909243951,
+    -22.042579912007966,
+    142.98435433171363
+   ],
+   "ci95": [
+    [
+     -27.8491,
+     -17.1353
+    ],
+    [
+     14.7616,
+     30.6902
+    ]
+   ],
+   "adjusted15": [
+    [
+     -36.5078,
+     -27.403
+    ],
+    [
+     27.4716,
+     43.6401
+    ]
+   ],
+   "annual": {
+    "2022": [
+     29,
+     -4.452229667947055,
+     5.484876230791203
+    ],
+    "2023": [
+     22,
+     -23.736626167459814,
+     -8.856242384095912
+    ],
+    "2024": [
+     60,
+     -4.733842798455697,
+     15.06099589627198
+    ],
+    "2025": [
+     43,
+     -6.707662864676428,
+     1.0908279874250204
+    ]
+   },
+   "level": 0.0075,
+   "minutes": 30,
+   "gross": 6.053373330240202,
+   "hour_fallback": 0,
+   "random_net": -13.670031240560606,
+   "net_1_5x": -14.9466266697598,
+   "net_2x": -21.9466266697598
+  },
+  {
+   "n": 154,
+   "months": 37,
+   "net": -18.426015493400715,
+   "edge": -0.6538465613825416,
+   "win": 0.37012987012987014,
+   "q05_50_95": [
+    -221.29042523694787,
+    -24.735867648131325,
+    192.83167640468835
+   ],
+   "ci95": [
+    [
+     -40.873,
+     -27.2319
+    ],
+    [
+     7.0992,
+     27.5592
+    ]
+   ],
+   "adjusted15": [
+    [
+     -49.8872,
+     -38.2797
+    ],
+    [
+     21.5834,
+     42.1904
+    ]
+   ],
+   "annual": {
+    "2022": [
+     29,
+     -16.2426670057807,
+     -3.3789826664939775
+    ],
+    "2023": [
+     22,
+     -44.623615175039276,
+     -30.729027975819562
+    ],
+    "2024": [
+     60,
+     -16.568830860520162,
+     5.957243900807089
+    ],
+    "2025": [
+     43,
+     -9.08650365893015,
+     7.34656065802371
+    ]
+   },
+   "level": 0.0075,
+   "minutes": 60,
+   "gross": -4.426015493400716,
+   "hour_fallback": 0,
+   "random_net": -17.513709748410314,
+   "net_1_5x": -25.426015493400715,
+   "net_2x": -32.42601549340071
+  },
+  {
+   "n": 154,
+   "months": 37,
+   "net": -69.81156283374104,
+   "edge": -50.170435999321974,
+   "win": 0.4935064935064935,
+   "q05_50_95": [
+    -908.8451330623986,
+    -7.384439891254677,
+    505.02319836831464
+   ],
+   "ci95": [
+    [
+     -142.8295,
+     -122.8019
+    ],
+    [
+     4.4961,
+     21.7867
+    ]
+   ],
+   "adjusted15": [
+    [
+     -183.3062,
+     -165.7094
+    ],
+    [
+     45.767,
+     61.4556
+    ]
+   ],
+   "annual": {
+    "2022": [
+     29,
+     -6.875753138681616,
+     16.752010298409292
+    ],
+    "2023": [
+     22,
+     -59.22779053434871,
+     -12.042491434402024
+    ],
+    "2024": [
+     60,
+     -63.75725105595125,
+     -39.636300354723765
+    ],
+    "2025": [
+     43,
+     -126.11947395957223,
+     -129.51029324905076
+    ]
+   },
+   "level": 0.0075,
+   "minutes": 1440,
+   "gross": -55.81156283374104,
+   "hour_fallback": 0,
+   "random_net": -20.681462359899342,
+   "net_1_5x": -76.81156283374104,
+   "net_2x": -83.81156283374104
+  }
+ ],
+ "eligible": 8732,
+ "units": "bp per event; intervals net/edge",
+ "inputs": {
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-01.zip": "46e0bc4607df992e4de6a6e76e2bf60b3a19db2b11f7b07d4a4bac4e26c6c35d",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-01.zip": "22ee19079b620f5c6d820e7d7f8bafa7fde866d89bd664863b8bd527749c12cb",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-02.zip": "7b615ec48c6bc9f4a723e08d9990136554406640055c2fd084e0c0b63d405d74",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-02.zip": "fa95088258a905c79ab79e8984d2f6f66933ec2e814dbab4ef9da89b01ab484a",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-03.zip": "2ddcc24fbcf2661020a218f2251b1cb3af03bf32633efed028c0d0921468cafe",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-03.zip": "4cf0883bc07f4ed4cdd3b0d8c0d166b4d15d21e666ab752f9f44401af4d6172f",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-04.zip": "911e220f50a2a1798d35b31fce321cc4e61932a0a370c9e6837c27ff4dd8f0a8",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-04.zip": "57e2776cc68b3169fc9f8632dad67278f470cd453407a8ebe6c87963c8a31357",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-05.zip": "31a46b1ac257f1690e6b16c606b2fde22aebf2d605047943d885bf28fe813389",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-05.zip": "bced8a5013d09742b96682e6fd01ad4456213515a03d7586ec2b1f2689af5255",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-06.zip": "7115895dc1e8425ee5ecedb18258e293decfc7769213362d928c42a29d8b6127",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-06.zip": "0cd0708f8903829eb46f98cf60f4b2516c986e1ccddf6620a5912b48e16baf93",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-07.zip": "6cd98667f9b7a127a413bd061103800f2707921a9a231e18f47d71816ef86ac8",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-07.zip": "29d58cce0cd45f74c6a112039835c6d9ee5a7e60e7c38c2503beb7930453a4fe",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-08.zip": "517e241a31c2062c50ca9861eb832fa9b3505b0ae67350135d5a74d812228eab",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-08.zip": "6f4f0c6c84c05694b4b4a5c085776730fd4059723eecd98ee6ffeb3fde4da811",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-09.zip": "776bd8021ee4b7dd8dd6530bd8b0d4f4a3287df2a72810f5dcb26e35714c8903",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-09.zip": "d62cd4e13009de37add446dc4f63ead4c56dcc4955a1e60f6726bcadc5a68fa9",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-10.zip": "bff25dbfad92e9c551ab77b6411e29462dbde298636144041a775330a126cd1b",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-10.zip": "ad9efed10d4ca1567b865d7a158790977cec1b925395634217069df6696c8bc9",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-11.zip": "7f74daa2a5f1631e5b60d0dd035dfb60c0d8e5f0105820484fde8b8914d07986",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-11.zip": "8febe5bec1a029e993bbf27490761f8c47c32849bf7dd13441b2b2f6ec1ffb51",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-12.zip": "acf8b92a5cea478f7c32ab863b977836f629d4ff3373d20bb2b15673b57b87ae",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-12.zip": "4218c78331bcc4dbeb5768fa112242a880971c1f2cfd1d3f32aaa26ca34069af",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-01.zip": "7d9c643f940a65eaae7f8618a5f997ada493076a5f91b02bdd77b559d2ab2514",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-01.zip": "05e3df32f28d0d50f4c5a280adee9368b4a66fc68c6ddca1b3277087ac0d19f5",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-02.zip": "3d2bf498800e0526d9e7503d8f20f7dbd4fd1908e90570053a7ec5803b31118e",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-02.zip": "5227accd9aaa59f71f5e682abffb58be5f99573ed208ab968b1704c81ac11345",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-03.zip": "843bdaf3f134e74e6f0efecf46dbd92952c61b9d57c6ce8b556392d81526ec48",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-03.zip": "ab022adff9b853d2f33cf80154e77c770f57c3392f0bbc36564b2e2cdbd0e872",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-04.zip": "4a9416010259d5219c25ba8d29eac0928ecf6876fc4d6cc751228110e97f5138",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-04.zip": "2931039d26818edc65d4faefba84945fd1ba52989dd58fb127dc3cd7a12c7fbf",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-05.zip": "f584af353ef1a3bef7f45aa17d8826c622d04a2a817fe0c6289e37b933959b54",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-05.zip": "5d026fece46df86293054c8c56c2c8de575d30161b82979b11831831217a246e",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-06.zip": "8fb734f8a60a161b2f17b5458ed3659017a61d2a5dd24d2d810243ce1f621032",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-06.zip": "3ffdde6f1dc9c3c065d77ae43f3ba64d19d4cb76512d4bc1d541933d4fb2e6f7",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-07.zip": "c8df4ff96d804f2f57e51049bf94c11bf8bfa2f9333c0af29ab8f2504471966d",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-07.zip": "0304baed9fd407293a8a8040b30a1b68bd344803b630d33530375b421733a930",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-08.zip": "8ba91ecc5bf5573c3840a2f22f4b0b6d307fc659a9e11df3c3a6e7bcf332150f",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-08.zip": "516a8f50631c6ede6a9642f6d1590b6a22c33ba09935501d2ace8dc1396501fd",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-09.zip": "f1f628bb4b1976ba632150bf999fde302ddcfc8899ff369a5119bdd5dba1e0d5",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-09.zip": "3fd9df6fd1eef33cf5fe625c27012359bc6d64a68c109305d7b44a0354f533c2",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-10.zip": "bf3f1b7d22b67155373cbc0334ec44c34c8861bf2127ccd432698d95aa31ead6",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-10.zip": "03105cc140150bffca834bcccbddc6cfee245e079d2df1759653243bd6e92448",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-11.zip": "e70b84bec57cc0a76f9066cf5277b8c2ea3f4f4f03771f478a350160fa81b564",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-11.zip": "8015d2997f8d5e757ff3707ee87800ca30a74da0129daa747b64117f07bcc186",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-12.zip": "f6b191e620d269d229dee0c5b9abfb6e9610bd0a8e6718d2a96e0e820a013bb0",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-12.zip": "8f02fdd2a2da261bbf13ab301c74bdb57fae005f19d5088e9ece5f8824c1a2a7",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-01.zip": "76953983fcd4cc35ac181c4a1c69d28cbb4ef8b983021aac84a111ea4e82ef69",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-01.zip": "3e0d30870672aa8f0f937881056e3cfd55913ae5c780cd50b33f2763aa0ba58e",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-02.zip": "f6a9399826f593aa23746d920e595e9705addd1154d4ec53fcf7a2564755e67b",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-02.zip": "daf1e4901e3d6436d82ad60f90d007eb5300be8047cfef121007203a7212cde6",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-03.zip": "0f7dbdf7859f36d41c1444065409b2c9c4d66f5b3008647436fbc1b7a0d9f080",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-03.zip": "711dcaf2a341aedfd06447b4117b540f60adb0784c5e64a313c718e4cf092bc3",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-04.zip": "e1e52aa89d7004e4b93af4cfa5d8f03826881604bf2a990fd2f6979ed754c7ff",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-04.zip": "6d220b8e2815362a11d294d35dbca28568370d8295351937eceec10f2b359b85",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-05.zip": "180775c3969d5e1a4f80dab6d62639945db50ed26b7fb240e66cc384d572295b",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-05.zip": "aef8c5fdce1493fd570b5829a72f2f17c7e459483390f25544d16c2a30be592e",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-06.zip": "ff353ea993bd5db2ac704c7ab30b0f706216208da92089875daed06177b7a805",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-06.zip": "43fc4473820d1fb4fe340d1b1951a87555f6841aa352e684fa95d6adffce04c6",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-07.zip": "13cdc84f34becfaaaa9736896a0a0c92fa64bb20e84492569a1c1bb401634095",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-07.zip": "acab0593c1452660ce74a6c239fb215c1192b0a9c6e8c1689e6495de40a0174b",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-08.zip": "7db2001bc9958a0f42748ab56319a067be0610eb3f69ae7360251f9c54b933e1",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-08.zip": "7003d29a43dd5f9357f838da8766834954939e22c1d80af682d9f33984f67b71",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-09.zip": "ccc54f637eb90c3dd2bb190b3bfa40340c3812917726d203b5a9c94b8d27c727",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-09.zip": "6ef23b02392b481ef9c3855434bf3644289fb6e228b4f7d9a0dfc6d3cdff1116",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-10.zip": "64c3283e3e1020fb99916e908ec129c7ed2829319889db87319f3b48c72f6217",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-10.zip": "26db65ac8020d80ece35df79c254c5f7e24427529bcceeb2972748c4fe2d2707",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-11.zip": "e54cdf3523373e2011ca133f12ee18ed54cf0e5a1a59426a9746fd2c39313a54",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-11.zip": "e1b19cccfe2cdcba48b022790789b7b01edd86c075f39bc152e44c267d43bd51",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-12.zip": "717d3e617fdc6f5c486c16d2f2c0e3e0929fd9158f75827bc603c003ad709544",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-12.zip": "069409f525ebf6370ee1c7defe475167de4b97284c5ac8e68768652968cd3dc9",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-01.zip": "0867b0b8e22069621de45df42cc49a8df1b8217cf777529b1df6d43253927588",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-01.zip": "df725010d55458866eb5a47e9ee708c6796c9d7e77b14c38342cea11f381815e",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-02.zip": "44280cf80923ec6ee42e28e4606723b2f36909eab5c334ee5aee132ff989f12b",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-02.zip": "e918b90fb33df3a3317feea13807a892047f1ec86eeac100bdb7b3dd83285d46",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-03.zip": "aea345f1561a16710812658f2d435f0e02de5fc25d7ba8ad821526d67b2ab229",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-03.zip": "a3b95cfb315641fbfddc61eb32adf2a2588afb7a3973a61f464aca007ad43e3f",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-04.zip": "6a5166823a9e80e25f520a8e7e26f34550c975e26bd1c5bb95a20d530b89bfa5",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-04.zip": "01dbb7bd0135f98bd63bdde6b943cde1accc1770cabf92f68a1ec0653ced3888",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-05.zip": "303a174c2d15248fe00342ac2b01bec41bb4e11c4a5d26d480e2a382808bc020",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-05.zip": "e7355e2775b88009c984db1783bb8ed6b5f24ede2b52bb764151b5722d6a5e42",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-06.zip": "4c980922647b630dbf146cb80934776930f8b4a9b419967710ecb8ce398e036d",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-06.zip": "a1f4a40953740fa83ee9ad97776ff8325d1958654a67f1325614071a983819d4",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-07.zip": "dd5bb32a02e5a3dc93717530abe572f41e1bc50b920daad6e226bb6024e52b51",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-07.zip": "b097dff828f6e43fece23db0d3cb98042a9d7bc19693b8cbfd051d88eb973b7b",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-08.zip": "b8965932ae4008e4f1f8ec1ed344f11fbd1f743b44679dacfab665f05414aced",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-08.zip": "1180129860b6e196e8d70bb9719e81573aa6b4acb423ba5ee7f82f10c836f7ab",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-09.zip": "fcfe6d1c17890b82788b13707bbdc99694361f701a49f15347c8f0e85e55fd1f",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-09.zip": "21dc6570fc6bffad0e7b5f9e99211b82ad07c95ab4f18c3a2daa3b95ec98344c",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-10.zip": "14f11249137327f5ecadfaceab1eea9ba87f819298af645998fc9bd2cde02b77",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-10.zip": "9ecdedab6344fc4cdb154763266b8e09627a71c3cc5574cf868158b541c259c2",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-11.zip": "66c714d54807c313814d0aef6ee2ef21e07e311605b47c23ae32978c721a4b23",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-11.zip": "23735400405627d610123e3a43db3e98ae7addb93459cd670e65a7659a5f081b",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-12.zip": "d497e319364b0c13a0cd59e0192568ea1542e8f430844046189a8cf534895805",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-12.zip": "35318b789f020b0e04c9043112480743855554e52e1d188437cbdaa67246d51d",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2022-01.zip": "f34e867abd33f17c4c9722338d1e6098da86ceb1ed7e68da704de4a1a6fc0b62",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2022-01.zip": "9f5bd01450b05a8c5e48cdc99fa147e85c82ecf7ee7919fa543a4e6039a2b98d",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2022-02.zip": "c4e6259d3d5bab4e1d2349c42d6ac0af6514237b55683a36364672b9be5ec77e",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2022-02.zip": "9c35e30327ac8915cc1333415b7d5018425781c81918e349d26b734525fcdfe5",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2022-03.zip": "763c04742dd6d47f2c01b3215bededcf606c07e7df0af78c341fe9590c5d7d65",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2022-03.zip": "3de0714a2b2582029b32147815298b6e67e972e776ca3f68a4208823b4109404",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2022-04.zip": "cbab8ad431d7c56272aee8eb21be74c33933e63aebeb45fdc0a51d71e3342a29",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2022-04.zip": "7c306ac8b6275a857b064916080e0b6ec502b25a4501c84c3fd2c0b077425de3",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2022-05.zip": "89f651e2e396166ab54a66e53fab3061eb82f7c1bdd33352752c9956da586aae",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2022-05.zip": "c458330243c9d8e048ffc7168c9e3c077c01bb82b1644097a4893fee34069b78",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2022-06.zip": "14a2d341f726acda252f3cd17b20a21bc75b8566fe5a4d060afbc3c763922dd6",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2022-06.zip": "f6f3a69b656b91500b41501a230e663ccc3c1a65f46273595b00682d8f6fabb1",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2022-07.zip": "c248a49cae33740d26b9ba7f3828630fdf0428ad36c68c8752c276e11f4146d0",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2022-07.zip": "17826e5591af8660a7fed74d60e24eee77c822cf0d901dd8af355a10a36699aa",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2022-08.zip": "6a9e64b652806493ec753eec55780cad6420e8fd0daf007778641368d1d4ccc9",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2022-08.zip": "a2680549de5e087566f4d323b3a812c2b9863528c6bc49b0e551cb42c381bb4d",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2022-09.zip": "e3c24622eff11720bd241a37a09eee904424d5f095bed163803faaec1f8094b5",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2022-09.zip": "816e4de946d9f854cc457c86ca396b9cb49b46e80cf44941b59b9ad2124f2ef8",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2022-10.zip": "8406a50b9db5e1b2c2753e8496372f9199193041c698aea959faf40e7786fcba",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2022-10.zip": "e434c29eb544cc57ff574e38685535bb7d04703aee54bc5d52f53cea372810e6",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2022-11.zip": "353bbe11f3aa0dbcd0772c78232e2ec104b02d105ea4173e1f619eed943b5971",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2022-11.zip": "4f4e52f176f69e99353959d287874a4d4a135b5bb4ea85514dd5a3e65958b2d7",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2022-12.zip": "d311ac52d3a542b126e1b6574498609c32c5f0adf566d9f6a5b69c0b72f5a059",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2022-12.zip": "8cd0e885d63b85ee602d80eaae956f9ee3e0e25db264eb5c74026a9ae0d71f4e",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-01.zip": "4b94b8078f553d56986966a816ab1888b57f1c4ac4be9385aa8eb4a0f5d0b5bf",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-01.zip": "5647d5978092d220eb14e11c7854d86815d0eb6204197e37b4808cc599e986f3",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-02.zip": "181f161c13de3e1918f987845d0d7a3e698634d98e5ca83d2a46baaa8602feba",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-02.zip": "7da37820c15fb08600ae668551d0b724326b8f71d761582990721059280a221b",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-03.zip": "1402dfca8c6b948335ab7500cae23093e734a112c11474fab8f10bc93bdc07e9",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-03.zip": "5110b60cbbc5f26048ce02575c26444ea2ed497baed9a5609e118359e1ca3b51",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-04.zip": "55fc2dcc0749ab4b21d12aa9f8d08148a148dc520fc0cf430409189ade9d26c1",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-04.zip": "fa3a3cf7c3b8285687ae8c8014eed8bc58ad3ceb33ccb62ff4298048213c0e6c",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-05.zip": "3b28964792ad73c04a2c95a40704b426b1ebb2d90e215531406d7b029f6b5c3c",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-05.zip": "bf890ea68d979942ed296b058390eb98b0b495547fee2117d3b76d5e7f629b24",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-06.zip": "14cf1b27bb9325e34df4dd0cb2d2b05ae63a6d5706dbf5e0cb6b8f7e92e4cbe9",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-06.zip": "b3ddac1309f9a684f4e811776a6c09fb2239bb8d1ae0ff4bd342a1c32a5e171f",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-07.zip": "7a9c96acb0a88270fd79f7ac5b154ba34467d33c600bec63438bbefaf13e1660",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-07.zip": "82577976d8acd886fda84179ee38c9e7ef445732c3b6a062d6ffd2a9e3cc30bf",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-08.zip": "b8e1882d9bf4ca6755794b20e8631fe2f030a05e252d0c94d14d4f0638aa33bf",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-08.zip": "cf749429c366cef3302a804b3e702937e5f1a77aeddc5b628dca7da547a8935a",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-09.zip": "a4f6804bd2edb66ff385d70a029a52447e68f31d94cccc803aafe34bb537d8ce",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-09.zip": "41ac7eb67a46d14d97daec4c37e8229df5ac6b165639ad4b2c54bc7374930341",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-10.zip": "ecd769121c93962daf9cd5ebfc251e44466db72cf9e1487ce343888056dfadd4",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-10.zip": "ccaf4474f0dc94adedd4330c14995f338186caa2cc9fd0d2e2c55f74cf263a5c",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-11.zip": "cd0ddd41ffd597a7c886cc84406c7e12d8de1d1a330680e9f47fe50f474f46ec",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-11.zip": "153ec1450eb5d999ce253e2c7ca2e81b79a523ff52dd18b14faefab8212b999b",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-12.zip": "8df8f98f81eda3ffc0a3514d9b643c0701c433fb2ee2241dac4e04abe6d312c1",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-12.zip": "91bdf41566cebb86c6f0e3646b0037de9c22e14ee2f592c5722c7e4a19c91119",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-01.zip": "297428b35c676c697975fb7e9e9d3ca4c00f89ac7796df5560854822764b0d1c",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-01.zip": "5a71469b0b363886df904e784dddefc484dd943334b1fb7454713ce4ed715a4b",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-02.zip": "ace924d4afcd55ee43df9ed33423196099ffa83df6043c1310a110df0b3752d5",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-02.zip": "915fad950c48935f3875d88992b8d78290bc8a6fada44408e3ed14aef9a56670",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-03.zip": "9f3b2fc59cc0e30fe2baf0d27dd1f561672f1daf9575b0e7b24fab22e0231734",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-03.zip": "e9c1d0f3e7e3b493277c7f826afb223482d56bdc7611144d398ac10e47307907",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-04.zip": "e9c10a021e622dd6728b6114dab2c3549e3d52d7d75ca9aea4530cf8e1313413",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-04.zip": "b54c9f05af116ccd921b32b25960ae26954c4983992d44f2390bf1de08b2c724",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-05.zip": "b29d1019e7c8e01eaf9ef096b7e85932918ec652e7b67afeee86e877de6453e6",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-05.zip": "8350ab4d61b12ec61539611e30809039f54814213bc4c937609360b1ff28b5e0",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-06.zip": "8185a2fec997ba390b15af9c10bfcd1373c9e2cea18eec0e1a24f2380e99de36",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-06.zip": "def13f4a478c28b0111fb24c57f95fcee80e71982ed74f12e465d20d328e2275",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-07.zip": "c2fded10ec36eddc4e87df6850c87d7e0d2d8b21992eb6ab693ee7913e3dd426",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-07.zip": "9d236281ab6430250ad2b472cbbf03812a40aed42e73c8339fc6be55a2417a82",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-08.zip": "9dbda411a4624f5546de5f42c7f49fdc50e91878d59fcd1f0cf331cb42f8a3d8",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-08.zip": "e17684bc761924eb5e1912c52cfa997eddeb99da303e68e28f6f37369f672b9d",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-09.zip": "57e07af5a0862da969e4b69e8ea0f9d303a7fb691e3b75280ed4e919aa09001a",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-09.zip": "ffb6e7441053137cb7ca81cc83bcdd996612f7dbb15aa2e168a7ee521f8cbbca",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-10.zip": "43e59e7052b1851de4718a041695d437b7d1839382db260002c5c184823dbf95",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-10.zip": "2124978c335473a5d9c0f0e9f238193d56c21ac7e250e065a36e9d1201beb049",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-11.zip": "f44d3cbcc68e41841d473bcd04394b3479fa0ebbe7390395294f1fd177f1420c",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-11.zip": "636a4c7c86445c2774b4eae8598c480fcbc57de7dde5d40f6937c7fac510797c",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-12.zip": "9a6a745d78d3820463c93eb39e8d566f399cd6632facc5331333d8820c1ee16c",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-12.zip": "11a0847e8aacb32eeb725611fda4fe6a8419c03eb0c16e14dfc3b9287e78ecc9",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-01.zip": "e4583eaeb9f60a36f51edc0c420c5dae46ada08a95a2e187cc37a6d4ca01da2c",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-01.zip": "88c95b99d2784a7baac529fe578563d7e05038a1b8a498b2f59bf81b216fee20",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-02.zip": "0ffea7062a8ddcce2cc352a37f0329cdb172cab2128da90f00d4e4faa276e70b",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-02.zip": "9e116dd6754484a19ecc41ced40b8dfa7f62c33d41cdc3317336b1e1f043767f",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-03.zip": "b85a8fdf1e969d04b4035672b2f3e04e42dfbadf2697e103f1ce8556c9df33ba",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-03.zip": "62464a8bfb7ba515628acb76d3e2172d33b88805faa2e701a22537c51a17d139",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-04.zip": "e0425f5d963857b2a66ed2a5a8da635182633a33d8388c723fe9e255ae9e783a",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-04.zip": "7db62cb5e9f32397dacabb3d571b96397024bda3810bde0799c90f61cb773679",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-05.zip": "08a8b62945c67b1c6cb7852290865421033e6b629585d222d0120927938b3c0e",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-05.zip": "996aff38f046b50510301532ac5cbdca115afca971c49cb548f50e5d70e18d99",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-06.zip": "9cf0b46281a62106d755ca9ee79b91b456dd71fad45f9e63d967f1e59fe44955",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-06.zip": "ae7ca242249ca3df06d1222a0c264fe83b18c4b2c19fe656e864f7d081d5e198",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-07.zip": "474a1539ea3341ecd1225144d447a0e465a5bdf104a773d1466b2a69b9b285a9",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-07.zip": "5f2d840c5669ca946529c33f6df32433c5d0cd973eb4adfd40459270c460e7f8",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-08.zip": "22be96c56c387830ba231b125faef3d5dca790d5bba400be1c7943e76828859f",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-08.zip": "c3fca21c71afb4962e89f8e3d84afe5832019ed8f570ee7c7c299f2436a28b62",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-09.zip": "a13d3ec67f1d3a3a0f64958c0ebf44408f586c0763b98ad61d5a053b38e4140b",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-09.zip": "2fa09df245aadc73cf43f837a72c3009fcd7d10c8c4e3db48b2d1021c331841a",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-10.zip": "791ea1d15568f9654251e133166b5811ed9dd2a870d0430a1f770ae1d4be9634",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-10.zip": "1ae86c5fb1f15d8792906b746cc7598ebe7e6e7194b74501db79c874e37d7e14",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-11.zip": "c990b42346cfa801272495c3eab589298df0f53df7bf503b64c6407c8148e87e",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-11.zip": "a3a8abb219373ec1e02e8d1a47015665d180d6130cfe1df71d2fa8fc9de59e59",
+  "futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-12.zip": "976ec3149859d3dfcb1fad77e61765fa54e515b16191c0acc068c68a8410f344",
+  "futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-12.zip": "ef9e84f53a5fa07702958c8700077c8be0a90ec8b3e25110f5611109c3c0090c"
+ },
+ "scope": "reused history only; no live trading",
+ "packages": {
+  "pandas": "2.2.3",
+  "numpy": "2.3.5"
+ }
+}
