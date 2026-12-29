@@ -1,0 +1,86 @@
+"""One writer per checkout. Persist queue.json + reports to the research branch after each tick."""
+from pathlib import Path
+import json, hashlib, sys, os, subprocess, tempfile, time
+from contextlib import contextmanager
+from datetime import datetime, timezone
+HOME=Path(__file__).resolve().parent
+STATE=HOME/'queue.json'
+def stamp():
+    return datetime.now(timezone.utc).isoformat(timespec='seconds')
+def digest(p):
+    return hashlib.sha256(p.read_bytes().rstrip()).hexdigest()
+def persist(s):
+    tmp=STATE.with_suffix('.new')
+    tmp.write_text(json.dumps(s,indent=2,ensure_ascii=False)+'\n')
+    tmp.replace(STATE)
+@contextmanager
+def lock():
+    guard=HOME/'.queue.lock'
+    with guard.open('a+b') as f:
+        if os.name=='nt':
+            import msvcrt
+            f.seek(0)
+            msvcrt.locking(f.fileno(),msvcrt.LK_NBLCK,1)
+        else:
+            import fcntl
+            fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        yield
+
+def validate(j):
+    p=HOME/j['output']
+    d=json.loads(p.read_text())
+    if j['id'] in ('17B','17C','17E','17F'):
+        if len(d['results'])!=15 or len(d['inputs'])!=j['files']: raise ValueError('incomplete experiment')
+        for r in d['results']:
+            if sum(a[0] for a in r['annual'].values())!=r['n'] or abs(r['gross']-r.get('cost',14)-r['net'])>1e-7:
+                raise ValueError('bad count or cost')
+    elif j['id'] in ('07R','07X'):
+        for k in ['2022-25','2026JanNov']:
+            costs=d[k].get('cost_replay',d[k])
+            if not all('net' in costs[x] and 'dd4h' in costs[x] for x in ['1','1.5','2']):
+                raise ValueError('missing venue replay')
+    return digest(p)
+def fingerprint(j):
+    return {name:digest(HOME/name) for name in j['dependencies']}
+def checked(j):
+    j.update(status='done',result_sha=validate(j),source_sha=fingerprint(j))
+    j.pop('error',None)
+def verify(s):
+    for j in s['jobs']:
+        if j['status']=='done':
+            if j['result_sha']!=validate(j) or j['source_sha']!=fingerprint(j):
+                raise ValueError('review changed evidence before promotion: '+j['id'])
+def tick(s,runner=None):
+    verify(s)
+    made=False
+    for j in s['jobs']:
+        if j['status'] not in ('ready','running'): continue
+        j.update(status='running',started=stamp())
+        persist(s)
+        try:
+            if runner: runner(j)
+            else:
+                path=(HOME/j['script']).resolve()
+                if path.parent!=HOME or path.suffix!='.py': raise ValueError('invalid job')
+                subprocess.run([sys.executable,str(path)],check=True,timeout=1500)
+            checked(j)
+            made=True
+            j['finished']=stamp()
+        except Exception as exc:
+            j.update(status='blocked',error=str(exc)[:300])
+        persist(s)
+        if made: break
+    s['idle']=0 if made else s['idle']+1
+    s['last_tick']=stamp()
+    persist(s)
+    return made
+def status(s):
+    return {'idle':s['idle'],'alert':s['idle']>=2,'open':[(j['id'],j['status'],j.get('error',j['title'])) for j in s['jobs'] if j['status']!='done']}
+if __name__=='__main__':
+    with lock():
+        s=json.loads(STATE.read_text())
+        if sys.argv[1:]==['tick']: tick(s)
+        elif sys.argv[1:]==['check']: verify(s)
+        elif sys.argv[1:]: raise SystemExit('usage: queue_v3.py [check|tick]')
+        print(json.dumps(status(s),ensure_ascii=False))
+        if s['idle']>=2: raise SystemExit(2)

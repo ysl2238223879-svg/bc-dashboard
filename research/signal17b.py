@@ -62,13 +62,14 @@ def stats(t,net,edge,rng):
         annual={str(k):[len(a),a.net.mean(),a.edge.mean()] for k,a in df.groupby(t.year)})
     return result
 
-def study(d,compression=False):
+def study(d,compression=False,flow=False):
+    if flow: compression=True
     valid=d.replace([np.inf,-np.inf],np.nan).dropna()
     a=valid[valid.move!=0] if compression else valid[(valid.volume>1)&(valid.move!=0)]
     rows=[]
     rng=np.random.default_rng(17)
-    for threshold in ([.2,.1,.3] if compression else [.005,0,.01]):
-        fired=a.width<a[threshold] if compression else a.oi < -threshold
+    for threshold in ([.10,.05,.15] if flow else [.2,.1,.3] if compression else [.005,0,.01]):
+        fired=a.move.abs()>threshold if flow else a.width<a[threshold] if compression else a.oi < -threshold
         times=[]; matches=[]; fallback=0
         for t in a.index[fired]:
             pool=a[(~fired)&(a.index.year==t.year)&(a.move*a.at[t,'move']>0)]
@@ -90,7 +91,7 @@ def study(d,compression=False):
             row.update(min_oi_drop=threshold,minutes=m,unmatched=int(fired.sum())-len(ix),hour_fallback=fallback,
                        random_net=np.mean([v[k].mean() for v,k in zip(pools,draws)])-14,
                        gross=gross.mean(),net_1_5x=gross.mean()-21,net_2x=gross.mean()-28)
-            if compression: row["width_quantile"]=row.pop("min_oi_drop")
+            if compression: row["imbalance" if flow else "width_quantile"]=row.pop("min_oi_drop")
             rows.append(row)
     return dict(scheduled=len(d),missing_oi=None if compression else int(d.oi.isna().sum()),complete=len(valid),eligible=len(a),
                 units='basis points/event, win in fractions; CI columns net and edge; annual n/net/edge',

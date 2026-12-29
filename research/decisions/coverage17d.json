@@ -1,0 +1,12 @@
+{
+ "prefix": "data/futures/um/daily/liquidationSnapshot/BTCUSDT/",
+ "first_keys": [],
+ "truncated": "false",
+ "decision": "coverage probe only; verify complete dated history before any test",
+ "inputs": {},
+ "scope": "reused history only; no live trading",
+ "packages": {
+  "pandas": "2.2.3",
+  "numpy": "2.3.5"
+ }
+}

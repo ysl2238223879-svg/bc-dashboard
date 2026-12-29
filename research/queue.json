@@ -1,0 +1,170 @@
+{
+  "version": 3,
+  "idle": 0,
+  "jobs": [
+    {
+      "id": "07R",
+      "title": "基准复算及敏感性",
+      "status": "done",
+      "script": "recheck07.py",
+      "dependencies": [
+        "recheck07.py",
+        "archive_cache.py",
+        "lab.py",
+        "protocol_v3.md",
+        "vol_entry.py",
+        "exit_review.py",
+        "decisions/trend07.json"
+      ],
+      "output": "decisions/recheck07.json",
+      "files": 0,
+      "result_sha": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699",
+      "source_sha": {
+        "recheck07.py": "5981aa9b7ee21beedf8ac39d118b56708cca536ecaa19bf60abe5cf79710e383",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf",
+        "protocol_v3.md": "75c4721be7d2905b27a719f062757115d19256621491368c11d362f8c6b9820c",
+        "vol_entry.py": "ba0f60ad64a4a1641f13538805f5c12c3139d1b6f65cfb5d3cb9d88d9cb92f09",
+        "exit_review.py": "f150c1386ff3a5fb49727c77db507bd47963d00b16045ae381f5270a3462b9e4",
+        "decisions/trend07.json": "5dd4b4a0ed443da0df6273b643d62650461a48dfee03d616fdd68fcbe9f43b79"
+      }
+    },
+    {
+      "id": "07X",
+      "title": "OKX同规则复核",
+      "status": "external",
+      "script": "venue07.py",
+      "dependencies": [
+        "venue07.py",
+        "archive_cache.py",
+        "lab.py",
+        "recheck07.py",
+        "protocol_v3.md"
+      ],
+      "output": "decisions/venue07.json",
+      "files": 0
+    },
+    {
+      "id": "17B",
+      "title": "持仓量收缩",
+      "status": "done",
+      "script": "signal17b.py",
+      "dependencies": [
+        "signal17b.py",
+        "archive_cache.py",
+        "lab.py",
+        "inputs17b.py",
+        "protocol_v3.md"
+      ],
+      "output": "decisions/signal17b.json",
+      "files": 288,
+      "result_sha": "76f726e488b5594e68c33333e8f0d2801a7492c29b83d97986b814f53c9277cc",
+      "source_sha": {
+        "signal17b.py": "02fa819f9e55613c7eddc196ad701a266a66290c9fb9e8f5536cb687126cc78a",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf",
+        "inputs17b.py": "39617cd113d751824ea47a5cbe03541ee18f0b952becd83b4a59ee80aafc12f2",
+        "protocol_v3.md": "75c4721be7d2905b27a719f062757115d19256621491368c11d362f8c6b9820c"
+      }
+    },
+    {
+      "id": "17C",
+      "title": "收缩突破",
+      "status": "done",
+      "script": "signal17c.py",
+      "dependencies": [
+        "signal17c.py",
+        "archive_cache.py",
+        "lab.py",
+        "inputs17b.py",
+        "signal17b.py",
+        "protocol17c.md"
+      ],
+      "output": "decisions/signal17c.json",
+      "files": 96,
+      "result_sha": "6994820eaf97bd2d71a1da2c7d26f019ee1da8388e4ca46b53f4b12c385b2995",
+      "source_sha": {
+        "signal17c.py": "c6b74f9e40ba7a4064a0f150b598359e8c93dff54be11f82c2dee318e09c8012",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf",
+        "inputs17b.py": "39617cd113d751824ea47a5cbe03541ee18f0b952becd83b4a59ee80aafc12f2",
+        "signal17b.py": "02fa819f9e55613c7eddc196ad701a266a66290c9fb9e8f5536cb687126cc78a",
+        "protocol17c.md": "20130530750a3df955cb98ab8620d5aa09b11d9473645214030c12bb413abcf0"
+      }
+    },
+    {
+      "id": "17D",
+      "title": "爆仓冲击",
+      "status": "blocked",
+      "error": "币安BTC日度liquidationSnapshot目录为空，需验证其他公开历史来源，禁止用价格替代爆仓",
+      "evidence": "decisions/coverage17d.json"
+    },
+    {
+      "id": "17E",
+      "title": "主动成交量",
+      "status": "done",
+      "script": "signal17e.py",
+      "dependencies": [
+        "signal17e.py",
+        "archive_cache.py",
+        "lab.py",
+        "inputs17b.py",
+        "signal17b.py",
+        "protocol17e.md"
+      ],
+      "output": "decisions/signal17e.json",
+      "files": 96,
+      "started": "2026-12-29T01:14:56+00:00",
+      "result_sha": "f6d6f85af1d6e3585e60876999fa8f05742ecf41a138c072d781fbc476c61a3e",
+      "source_sha": {
+        "signal17e.py": "3c77c4e3f8f273bd6c2cdc987a56607ca1c93d206781a567dd1a790d6fc06c79",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf",
+        "inputs17b.py": "39617cd113d751824ea47a5cbe03541ee18f0b952becd83b4a59ee80aafc12f2",
+        "signal17b.py": "02fa819f9e55613c7eddc196ad701a266a66290c9fb9e8f5536cb687126cc78a",
+        "protocol17e.md": "15064a539c6d4f230806a130d9c3ff05cb647621513ab6ff519d5a77814e7a43"
+      },
+      "finished": "2026-12-29T01:15:16+00:00"
+    },
+    {
+      "id": "07P",
+      "title": "冻结基准与模拟成交对照，独立未来观测",
+      "status": "monitor",
+      "script": "shadow07.py",
+      "output": "shadow07.json",
+      "start": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "17F",
+      "title": "现货永续价差",
+      "status": "ready",
+      "script": "signal17f.py",
+      "dependencies": [
+        "protocol17f.md",
+        "signal17f.py",
+        "signal17b.py",
+        "inputs17b.py",
+        "lab.py",
+        "archive_cache.py"
+      ],
+      "output": "decisions/signal17f.json",
+      "files": 144
+    },
+    {
+      "id": "17G",
+      "title": "交易时段",
+      "status": "design"
+    },
+    {
+      "id": "17H",
+      "title": "跨币领先滞后",
+      "status": "design"
+    },
+    {
+      "id": "17I",
+      "title": "增量价值，需有合格信号",
+      "status": "conditional"
+    }
+  ],
+  "last_tick": "2026-12-29T01:15:16+00:00"
+}

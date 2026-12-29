@@ -9,6 +9,7 @@ from signal17b import inputs,forward,study,H
 def features(px,rates):
     t=px.index[(px.index.hour%4==0)&(px.index.minute==0)]
     t=t[t.year==(t+25*H).year]
+    t=t[t+24*H+H/4<=px.index[-1]]
     before=px.c.shift(2)
     width=before.rolling(20).std()/before.rolling(20).mean()
     last=px.c.shift()
