@@ -270,7 +270,7 @@
     {
       "id": "07L",
       "title": "先预登记再实现成交延迟、滑点与深度压力，保留07P冻结规则",
-      "status": "ready",
+      "status": "done",
       "script": "stress07.py",
       "output": "decisions/stress07.json",
       "files": 558,
@@ -286,8 +286,24 @@
         "lab.py",
         "decisions/recheck07.json",
         "decisions/venue07.json"
-      ]
+      ],
+      "started": "2026-12-29T05:31:47+00:00",
+      "result_sha": "c02b9187517c3baf6d63d59c9e4b5697e527cc226c214ae3d95c30aa20c3bc2b",
+      "source_sha": {
+        "protocol07l.md": "d5d0c358dac78b5e5cab507a8737f9606460b24225b20a162665b04899bdee61",
+        "stress07.py": "129b6c06ed5ee97d30fc90a944135a7a365eee131c99c2f1bd6231cdfedee255",
+        "check07l.py": "1d23196a83da91b87ddd4eee65d3c6a9fd8d90fd1e2918a2ed3d36fee8034097",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "venue07.py": "bc191bdf35a62187c3f65c51e961ed6198219f7c9ebe7149c439b73448676e45",
+        "recheck07.py": "5981aa9b7ee21beedf8ac39d118b56708cca536ecaa19bf60abe5cf79710e383",
+        "vol_entry.py": "ba0f60ad64a4a1641f13538805f5c12c3139d1b6f65cfb5d3cb9d88d9cb92f09",
+        "exit_review.py": "f150c1386ff3a5fb49727c77db507bd47963d00b16045ae381f5270a3462b9e4",
+        "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf",
+        "decisions/recheck07.json": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699",
+        "decisions/venue07.json": "db97d31fca60270ce57589adfbc6de98beac1dea5872fb0a2d7ec66bf609f95b"
+      },
+      "finished": "2026-12-29T05:31:51+00:00"
     }
   ],
-  "last_tick": "2026-12-29T01:21:26+00:00"
+  "last_tick": "2026-12-29T05:31:51+00:00"
 }
