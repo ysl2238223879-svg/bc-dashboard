@@ -23,6 +23,21 @@ class Checks(unittest.TestCase):
             self.assertTrue(q.status(s)['alert'])
             (q.HOME/'second.json').write_text('{"changed":1}')
             with self.assertRaises(ValueError): q.verify(s)
+    def test_frozen_paper(self):
+        from shadow07 import START,BAR,SYMS,advance
+        def frame(last,price):
+            a=[[last-i*BAR,100,100,100,100] for i in range(181,0,-1)]
+            a[-1]=[last-BAR,price,price,price,price]
+            return {k:a for k in SYMS}
+        s={'observations':[]}
+        one=advance(s,frame(START,110),START)
+        self.assertEqual(one['assets']['BTC']['order'][0],'buy')
+        self.assertEqual(one['assets']['BTC']['qty'],0)
+        s['observations'].append(one)
+        with self.assertRaises(ValueError):advance(s,frame(START,110),START)
+        two=advance(s,frame(START+BAR,110),START+BAR,quote=lambda symbol,cut:130)
+        self.assertEqual(two['assets']['BTC']['fill'],130)
+        self.assertGreater(two['assets']['BTC']['qty'],0)
     def test_cost_and_funding(self):
         t=pd.date_range('2025-02-01',periods=200,freq='15min')
         p=pd.Series(100.,index=t)

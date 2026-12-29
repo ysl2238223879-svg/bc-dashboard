@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "idle": 0,
+  "idle": 1,
   "jobs": [
     {
       "id": "07R",
@@ -32,7 +32,7 @@
     {
       "id": "07X",
       "title": "OKX同规则复核",
-      "status": "external",
+      "status": "done",
       "script": "venue07.py",
       "dependencies": [
         "venue07.py",
@@ -42,7 +42,15 @@
         "protocol_v3.md"
       ],
       "output": "decisions/venue07.json",
-      "files": 0
+      "files": 0,
+      "result_sha": "db97d31fca60270ce57589adfbc6de98beac1dea5872fb0a2d7ec66bf609f95b",
+      "source_sha": {
+        "venue07.py": "bc191bdf35a62187c3f65c51e961ed6198219f7c9ebe7149c439b73448676e45",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf",
+        "recheck07.py": "5981aa9b7ee21beedf8ac39d118b56708cca536ecaa19bf60abe5cf79710e383",
+        "protocol_v3.md": "75c4721be7d2905b27a719f062757115d19256621491368c11d362f8c6b9820c"
+      }
     },
     {
       "id": "17B",
@@ -137,7 +145,7 @@
     {
       "id": "17F",
       "title": "现货永续价差",
-      "status": "ready",
+      "status": "blocked",
       "script": "signal17f.py",
       "dependencies": [
         "protocol17f.md",
@@ -148,7 +156,10 @@
         "archive_cache.py"
       ],
       "output": "decisions/signal17f.json",
-      "files": 144
+      "files": 144,
+      "started": "2026-12-29T01:17:10+00:00",
+      "error": "2023-03-24 UTC 缺5根现货K线，原测试中止",
+      "evidence": "protocol17fx.md"
     },
     {
       "id": "17G",
@@ -166,5 +177,5 @@
       "status": "conditional"
     }
   ],
-  "last_tick": "2026-12-29T01:15:16+00:00"
+  "last_tick": "2026-12-29T01:17:53+00:00"
 }

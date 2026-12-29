@@ -28,7 +28,14 @@ def snapshot(s,cut):
     for t,o,h,l,c in rows:
         if not 0<l<=min(o,c)<=max(o,c)<=h<math.inf: raise ValueError('invalid bar')
     return rows
-def advance(s,rows,cut):
+def opening_quote(symbol,cut):
+    # Only the open of the first completed minute is used for paper fills.
+    url=f'https://www.okx.com/api/v5/market/history-candles?instId={symbol}-USDT&bar=1m&after={(cut+60)*1000}&limit=1'
+    x=json.loads(subprocess.check_output(['curl','-fsS','--max-time','25','--retry','1',url]))['data'][0]
+    if int(x[0])!=cut*1000 or x[-1]!='1' or not 0<float(x[1])<math.inf:
+        raise ValueError('first minute not confirmed')
+    return float(x[1])
+def advance(s,rows,cut,quote=opening_quote):
     prev=s['observations'][-1] if s['observations'] else None
     if prev and cut<=prev['cut']: raise ValueError('duplicate')
     a={'cut':cut,'missed':(cut-(prev['cut']+BAR if prev else START))//BAR,'assets':{}}
@@ -41,7 +48,7 @@ def advance(s,rows,cut):
         if side!='hold':
             # Decision belongs to previous observed boundary. Only fill at the subsequent boundary.
             target=prev['cut']+BAR
-            fill=next((bar[1] for bar in d if bar[0]==target),None)
+            fill=quote(symbol,target) if target==cut else next((bar[1] for bar in d if bar[0]==target),None)
             if fill is None: raise ValueError('pending fill outside window')
             if side=='buy':
                 qty=cash*w/(fill*(1+FEE))
@@ -50,7 +57,7 @@ def advance(s,rows,cut):
                 cash+=qty*fill*(1-FEE)
                 qty=0.
         order=decide(d,qty>0)
-        a['assets'][symbol]=dict(cash=cash,qty=qty,close=d[-1][4],equity=cash+qty*d[-1][4],order=order,
+        a['assets'][symbol]=dict(cash=cash,qty=qty,close=d[-1][4],equity=cash+qty*(fill if fill is not None and target==cut else d[-1][4]),order=order,
           fill=fill,source_sha=hashlib.sha256(json.dumps(d).encode()).hexdigest())
     a['equity']=statistics.mean(x['equity'] for x in a['assets'].values())
     return a
