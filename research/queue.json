@@ -248,7 +248,7 @@
     {
       "id": "07M",
       "title": "波动率匹配持有对照",
-      "status": "ready",
+      "status": "done",
       "script": "risk07.py",
       "output": "decisions/risk07.json",
       "dependencies": [
@@ -256,8 +256,22 @@
         "recheck07.py",
         "lab.py",
         "archive_cache.py"
-      ]
+      ],
+      "started": "2026-12-29T01:21:25+00:00",
+      "result_sha": "899cfb5a61240a62fe41c4896a5a5020ff517b8a795cd4cd43718ef43e14a2e5",
+      "source_sha": {
+        "risk07.py": "e7ca50d51e4a81cf64c512859a7f7c05e477ef194f41b90525c731864a9ba22c",
+        "recheck07.py": "5981aa9b7ee21beedf8ac39d118b56708cca536ecaa19bf60abe5cf79710e383",
+        "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae"
+      },
+      "finished": "2026-12-29T01:21:26+00:00"
+    },
+    {
+      "id": "07L",
+      "title": "先预登记再实现成交延迟、滑点与深度压力，保留07P冻结规则",
+      "status": "design"
     }
   ],
-  "last_tick": "2026-12-29T01:20:35+00:00"
+  "last_tick": "2026-12-29T01:21:26+00:00"
 }
