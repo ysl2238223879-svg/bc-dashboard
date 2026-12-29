@@ -1,0 +1,1335 @@
+{
+ "2022-25": {
+  "cost_replay": {
+   "1": {
+    "net": 133.9777,
+    "dd4h": 20.1413
+   },
+   "2": {
+    "net": 128.9308,
+    "dd4h": 20.4313
+   },
+   "1.5": {
+    "net": 131.4392,
+    "dd4h": 20.2864
+   }
+  },
+  "comparison": {
+   "base": {
+    "net": 131.4392,
+    "dd4h": 20.2864
+   },
+   "BTC": {
+    "net": 89.2474,
+    "dd4h": 67.2139
+   },
+   "ETH": {
+    "net": -19.3355,
+    "dd4h": 76.2269
+   },
+   "basket": {
+    "net": 14.3591,
+    "dd4h": 77.4627
+   },
+   "cash": {
+    "net": 0.0,
+    "dd4h": 0.0
+   },
+   "late": {
+    "net": 104.4146,
+    "dd4h": 24.9658
+   }
+  },
+  "annual": {
+   "base": {
+    "2022": {
+     "net": -14.307,
+     "dd4h": 19.9966
+    },
+    "2023": {
+     "net": 114.7298,
+     "dd4h": 19.9867
+    },
+    "2024": {
+     "net": 25.6024,
+     "dd4h": 17.9749
+    },
+    "2025": {
+     "net": 0.1386,
+     "dd4h": 15.3831
+    }
+   },
+   "BTC": {
+    "2022": {
+     "net": -64.2446,
+     "dd4h": 67.2139
+    },
+    "2023": {
+     "net": 155.6073,
+     "dd4h": 21.186
+    },
+    "2024": {
+     "net": 121.3058,
+     "dd4h": 30.0061
+    },
+    "2025": {
+     "net": -6.4331,
+     "dd4h": 34.368
+    }
+   },
+   "ETH": {
+    "2022": {
+     "net": -67.4972,
+     "dd4h": 76.2269
+    },
+    "2023": {
+     "net": 90.7711,
+     "dd4h": 27.7136
+    },
+    "2024": {
+     "net": 46.2739,
+     "dd4h": 45.3218
+    },
+    "2025": {
+     "net": -11.063,
+     "dd4h": 61.8032
+    }
+   },
+   "basket": {
+    "2022": {
+     "net": -75.2945,
+     "dd4h": 77.4627
+    },
+    "2023": {
+     "net": 187.6129,
+     "dd4h": 23.7947
+    },
+    "2024": {
+     "net": 89.612,
+     "dd4h": 35.1355
+    },
+    "2025": {
+     "net": -15.1204,
+     "dd4h": 46.1035
+    }
+   },
+   "cash": {
+    "2022": {
+     "net": 0.0,
+     "dd4h": 0.0
+    },
+    "2023": {
+     "net": 0.0,
+     "dd4h": 0.0
+    },
+    "2024": {
+     "net": 0.0,
+     "dd4h": 0.0
+    },
+    "2025": {
+     "net": 0.0,
+     "dd4h": 0.0
+    }
+   },
+   "late": {
+    "2022": {
+     "net": -20.156,
+     "dd4h": 24.8223
+    },
+    "2023": {
+     "net": 110.9197,
+     "dd4h": 18.7568
+    },
+    "2024": {
+     "net": 25.7314,
+     "dd4h": 20.3372
+    },
+    "2025": {
+     "net": -3.4597,
+     "dd4h": 16.9212
+    }
+   }
+  },
+  "regime_contribution_pp": {
+   "up": {
+    "base": 165.7994,
+    "BTC": 80.0602,
+    "ETH": 99.6345,
+    "basket": 76.4172,
+    "cash": 0.0,
+    "late": 153.7913
+   },
+   "down": {
+    "base": -2.9809,
+    "BTC": 39.2034,
+    "ETH": 6.4224,
+    "basket": 17.8158,
+    "cash": 0.0,
+    "late": -3.2504
+   },
+   "side": {
+    "base": -31.3792,
+    "BTC": -30.0161,
+    "ETH": -125.3924,
+    "basket": -79.8738,
+    "cash": 0.0,
+    "late": -46.1263
+   }
+  },
+  "grid": {
+   "16/8": {
+    "net": 138.5409,
+    "dd4h": 21.4635
+   },
+   "16/10": {
+    "net": 103.7342,
+    "dd4h": 25.4411
+   },
+   "16/12": {
+    "net": 100.9115,
+    "dd4h": 27.8917
+   },
+   "20/8": {
+    "net": 171.048,
+    "dd4h": 20.2086
+   },
+   "20/10": {
+    "net": 131.4392,
+    "dd4h": 20.2864
+   },
+   "20/12": {
+    "net": 120.2793,
+    "dd4h": 22.2078
+   },
+   "24/8": {
+    "net": 166.2585,
+    "dd4h": 19.5141
+   },
+   "24/10": {
+    "net": 131.8652,
+    "dd4h": 18.9582
+   },
+   "24/12": {
+    "net": 116.223,
+    "dd4h": 21.7429
+   }
+  },
+  "random_net_percentiles_5_50_95": [
+   -42.88601806529351,
+   13.574970350007098,
+   122.68165845863929
+  ],
+  "without_largest_pnl_net_pct": 54.796236988536016,
+  "largest": [
+   "SOL",
+   "2023-09-30 16:00:00",
+   "2024-01-22 20:00:00",
+   0.754095907645046,
+   2.18155093111411,
+   0.560527074633604
+  ],
+  "trade_fields": [
+   "asset",
+   "entry_utc",
+   "exit_utc",
+   "weight",
+   "sleeve_return_fraction",
+   "initial_portfolio_pnl_fraction"
+  ],
+  "trades": [
+   [
+    "BTC",
+    "2022-02-07 16:00:00",
+    "2022-02-17 20:00:00",
+    0.5896188316635204,
+    -0.036556388034989507,
+    -0.012185462678329836
+   ],
+   [
+    "BTC",
+    "2022-03-24 16:00:00",
+    "2022-04-06 16:00:00",
+    0.5559596771661292,
+    0.0009565505228086302,
+    0.00030719416357392193
+   ],
+   [
+    "BTC",
+    "2022-07-08 04:00:00",
+    "2022-08-19 08:00:00",
+    0.4448110554058548,
+    -0.005409897167176769,
+    -0.0017390388445366466
+   ],
+   [
+    "BTC",
+    "2022-10-26 12:00:00",
+    "2022-11-08 08:00:00",
+    0.9934911634423933,
+    -0.041051750491789774,
+    -0.013124902526512902
+   ],
+   [
+    "BTC",
+    "2022-12-13 12:00:00",
+    "2022-12-17 00:00:00",
+    1.0,
+    -0.04859515968568506,
+    -0.0148988446021462
+   ],
+   [
+    "BTC",
+    "2023-01-09 00:00:00",
+    "2023-02-09 20:00:00",
+    1.0,
+    0.283570274131586,
+    0.0827152594742519
+   ],
+   [
+    "BTC",
+    "2023-02-16 00:00:00",
+    "2023-03-03 04:00:00",
+    0.9518994587558923,
+    -0.08022885338041907,
+    -0.030038287496369522
+   ],
+   [
+    "BTC",
+    "2023-03-14 16:00:00",
+    "2023-04-20 20:00:00",
+    0.6212772469473878,
+    0.051601882579211944,
+    0.01777010164487326
+   ],
+   [
+    "BTC",
+    "2023-06-20 20:00:00",
+    "2023-07-17 20:00:00",
+    1.0,
+    0.06571681738386559,
+    0.023798645693659914
+   ],
+   [
+    "BTC",
+    "2023-10-02 00:00:00",
+    "2023-10-11 16:00:00",
+    1.0,
+    -0.045344439785430346,
+    -0.017500142318557146
+   ],
+   [
+    "BTC",
+    "2023-10-23 04:00:00",
+    "2024-01-18 20:00:00",
+    1.0,
+    0.33183783890648977,
+    0.12226162185436161
+   ],
+   [
+    "BTC",
+    "2024-02-08 00:00:00",
+    "2024-03-17 00:00:00",
+    0.9368024980330569,
+    0.4396579984830409,
+    0.2157399502212011
+   ],
+   [
+    "BTC",
+    "2024-04-08 12:00:00",
+    "2024-04-13 20:00:00",
+    0.6682180087261624,
+    -0.07154246442153467,
+    -0.050540417637850256
+   ],
+   [
+    "BTC",
+    "2024-05-15 20:00:00",
+    "2024-06-11 12:00:00",
+    0.7379312302021844,
+    0.008311544932413373,
+    0.005451534095075598
+   ],
+   [
+    "BTC",
+    "2024-07-16 00:00:00",
+    "2024-08-01 16:00:00",
+    0.8962864054663429,
+    -0.02698366095205562,
+    -0.01784565885990016
+   ],
+   [
+    "BTC",
+    "2024-08-23 20:00:00",
+    "2024-09-04 04:00:00",
+    0.5861782830496833,
+    -0.06535043006874885,
+    -0.042053321019819956
+   ],
+   [
+    "BTC",
+    "2024-09-19 00:00:00",
+    "2024-10-01 20:00:00",
+    0.7544539392206765,
+    -0.0016313306505449932,
+    -0.000981166371981066
+   ],
+   [
+    "BTC",
+    "2024-10-18 16:00:00",
+    "2024-12-20 12:00:00",
+    1.0,
+    0.346170308649727,
+    0.2078650230537227
+   ],
+   [
+    "BTC",
+    "2025-01-17 16:00:00",
+    "2025-01-27 08:00:00",
+    0.7298185702220213,
+    -0.036208633630030795,
+    -0.02926872111561264
+   ],
+   [
+    "BTC",
+    "2025-04-22 16:00:00",
+    "2025-06-05 20:00:00",
+    0.7272439565988246,
+    0.0861032505715138,
+    0.0670801752873984
+   ],
+   [
+    "BTC",
+    "2025-07-02 20:00:00",
+    "2025-07-25 04:00:00",
+    1.0,
+    0.050160253345743255,
+    0.04244294163525678
+   ],
+   [
+    "BTC",
+    "2025-08-11 04:00:00",
+    "2025-08-18 04:00:00",
+    1.0,
+    -0.05464528492238707,
+    -0.04855724372828215
+   ],
+   [
+    "BTC",
+    "2025-09-12 20:00:00",
+    "2025-09-22 08:00:00",
+    1.0,
+    -0.037284237076254945,
+    -0.031319973613083404
+   ],
+   [
+    "BTC",
+    "2025-10-02 00:00:00",
+    "2025-10-11 00:00:00",
+    1.0,
+    -0.05107364166122719,
+    -0.041303897521123185
+   ],
+   [
+    "ETH",
+    "2022-03-24 16:00:00",
+    "2022-04-11 12:00:00",
+    0.4719790620806069,
+    -0.010533347931568349,
+    -0.0035111159771894496
+   ],
+   [
+    "ETH",
+    "2022-07-16 20:00:00",
+    "2022-08-20 00:00:00",
+    0.35925902152763817,
+    0.0724294891243693,
+    0.023888854704972193
+   ],
+   [
+    "ETH",
+    "2022-09-11 00:00:00",
+    "2022-09-18 20:00:00",
+    0.5069892567764179,
+    -0.1132323053708123,
+    -0.04005152012466169
+   ],
+   [
+    "ETH",
+    "2022-10-25 16:00:00",
+    "2022-11-08 08:00:00",
+    0.8682133037619872,
+    0.04967776739082086,
+    0.015581906261008275
+   ],
+   [
+    "ETH",
+    "2022-12-13 16:00:00",
+    "2022-12-16 12:00:00",
+    0.7009556793452223,
+    -0.06009114757690881,
+    -0.01978449705298038
+   ],
+   [
+    "ETH",
+    "2023-01-06 20:00:00",
+    "2023-02-10 16:00:00",
+    1.0,
+    0.19325469575595866,
+    0.059804010875540436
+   ],
+   [
+    "ETH",
+    "2023-02-16 16:00:00",
+    "2023-03-09 00:00:00",
+    0.7616224854287922,
+    -0.08612818952947898,
+    -0.031803778983980145
+   ],
+   [
+    "ETH",
+    "2023-03-14 16:00:00",
+    "2023-04-21 20:00:00",
+    0.6509788920127774,
+    0.025301101514442648,
+    0.00853803869778378
+   ],
+   [
+    "ETH",
+    "2023-05-29 00:00:00",
+    "2023-06-05 20:00:00",
+    1.0,
+    -0.05550007903303511,
+    -0.01920276270628066
+   ],
+   [
+    "ETH",
+    "2023-06-22 04:00:00",
+    "2023-08-01 04:00:00",
+    0.9440186175350125,
+    -0.047136521302036716,
+    -0.01540386017766208
+   ],
+   [
+    "ETH",
+    "2023-09-29 08:00:00",
+    "2023-10-09 12:00:00",
+    1.0,
+    -0.05863921698956798,
+    -0.01825958420242803
+   ],
+   [
+    "ETH",
+    "2023-10-23 04:00:00",
+    "2023-12-18 12:00:00",
+    1.0,
+    0.2615200110793767,
+    0.07665910577348947
+   ],
+   [
+    "ETH",
+    "2023-12-28 04:00:00",
+    "2024-01-22 12:00:00",
+    0.8514558401919429,
+    -0.013160169992006088,
+    -0.004866474657365754
+   ],
+   [
+    "ETH",
+    "2024-02-09 12:00:00",
+    "2024-03-17 00:00:00",
+    0.8229572315364153,
+    0.33287598096242776,
+    0.12147365413673483
+   ],
+   [
+    "ETH",
+    "2024-04-08 20:00:00",
+    "2024-04-13 20:00:00",
+    0.5982953444161396,
+    -0.10083705480456495,
+    -0.04904667052110132
+   ],
+   [
+    "ETH",
+    "2024-05-20 20:00:00",
+    "2024-06-07 20:00:00",
+    0.6341720004852041,
+    0.04440208044628968,
+    0.01941918946879114
+   ],
+   [
+    "ETH",
+    "2024-09-22 00:00:00",
+    "2024-10-02 20:00:00",
+    0.7021522179166546,
+    -0.06601303072068976,
+    -0.030152628717966038
+   ],
+   [
+    "ETH",
+    "2024-10-20 16:00:00",
+    "2024-10-26 00:00:00",
+    0.9000017599112006,
+    -0.09013715811432454,
+    -0.03845388174809543
+   ],
+   [
+    "ETH",
+    "2024-11-07 04:00:00",
+    "2024-12-19 20:00:00",
+    0.7920605347227926,
+    0.16099972489994152,
+    0.06249386547629134
+   ],
+   [
+    "ETH",
+    "2025-05-08 04:00:00",
+    "2025-06-06 00:00:00",
+    0.5328638317061276,
+    0.14235168052097036,
+    0.06415152275770646
+   ],
+   [
+    "ETH",
+    "2025-06-11 00:00:00",
+    "2025-06-20 20:00:00",
+    0.5828701539306479,
+    -0.08415532450493868,
+    -0.04332372545258321
+   ],
+   [
+    "ETH",
+    "2025-07-09 16:00:00",
+    "2025-08-02 00:00:00",
+    0.6348174327097669,
+    0.19689663507214616,
+    0.09283341248484907
+   ],
+   [
+    "ETH",
+    "2025-08-08 20:00:00",
+    "2025-08-19 20:00:00",
+    0.6571731272187455,
+    0.011705041445912778,
+    0.006605346776260282
+   ],
+   [
+    "ETH",
+    "2025-08-22 20:00:00",
+    "2025-09-22 04:00:00",
+    0.5711576822177087,
+    -0.06336303050327552,
+    -0.03617533165349861
+   ],
+   [
+    "ETH",
+    "2025-10-06 16:00:00",
+    "2025-10-10 20:00:00",
+    0.9397043788640568,
+    -0.1375791101654824,
+    -0.07356993508289707
+   ],
+   [
+    "ETH",
+    "2025-12-09 16:00:00",
+    "2025-12-17 20:00:00",
+    0.5210597090490076,
+    -0.06927113671086005,
+    -0.031946218556678695
+   ],
+   [
+    "SOL",
+    "2022-03-24 08:00:00",
+    "2022-04-11 12:00:00",
+    0.3887646027592478,
+    0.026429971661177998,
+    0.008809990553726
+   ],
+   [
+    "SOL",
+    "2022-07-18 08:00:00",
+    "2022-07-26 04:00:00",
+    0.2986462488894387,
+    -0.042564257131219696,
+    -0.014563076413658976
+   ],
+   [
+    "SOL",
+    "2022-08-13 04:00:00",
+    "2022-08-19 04:00:00",
+    0.3541270070067207,
+    -0.06869277446244348,
+    -0.022502396058041715
+   ],
+   [
+    "SOL",
+    "2022-09-12 12:00:00",
+    "2022-09-19 00:00:00",
+    0.4709014124210742,
+    -0.08325388951713142,
+    -0.025398917735858104
+   ],
+   [
+    "SOL",
+    "2022-10-31 12:00:00",
+    "2022-11-08 00:00:00",
+    0.6502110373542714,
+    -0.08544909431597902,
+    -0.02389831158217208
+   ],
+   [
+    "SOL",
+    "2023-01-09 00:00:00",
+    "2023-02-09 04:00:00",
+    0.3835005927625188,
+    0.2080109928306748,
+    0.053205181149312934
+   ],
+   [
+    "SOL",
+    "2023-02-20 04:00:00",
+    "2023-02-25 20:00:00",
+    0.4356479811167728,
+    -0.07154157088120094,
+    -0.0221053297442544
+   ],
+   [
+    "SOL",
+    "2023-03-20 08:00:00",
+    "2023-03-27 16:00:00",
+    0.3747603609683609,
+    -0.05469673628547578,
+    -0.01569142560461248
+   ],
+   [
+    "SOL",
+    "2023-04-11 16:00:00",
+    "2023-04-21 20:00:00",
+    0.40048248385237073,
+    -0.03699988083630312,
+    -0.010033962456328155
+   ],
+   [
+    "SOL",
+    "2023-06-04 08:00:00",
+    "2023-06-07 20:00:00",
+    0.832053363022016,
+    -0.10279636936761138,
+    -0.026845794625269027
+   ],
+   [
+    "SOL",
+    "2023-06-30 04:00:00",
+    "2023-07-24 12:00:00",
+    0.39718990324118675,
+    0.09658355486864956,
+    0.022630424245778626
+   ],
+   [
+    "SOL",
+    "2023-09-30 16:00:00",
+    "2024-01-22 20:00:00",
+    0.754095907645046,
+    2.18155093111411,
+    0.560527074633604
+   ],
+   [
+    "SOL",
+    "2024-02-10 04:00:00",
+    "2024-02-21 12:00:00",
+    0.45436965955039554,
+    -0.03348346264474711,
+    -0.02737161871609262
+   ],
+   [
+    "SOL",
+    "2024-02-29 00:00:00",
+    "2024-04-05 08:00:00",
+    0.5328983239163977,
+    0.24911329655099346,
+    0.1968232126317159
+   ],
+   [
+    "SOL",
+    "2024-05-16 04:00:00",
+    "2024-06-11 16:00:00",
+    0.4213557345155448,
+    -0.04071157848762108,
+    -0.04017900523526281
+   ],
+   [
+    "SOL",
+    "2024-07-15 20:00:00",
+    "2024-08-01 16:00:00",
+    0.5100017329679676,
+    0.022977755880533524,
+    0.021753946318809957
+   ],
+   [
+    "SOL",
+    "2024-09-19 16:00:00",
+    "2024-10-02 20:00:00",
+    0.5671328712651501,
+    -0.012986809846413538,
+    -0.012577638645331306
+   ],
+   [
+    "SOL",
+    "2024-10-21 00:00:00",
+    "2024-12-19 20:00:00",
+    0.7002859090151754,
+    0.10072351387811596,
+    0.09628318687010538
+   ],
+   [
+    "SOL",
+    "2025-01-18 08:00:00",
+    "2025-02-02 00:00:00",
+    0.4441928382896857,
+    -0.03873149030353451,
+    -0.04075323044387172
+   ],
+   [
+    "SOL",
+    "2025-04-19 04:00:00",
+    "2025-05-31 04:00:00",
+    0.3842529657563567,
+    0.04153825087964247,
+    0.04201368284827398
+   ],
+   [
+    "SOL",
+    "2025-07-11 00:00:00",
+    "2025-08-02 00:00:00",
+    0.6195247023923685,
+    -0.007394231094651094,
+    -0.007789521700260193
+   ],
+   [
+    "SOL",
+    "2025-08-13 04:00:00",
+    "2025-09-22 08:00:00",
+    0.5757771532822145,
+    0.06893526685580986,
+    0.07208352695585836
+   ]
+  ]
+ },
+ "2026JanNov": {
+  "cost_replay": {
+   "1": {
+    "net": 4.3938,
+    "dd4h": 14.1724
+   },
+   "2": {
+    "net": 3.733,
+    "dd4h": 14.4927
+   },
+   "1.5": {
+    "net": 4.0629,
+    "dd4h": 14.3327
+   }
+  },
+  "comparison": {
+   "base": {
+    "net": 4.0629,
+    "dd4h": 14.3327
+   },
+   "BTC": {
+    "net": -32.129,
+    "dd4h": 41.6655
+   },
+   "ETH": {
+    "net": -44.0716,
+    "dd4h": 54.115
+   },
+   "basket": {
+    "net": -39.3664,
+    "dd4h": 50.0622
+   },
+   "cash": {
+    "net": 0.0,
+    "dd4h": 0.0
+   },
+   "late": {
+    "net": 2.8357,
+    "dd4h": 14.4768
+   }
+  },
+  "annual": {
+   "base": {
+    "2026": {
+     "net": 4.0629,
+     "dd4h": 14.3327
+    }
+   },
+   "BTC": {
+    "2026": {
+     "net": -32.129,
+     "dd4h": 41.6655
+    }
+   },
+   "ETH": {
+    "2026": {
+     "net": -44.0716,
+     "dd4h": 54.115
+    }
+   },
+   "basket": {
+    "2026": {
+     "net": -39.3664,
+     "dd4h": 50.0622
+    }
+   },
+   "cash": {
+    "2026": {
+     "net": 0.0,
+     "dd4h": 0.0
+    }
+   },
+   "late": {
+    "2026": {
+     "net": 2.8357,
+     "dd4h": 14.4768
+    }
+   }
+  },
+  "regime_contribution_pp": {
+   "up": {
+    "base": 0.0758,
+    "BTC": 6.4566,
+    "ETH": -0.004,
+    "basket": 4.7957,
+    "cash": 0.0,
+    "late": -0.5048
+   },
+   "down": {
+    "base": 0.6338,
+    "BTC": -32.6643,
+    "ETH": -33.9434,
+    "basket": -28.2286,
+    "cash": 0.0,
+    "late": 0.7358
+   },
+   "side": {
+    "base": 3.3532,
+    "BTC": -5.9214,
+    "ETH": -10.1242,
+    "basket": -15.9335,
+    "cash": 0.0,
+    "late": 2.6047
+   }
+  },
+  "grid": {
+   "16/8": {
+    "net": 5.6013,
+    "dd4h": 11.5341
+   },
+   "16/10": {
+    "net": 7.2388,
+    "dd4h": 12.6994
+   },
+   "16/12": {
+    "net": 9.7312,
+    "dd4h": 14.3264
+   },
+   "20/8": {
+    "net": 2.3936,
+    "dd4h": 13.1785
+   },
+   "20/10": {
+    "net": 4.0629,
+    "dd4h": 14.3327
+   },
+   "20/12": {
+    "net": 6.3561,
+    "dd4h": 15.9524
+   },
+   "24/8": {
+    "net": 0.6937,
+    "dd4h": 13.8775
+   },
+   "24/10": {
+    "net": 2.4661,
+    "dd4h": 14.8162
+   },
+   "24/12": {
+    "net": 4.6073,
+    "dd4h": 16.4487
+   }
+  },
+  "random_net_percentiles_5_50_95": [
+   -34.08405869227677,
+   -14.372351596315973,
+   43.14829953607019
+  ],
+  "without_largest_pnl_net_pct": -1.8172136153785323,
+  "largest": [
+   "BTC",
+   "2026-08-19 16:00:00",
+   "2026-10-08 16:00:00",
+   1.0,
+   0.17962465680108464,
+   0.05880077206952042
+  ],
+  "trade_fields": [
+   "asset",
+   "entry_utc",
+   "exit_utc",
+   "weight",
+   "sleeve_return_fraction",
+   "initial_portfolio_pnl_fraction"
+  ],
+  "trades": [
+   [
+    "BTC",
+    "2026-01-04 04:00:00",
+    "2026-01-20 20:00:00",
+    0.9991362165373627,
+    -0.0186083803793492,
+    -0.0062027934597830665
+   ],
+   [
+    "BTC",
+    "2026-03-04 12:00:00",
+    "2026-03-22 12:00:00",
+    0.6253891485132159,
+    -0.026705089587671593,
+    -0.008736050374186535
+   ],
+   [
+    "BTC",
+    "2026-04-11 20:00:00",
+    "2026-05-16 08:00:00",
+    0.9986282498571628,
+    0.061232081987528275,
+    0.01949595748540225
+   ],
+   [
+    "BTC",
+    "2026-07-14 16:00:00",
+    "2026-07-31 16:00:00",
+    0.9351551961750146,
+    -0.031184309552339307,
+    -0.010536880293551236
+   ],
+   [
+    "BTC",
+    "2026-08-19 16:00:00",
+    "2026-10-08 16:00:00",
+    1.0,
+    0.17962465680108464,
+    0.05880077206952042
+   ],
+   [
+    "ETH",
+    "2026-01-05 04:00:00",
+    "2026-01-20 16:00:00",
+    0.6857304875619091,
+    -0.034271375493286405,
+    -0.011423791831095468
+   ],
+   [
+    "ETH",
+    "2026-03-04 16:00:00",
+    "2026-03-27 12:00:00",
+    0.49586953148419843,
+    -0.03749949888962456,
+    -0.01207144649412272
+   ],
+   [
+    "ETH",
+    "2026-04-08 00:00:00",
+    "2026-04-29 20:00:00",
+    0.6878648365469636,
+    -0.0033796825386415152,
+    -0.0010471543995048775
+   ],
+   [
+    "ETH",
+    "2026-07-14 16:00:00",
+    "2026-08-01 20:00:00",
+    0.6931597184433816,
+    -0.01544521032226942,
+    -0.004769341023311391
+   ],
+   [
+    "ETH",
+    "2026-08-19 16:00:00",
+    "2026-09-02 12:00:00",
+    0.8923056604827903,
+    0.12450659998585611,
+    0.03785269568662693
+   ],
+   [
+    "ETH",
+    "2026-09-21 12:00:00",
+    "2026-10-07 04:00:00",
+    0.9030289730679817,
+    -0.039667312353756645,
+    -0.01356123445627191
+   ],
+   [
+    "SOL",
+    "2026-01-05 04:00:00",
+    "2026-01-19 04:00:00",
+    0.6127653970919554,
+    -0.013413023733488072,
+    -0.00447100791116269
+   ],
+   [
+    "SOL",
+    "2026-03-04 16:00:00",
+    "2026-03-27 12:00:00",
+    0.4599929768248171,
+    -0.04813214919643927,
+    -0.01582885051230788
+   ],
+   [
+    "SOL",
+    "2026-04-16 20:00:00",
+    "2026-04-29 20:00:00",
+    0.6793705461029133,
+    -0.0608676720360517,
+    -0.019053618887119147
+   ],
+   [
+    "SOL",
+    "2026-05-08 20:00:00",
+    "2026-05-16 12:00:00",
+    0.8610167860513747,
+    -0.06201870444146096,
+    -0.018232249802417784
+   ],
+   [
+    "SOL",
+    "2026-07-01 16:00:00",
+    "2026-07-28 04:00:00",
+    0.5320130509311887,
+    -0.029570434094898568,
+    -0.008153976416564188
+   ],
+   [
+    "SOL",
+    "2026-08-19 16:00:00",
+    "2026-09-15 20:00:00",
+    1.0,
+    0.19387297620768384,
+    0.051879173424272444
+   ],
+   [
+    "SOL",
+    "2026-09-18 16:00:00",
+    "2026-10-08 08:00:00",
+    0.6557053827870574,
+    0.020935845066404113,
+    0.00668843311131193
+   ]
+  ]
+ },
+ "inputs": {
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2021-06.zip": "f9302a0df29c40b0ccbf73744b5ead6649a4e19b1073bae6b36c84b9b4dd5554",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2021-06.zip": "546a8b813d52741a46eae51052da67e754876c10244288021e97b6e4a01a4bda",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2021-06.zip": "fdb3e2b71d2a1ebc604c0d8373ca8e7b677dc6af2929aac4f1254784d874763b",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2021-07.zip": "ccdc581de302a72a353e3f11e35e25ef9f98d3d15b93756c7036648b28156d1b",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2021-07.zip": "082f1c7a8e89a8b3e03fda49bf152b823fb524e75f8fc6579dd829550a399f03",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2021-07.zip": "a9d2a54ed52990765374618ebebd74117670b4d2c05c99b4326bd0da3032cf09",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2021-08.zip": "f59731ac03359cfeb54e5684e551c28e7f0d7879a0991635fde9a80d49c49193",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2021-08.zip": "9b041c18d1439bba67f42d3ffed0127e1b44ea68cb7ab3f78db3510cc996e8f6",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2021-08.zip": "a53701949fcba59778b16e18c1b358434b0f6743bf5aeb4a8b286f970d6cada2",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2021-09.zip": "317024b76a4469ad0846a32f2ab502f4549b3409aec3eebf4f500c6bec0d63c9",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2021-09.zip": "38d31fdc0c44a558b30b4383fcc65fb5ddbc913988f4414632b7c1d275fbabe9",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2021-09.zip": "a497f391c130e3b86290bc569ee3273339b8c2ab70ab9dc7a1c267d113c29e18",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2021-10.zip": "2989faa9f119138f4ded4e4cf91769e0aaf2dd2d040cb961e30672c464bc9d8e",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2021-10.zip": "486c5bdd16699f81ba1ce1d08961067c07d04037339056a198e77d89f50454ac",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2021-10.zip": "b292f2ae7885db6a56372df7981a438d123a935845eef3c98acdc2fa3c741844",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2021-11.zip": "6bbd8c5facb5f15edf220bbab5f12b3de93b7b3fa44954738d851e862566781a",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2021-11.zip": "7509ffb4cadc9bc1c96a7d4eb30f5ed0b39ac48d1b6a47ae2718e3afb44a87fb",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2021-11.zip": "cfe7f96c351c8654a9ff7379df9c31bae515a86eb0eb371e04aaaff065c179b8",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2021-12.zip": "27376534f7e7e8ced9f95bac0bd8ca68ae1073bf81a0d74025cfa4b766ab5e71",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2021-12.zip": "aa1f1633b77ce232a560d5549ef1ec4d9f02ff356867ccaa659fe94c7f8714d2",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2021-12.zip": "8c556326f49fe525dc4e7273c229675198d0cdac2b351887ddd4f00178190d8d",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-01.zip": "40577902c0d758f48663d67845996f5760ba6d96b9b7b8e22feafc015d540aca",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-01.zip": "0cf9fce8e056f4f1aaa50c2fa5667478ea8abb0be86fc73966d6d3b9a3f8d3ac",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-01.zip": "e4767cc9579063c02f71dfaf5fe5692f49496053448ef07734ac6552323549fd",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-02.zip": "3e30d9656aadaac433a8ee24194d5ed942436de4cb55441a0e2def0edaf2c948",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-02.zip": "618742c7425e2a5556740919525bfd6229406c8208b7134f78c784e04415915f",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-02.zip": "c6d3ad996f06c89837c99448042f00514e5396f8c01c226b96b6d6cb1cce28e3",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-03.zip": "af098485616a18b68008f8c104c4f2418cfa6ebbe2b5f087c101395e07eaba6c",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-03.zip": "bd19ecee3a38db1ac1d0b9fe8ed36876b29a1deea032201dbbd4ee11482f65ca",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-03.zip": "44c07af3b7b16032a5a074ab562526f5c3b8bb3fd5aaad0d0f0d8c696c118e33",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-04.zip": "c902627fcebbf8a92ddb21bdc8fb01bb75e4877614737601f485e3eb3c93fca3",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-04.zip": "70ab5a849a9662fcc01a58e6698f7445ec7041a004406ddbdd1e500ed115232d",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-04.zip": "af97b160220864ff20e4fb7fb79a7d3b6102e9740783f5eb6ceff78b92190d41",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-05.zip": "6cee81ff92052815109fa3f4d670948acd67c76322c7b8031d7f060a1768509b",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-05.zip": "88173bb4cac582941f140ed00945a7f87fc4ea5e29b8bf14a01ea29adf279b88",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-05.zip": "bd52f9212f416e00cc34704115b2891d9c7c1be8ba0d9d6894595df6720365ce",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-06.zip": "eae4b3df5b95c8bd7dbdcf965cf66c80cd3d162777a7d35500b48cc7b231858e",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-06.zip": "42143bfec21e8e340ecc68acd0b5eb634a9b98f742cdfd1eaa578590e5c51e09",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-06.zip": "cf65f61f2e00e602ccf01d3fbecf9ce92323e68c3a47612cdf2a7dc56f3e969f",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-07.zip": "a63b64228ec1a9fcc7c0b90b9e736735f51a572aaa073f4d8ce6e6d190f319d8",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-07.zip": "3250db4783f1d7eeb4ee98b5debb116f1eb699dc0f03c3a01f5714eedd0f5599",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-07.zip": "65c9e439149e87061f09edbfabb7dc7e941b37ecb94836b6bf7985059981b129",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-08.zip": "c6d5507737b9ac54a1983e7a7ab55ad6cfd3d33d64748146208f216ec0cd2af1",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-08.zip": "d3b1ecb34e97395cdedc7a83cd7fbd5ca3a00ca8de7f64299ad672cb2c5c1c50",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-08.zip": "124330e640d774dc8cada8c934e8a78fc96c283079443a79f72dafa6751f5ae4",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-09.zip": "ddf136ff881c76a52f973d2325e593e1c192309c59798f4b553bb44bf5e2eea3",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-09.zip": "5ba49c2d33178ce453680a4d6bb9242839ee3ed548164bc9a81cb1ada5f73bba",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-09.zip": "799fad3fce7eb2ba26b4e168f36a864503284479f47a63f5e06c490f585ae58c",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-10.zip": "4877519eb232fc57b2b031ee5c433777b8462323088d8fad788e8839bd923c29",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-10.zip": "f873820ead280792750d5677b86d46dd2a3d24ab438e761a849dcdb2cf9d7004",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-10.zip": "551d896dda08a338172e2e2897edfa1ed8c2eb4953b6c0acc153db3d416495c9",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-11.zip": "1aa9cef40ae942df423b47ef2b6bc61ad3418fd30f3664e95013a124abba54f0",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-11.zip": "a743a520b25181852027b68599fb502601f30e8eebeb91ac0388a9b16bf1b974",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-11.zip": "8b5eb50d8b4bc0c33338c64da13dad7d65429de357de44ba5211adb6ed8e02f2",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-12.zip": "e365e7bcb44d0d35790a8b7f1a80977ece878a64ab71e2a9deaaca5620207969",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-12.zip": "f7d3fcb499fb0e3e8bed4f635111bdd6f753a27caae72b1c21b2bdc07ad9225c",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-12.zip": "f2cc6083de9650dcea4e5fef0e0766ce3ed9406f5d377c270274fc6a626f77ce",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-01.zip": "9f995d87e5de9f26c5a2a2073943479388c5e3e2bdbaf57dc3b6e925564ab43e",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-01.zip": "5ef9f01e728f0cc9f154aeb8d9febfa8a72fd0817aca80d7358db5aef134ba6e",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-01.zip": "1e86264b77493e1bc03dd9e1c895a6719b5b0fd0d41140b7cb9f8e47a0aaf192",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-02.zip": "bef28416b5ecc05f7a0b8536ad1aa2b38f6a28fb6cf93de83bc079827c76a879",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-02.zip": "af9283cb87d1a3215ca79baa2d7b98baffbdc78e44b803ac8d60503210a522d3",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-02.zip": "1a53db5831998d4463835f8ba2158959d2dd4a4ce304e27738f20f28a5fc56b9",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-03.zip": "717838cee19bf2448f8114430770e527e4f49b8448dab85dab81f30469fbfe48",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-03.zip": "7a7fe3e51c3784b736e9324e5e3925592e9a0f8321d7e9824b630678419ddd20",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-03.zip": "f89e538068960739a2ea60cfb4378da2f6659c8d8364e3929c342dd19f32e362",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-04.zip": "05af7d6318cfd578e7bbced1f3ac568f0fb281518f174365578b58fd27eb19d3",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-04.zip": "73ad2403eeb91f2999c931282a65268df25dd83e3bfe6eac030fb7ef5ff62202",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-04.zip": "b20f651506eb76f3b23b373ef667f1e4d9aa9ed3270d4fae2f075abd328ed7c8",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-05.zip": "4ffaf612de992ac4d43e8c1170c52192fb94f1fd0db227445b1d71c3d8345f18",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-05.zip": "f7186286f3a4dc80c5240ea835837ff8139e6f442e5c6df46506cabcd08ed3db",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-05.zip": "882c46a5e7f86fe143c9aa29600a184517072fcb39d4697a3bdddd3272b49b84",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-06.zip": "b12334aaac1aaa68fbc0ffd165cb04f56337644dc4e4ff5c44db61b5a6d30f49",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-06.zip": "f4f2ee06aed7a274ad007f356febdbad7435ec93cc1d8bc3ca322da35a8257e7",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-06.zip": "795e118855596314ae3c31b1108cfe2a6acfd02b2f9de281a318a29926e9e129",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-07.zip": "d5299a068d3bd76164447e7dde9378caa03435db200145934fccc3c69e82a3a9",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-07.zip": "8eca8ea11eac79a68cd0cf3946cc1df9e75ff9eb20b9804c7a39f337a3b7eeea",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-07.zip": "d3c53ff4e8cac3db9bdb9a53a6822551ede15ac88a21f72d800afd68496e66ce",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-08.zip": "df3803780ba9cf57558e19b8f94eacf554ba0f45eb53ebe3edad8e0f7920b63e",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-08.zip": "99974a9843eb607cfa63fda32557d2818018f04f4860a72eae31c4209ab501f6",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-08.zip": "c7e73e5758fd3acd2172a5d298647e65a18adeeb2605a7b505a9ec3ea5cf7567",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-09.zip": "c8365cc2810efed9b00a666edbb61976f8e428f789b6763748a04f74954dcb8d",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-09.zip": "a64811d681aa0b16b33874325a4e507d02674dccf822299e96f5c591f1089df9",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-09.zip": "ffab85a344d29ac94778e530027c03b55ed07a19942b47df4e1d76eec9e56d65",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-10.zip": "db1623dbcdd6f1ae3920c9cfc0bcffbc2852e281bda744aa42c0960ef48c2db2",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-10.zip": "dd6688e1ef9c76f2de15bfeb84d9d7012ca65f5a5c61faa5b829df83a4e8407a",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-10.zip": "a8ccc3a3c74c413f87ceb918cac044635fb08c41f3a4def1a5578321b89e06a6",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-11.zip": "6d4c95621fab4b82d8e3edce2e110257646ff9facd3f1f527302aa821e232243",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-11.zip": "9a3bc3235908e01c20d840f94c69da287a07bea1255e713c5d558e353e68be32",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-11.zip": "196b8a3c264f94e307c44db836d68aa2013257c4f2baa4dc0a27a806bf51f54e",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-12.zip": "0bd4980aeef150995d746a768d99d590e92858fc0119ddb004c0b69329e6344c",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-12.zip": "5ee6e5ebf1c277e7b2556b09950be4fb63ace7280b3f5e2294a64813e08ba673",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-12.zip": "946c32a7acf7ea3d339f5a83fd088b68be7e190f2dbbfd1cf8d657b97490672d",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-01.zip": "87e793786cacd14285fe8a54c2a96bdb7f618861e30c63ba962b09e5500bc937",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-01.zip": "d0d5b311b46ec14928ef51a828be71390d20d15ce50da2800b134ac4bbbd1cfe",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-01.zip": "429a9d3b615e730179c437fa35f10d21901fd823a7b1c13fcde48d4133de39e0",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-02.zip": "26a3131bf90b9697c8df77bca1ca4784cc33019cc9f01606951337c4f79d4651",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-02.zip": "4c4e7fe03810454aa5bc4d7d6d207519c95eb6ec485349c2ef25456aedd35f34",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-02.zip": "dae68851a2aa505c7c41796c054ba746044a34964805d2164c1c8b6a18d018a6",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-03.zip": "d5a4624e4242675bb269b347102f74b8b60097d48b1b1c004195072cbfc4b676",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-03.zip": "b3c10466f739b11910ea93c6d88cafc8e6c9f548576925a341e3892621f70391",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-03.zip": "ecb67b613a21c8f457574550d3afafc79be63623c48c384797f32dd609f1379f",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-04.zip": "63b2d48021d7f12fdaf8029237ac64346af23f7b95a49c471d881288a73ffee7",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-04.zip": "656722f3c86ea8b553512bc991492aea556a2f3e69dfaad74336221f37197a36",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-04.zip": "5ffe709550277282c8cbc67ac87e8dcb45bb4cf708c8d57fb7d6c7d1fe8e8a36",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-05.zip": "b6d8088ebd2716ecdb04124a4af791de6a0e1fdf5c0b31c2391a1df9b5c8eada",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-05.zip": "6134ad1e4921d94b1986ef94eff4e2a40607c5cd26276d76a1eec14213b2cad1",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-05.zip": "3e0a4a3d1290977cbab6d463d933428d4bdd20a37f87b9f07b7b03bfd5996d4c",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-06.zip": "05996239fd3588ff8867b5386398b5576854d4dce6d3dc4ad0a9987951d38b2a",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-06.zip": "5c918814d062d8b4fcbbd9cbad34ee12576eee98a8fdd3d3ed9517a6ed4dfa4d",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-06.zip": "7cdf309d5a5ab931f392b63bff5493d86b4513c82ded0d9ed515c3d05c803b0e",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-07.zip": "dcd22aa66b00f95902b3c1f5a029726976623efea0cd58197d9b37df7e5be05b",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-07.zip": "6a94ee988a2d7475083dfc02c88728264e047b818c8a1d2b56103716e942d861",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-07.zip": "03de530373c3b1bff110d302a896f7e10188eee2b1d35254239a3691189a7ac2",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-08.zip": "1d9601f4af9b0a8b3228e2fc993ac5f3b54343d7a8c12b5a9ad7896b3235f15c",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-08.zip": "ade905e3a5a46be8969b34ca309297e40c5f42224e3e2bb041160d5bb17fa6f5",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-08.zip": "c3a89da707067a55f03bd72f4637978fcc576495b55d919600a300300f10b8bd",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-09.zip": "1bde0d4857164c91a8e36a0b2797927daae0220f86ea399b842fa3b96ff5ac08",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-09.zip": "b0511b07ad782c697382ec9b1f26086f203d83e92e36bb98f7fc14babbd2ea85",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-09.zip": "85a7b31f3430679ba08e3756b9f8d4a485503843b8978c7c15db034fee8008d9",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-10.zip": "063ca82b5bd76f4aeb88b7b027a12dadcbb419f07e452da153fc329928c76e76",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-10.zip": "ac8ec6d113a8674630bd3978986eab32acb966336a8625936d1d41f3a5a55078",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-10.zip": "c1e5b24e2e5b37c44b093043e2a2b4a4c968b437bbe8e2d32525a779487068df",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-11.zip": "1d4d448b72743a188008cd6d960e049268d0deeae13b2ea57c42b4ed7a9cadea",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-11.zip": "c8a11e958751a9328aeac9c7b2f6ce8653c6cb44ed1a6c3b8cec7c53bddaace2",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-11.zip": "2e3c5c76d9ab883fd4c89edc7fd75dcb2eee4f943d961444548c16c1f88f986a",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-12.zip": "d5c3eab8b58c5791f10836645e7992d6627119ec224fd7b2345fdec39527d3fd",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-12.zip": "94c77e4a8a55647ab98707fc05f037ec8ada0a01d9e5b958b1bb7b4b2bc20037",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-12.zip": "8a882deb60ca9f4903dc58e63c13ae806f1c901e576260017f569e59f3203b8a",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-01.zip": "a410122c029a07931b639bcd96a304ea81904ab4dfcf2d88c016158190102520",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-01.zip": "15dc4c8e426e7cd57367cd66a14515d87a2e710a14f99471ef03a6c2206419a2",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-01.zip": "92bb529401e69e17085414e0f556284cd4c55d93d0cd57008f1244919734ff25",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-02.zip": "e6454bd1819f944bb05571ec8cc7bc92e8b6ff996c83f5642f3c8e044784f6a5",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-02.zip": "11685fcda1efc3a49b65dcf025488c4c5324a0b6ebb10c5c9962b5a8d94fea75",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-02.zip": "36e08af65c2edaff16471880a374734de8f5d2fd703dbeceae7aea34b8a8b6e5",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-03.zip": "3d6d47445370c9d502745795e71e6afffcfba828b7f86cf29124f35c53386b4d",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-03.zip": "afec898d0161add484b3ac2ad4bc98405ff0d645ef361e84bd76001697d90319",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-03.zip": "ac94fc571f094a00340d0e81c22e3925ee1e10b2e2dbf0112df965632dbc24ca",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-04.zip": "9f6e855ddc56c08ccac71d78013d0266bccac0fa90344390b14d0f39eb213c4d",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-04.zip": "8ff172c8bcdd0f5ffef4d3d1ccf6abd54d78cd831eba6a2bfcd534d18a651d6d",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-04.zip": "69aac8ed36155a091e693ba75951a6f9dad775ebcb7192d9d5688dec3d41d5da",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-05.zip": "06fac0288f73445a2a4712d0e894faf9e8b4432c1cd78784cd0029d42ad9db1d",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-05.zip": "197445d5d2ffb52184b9d7732c46bd008dd69f10635f9ca9a7f5cc16913e121c",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-05.zip": "bb8fa5cecd3e17b6057ecb8b1fc9855f19219ef65a689f78b5f561e08bab2fe8",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-06.zip": "5cab49faa1bac414ebecdd05b205f0a83e166232bef1f188f705922b5cce215b",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-06.zip": "726c2597e1ed06cbadb0b310540f5542c104cd15cf7b30b5a2a18c60e63eb0b1",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-06.zip": "2379b087bead6df37ab7b75a4c9fc85f0e471ece5fc3ad33ea2cb0efd63292d6",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-07.zip": "33a477526f329218c72970ddf962b2b003e9412f04d9d2721e750491672cf36e",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-07.zip": "8a0b8d32bd0c31908a639ea56976d9c3e4db96567b658517acfaaf21b0bb388e",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-07.zip": "d996ccd4b4b191bb0747924d42c3e4da21345acd2646ae3fee6f0597b9c1a5eb",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-08.zip": "4b0ba1c3f774ae5ba147275f69df1ee6f81f8389072172a0b94e9a02d37f766f",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-08.zip": "cb56e207506e6db6018e40b0af8d17857d5eafb6fb2adb484bfa701bee8de211",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-08.zip": "fc93474609a8480c341ce3ffd673025e28a5c8f571fbb17ff2a66d4a9952e7eb",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-09.zip": "4f54ff411513e4592b96b96969df40a087a827f526dddb2df3a58fd30dd7d7a4",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-09.zip": "d3b105a3166a82f9f32236dafbcacd8ecee73e5aceb245ea568f8c6dcb923dca",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-09.zip": "4d79bcd5026aaa1fce1ecbb5064f0e49646005217f6fb913646ad73f8231bb8a",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-10.zip": "52fa43b08d5a311b58b08392e6eae3f47307735d47f674c4adffa668d7435be6",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-10.zip": "363ec30e786b469b69935f1d9ca1fd71a8412c05d2fce33d16ac15b837eb45c6",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-10.zip": "1a33d4b2422edf8cae3abc0332b81e401a25cbaf5a403f1f87039530dc4316bc",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-11.zip": "8849aa7650fd23404eca0e4c94c4b35f9ec0cfc021d57343894fa3278a3dd924",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-11.zip": "17e5cb5472a07d500e0c5a39b44b87287b3704601377d0afe4f5804b19095028",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-11.zip": "9938321ab345087058afe3d25ae2612809e0ad8208f620c56b881e0121b92cca",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-12.zip": "82cee38a000ec6ef86f5f3bfda696ba5699f9872113dc2d38f387a266ab3b8fd",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-12.zip": "0f680482e711232f7e7dc291d5f309a94d784c48f25293d94cb59f7c147f9d0a",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-12.zip": "f0fec221869e70e0b49237610006aa91373a63b775f3c7273a4f9cd3ed38fbb2",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-01.zip": "c47144ee6a4480948998fafed8c93e65f6ee826725249da4c5ef595e563b803a",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-01.zip": "c43846fc3c73d9c88f8f558cba7e4e507b00f38ce0624bfde28dbeac09e4d848",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-01.zip": "47df2cc63a4ec0cdf09dc4f3e31c163a00fcb500150f123cbbd1ac142dfe850d",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-02.zip": "e9586ece8bda27088cf065d7e31371a958aada0e7d607a40bc94149014534730",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-02.zip": "85b02b49ca585bd9139e0c9896541cf122430794045a84a66ff9d370649dc110",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-02.zip": "6697abebc17d11b1e820564040fef9c6903eb3eab61f49b905cf976975cbb656",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-03.zip": "961c94959dcba32999e17554e9c1ff30e6c9cded337d047c529ea6480f455e23",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-03.zip": "b44a834f429a208f250e2dd081ffad16b0bb8b01f9b54b407adc19c4cdcaacb9",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-03.zip": "b8d9776b8f342c74450c11eb3de393f17adb9a2a6386b475f86a353ba5fefccc",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-04.zip": "e0e1df46cd895c85e73c3206313a32129182b383839cb80f7f20f9b60dc5c587",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-04.zip": "cb8b7537f03e5cedca3bfac521e8cc28691db7a2ce29d3fd10719509fe0fbbf1",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-04.zip": "f025b29d13354e7813d259b45eae13960341b604e3ff32e569431bfde9a24c62",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-05.zip": "d753d0afb14966cc871aed382750a043ab012ef05becfbf730668f28961b8403",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-05.zip": "05b00c2d67d0da1610912e8582c90adceea3e4c153f6e9dadc1988905aa8f9a3",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-05.zip": "eab12ab01869f30b41780614ec1799be339350c3d6f14d840a680cd8af0be763",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-06.zip": "96057f68cb174c79a14d5bb142f8fb4a679698fabbfb861d89247b948493d292",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-06.zip": "1a1d75bc7fd93753ac8358fc6eb8dfbb09b9749562295ccfe3f439f6af118dee",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-06.zip": "ca7162645e37c0d40222bda50e6351de321b7679d42a06ed6ecbdaeea9f719d6",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-07.zip": "2c2f2e3eab14ff8b1d692119e824c3bb20496e87bd2625cfef25a93f7be50d0f",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-07.zip": "001073290be48adb7b7f03b407ea80b7e19103a1548d138747ee14c853c771a4",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-07.zip": "3ef8af0d4826d5f5f286fdefb8de3757a7b192648cdba7d5282a80e2a7de255a",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-08.zip": "5779f1b751af187bcdb69fc3e901137dc57c1d2b16ff0ce85bcb350a254fdfe6",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-08.zip": "4c49bb35de8168a08764dcbc95f411df91668e07e35aecc2c5838a0350b870de",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-08.zip": "f4b693aec9c09fc4ee0cf754e200d3a78feb58c5045d7d3ae86076dbccd52697",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-09.zip": "4a34f62c260c90d2a77461c8b0adff6e7cd6e0b31dfe2397e5229c3f18e4f9af",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-09.zip": "00f0fbbfea608b4fb28a4b30c4921b755b49081ab47908988a30673e245dfe03",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-09.zip": "e8e5c80c24fa91c89c5797b206e707edffbbd42c90acfe47d3f7e9471f2cb878",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-10.zip": "5db9ba6b00d5c602f45d7a4d86aa624f16e8144b9bf792695f6ff920abf34076",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-10.zip": "6f21cfa1acf84efb6c124d4795c843bfa0d2d8deddcf2ef585d5ee88987c5e6d",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-10.zip": "6f42a4387739eec781872f48bdc23c1bf352e0ba93ea33cb6bb997444d18332b",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-11.zip": "b3db67160cad1a1ae702bd8ec7b3fb3ae9b9d7e34a46f4ea01d05a97b2dda4b0",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-11.zip": "4650b9034890a29ab89448b58de9cc40dbbdc29284308a6a6222d422cbd2db36",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-11.zip": "6856df08955ccfd324ff398f64bda756396aef96fdb272b37c5ae28a5deda17c"
+ },
+ "scope": "reused history only; no live trading",
+ "packages": {
+  "pandas": "2.2.3",
+  "numpy": "2.3.5"
+ }
+}
