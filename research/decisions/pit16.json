@@ -1,0 +1,14 @@
+{
+  "run": 51838162227,
+  "source": "https://github.com/ayushk2s/crypto-momentum-survivorship-audit-CRYPTO_XSMOM-",
+  "decision": "Reject fixed cohort variant. Daily drawdown despite legacy dd4h key. Missing price exits include archive gaps; repair before attributing differences to delisting. Not full replication. Next check dynamic universe and gaps.",
+  "lines": [
+    "COVER 50 41 ['ALPHAUSDT', 'DEFIUSDT', 'EOSUSDT', 'MKRUSDT', 'OMGUSDT', 'RENUSDT', 'SXPUSDT', 'WAVESUSDT', 'YFIIUSDT']",
+    "RESULT historical-1.5-0.1 {\"net\": -29.9688, \"dd4h\": 50.3404, \"missing\": 0, \"exits\": 39, \"skip\": 5, \"offset_net\": [-51.2756, 20.1795, 27.3135, -36.3668, -60.2888, -50.6572, -58.6861]}",
+    "RESULT historical-2-0.1 {\"net\": -37.0319, \"dd4h\": 52.5568, \"missing\": 0, \"exits\": 39, \"skip\": 5, \"offset_net\": [-56.2032, 7.9942, 14.5095, -42.7016, -64.2973, -55.6416, -62.8832]}",
+    "RESULT historical-1.5-0.0 {\"net\": -26.9015, \"dd4h\": 48.5948, \"missing\": 0, \"exits\": 39, \"skip\": 5, \"offset_net\": [-48.8423, 26.0352, 32.748, -33.3498, -58.8032, -49.4096, -56.689]}",
+    "RESULT survivors-1.5-0.1 {\"net\": -39.57, \"dd4h\": 53.2177, \"missing\": 0, \"exits\": 31, \"skip\": 4, \"offset_net\": [-74.296, 4.404, -17.2508, -13.8286, -48.8142, -55.6746, -71.53]}",
+    "RESULT survivors-2-0.1 {\"net\": -45.6452, \"dd4h\": 57.2129, \"missing\": 0, \"exits\": 31, \"skip\": 4, \"offset_net\": [-76.9139, -6.2256, -25.5828, -22.3909, -53.9137, -60.0917, -74.3976]}",
+    "RESULT survivors-1.5-0.0 {\"net\": -36.9855, \"dd4h\": 51.2855, \"missing\": 0, \"exits\": 31, \"skip\": 4, \"offset_net\": [-73.0371, 9.2629, -13.1331, -9.71, -46.9544, -54.7069, -70.6199]}"
+  ]
+}
