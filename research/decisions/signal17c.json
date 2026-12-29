@@ -1,0 +1,1043 @@
+{
+ "scheduled": 8742,
+ "missing_oi": null,
+ "complete": 8560,
+ "eligible": 660,
+ "units": "basis points/event, win in fractions; CI columns net and edge; annual n/net/edge",
+ "caveats": "conditional matched controls, repeated controls, overlapping windows",
+ "results": [
+  {
+   "n": 120,
+   "months": 42,
+   "net": -18.359939746256238,
+   "edge": 3.0785346078378537,
+   "win": 0.24166666666666667,
+   "q05_50_95": [
+    -107.4791455560602,
+    -23.02180583161281,
+    71.53890553858852
+   ],
+   "ci95": [
+    [
+     -31.5563,
+     -13.9698
+    ],
+    [
+     -2.5702,
+     22.0128
+    ]
+   ],
+   "adjusted15": [
+    [
+     -37.2887,
+     -21.3109
+    ],
+    [
+     7.2335,
+     33.9622
+    ]
+   ],
+   "annual": {
+    "2022": [
+     30,
+     -42.00905894137525,
+     -27.162390484468173
+    ],
+    "2023": [
+     22,
+     -15.327297380229403,
+     13.569499494036604
+    ],
+    "2024": [
+     32,
+     -3.330810053641704,
+     24.634836118839768
+    ],
+    "2025": [
+     36,
+     -13.864848256330808,
+     2.7070034111919354
+    ]
+   },
+   "minutes": 240,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -21.320490543663396,
+   "gross": -4.3599397462562335,
+   "net_1_5x": -25.359939746256234,
+   "net_2x": -32.35993974625623,
+   "width_quantile": 0.2
+  },
+  {
+   "n": 120,
+   "months": 42,
+   "net": -15.534048979928194,
+   "edge": -1.1900867387808431,
+   "win": 0.10833333333333334,
+   "q05_50_95": [
+    -36.37076538031673,
+    -15.015046377993118,
+    8.154619921620458
+   ],
+   "ci95": [
+    [
+     -18.6141,
+     -5.109
+    ],
+    [
+     -12.8538,
+     2.1415
+    ]
+   ],
+   "adjusted15": [
+    [
+     -20.1773,
+     -7.1336
+    ],
+    [
+     -11.6312,
+     3.5895
+    ]
+   ],
+   "annual": {
+    "2022": [
+     30,
+     -18.700836901713213,
+     -8.739481911687788
+    ],
+    "2023": [
+     22,
+     -17.403389287137824,
+     -0.5788104846975912
+    ],
+    "2024": [
+     32,
+     -14.020517376028586,
+     -0.7630613413587948
+    ],
+    "2025": [
+     36,
+     -13.098045838612219,
+     4.3479400634378
+    ]
+   },
+   "minutes": 15,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -14.290284163079747,
+   "gross": -1.5340489799281938,
+   "net_1_5x": -22.534048979928194,
+   "net_2x": -29.534048979928194,
+   "width_quantile": 0.2
+  },
+  {
+   "n": 120,
+   "months": 42,
+   "net": -16.53020622422855,
+   "edge": 1.0528421907025092,
+   "win": 0.13333333333333333,
+   "q05_50_95": [
+    -46.30252379833439,
+    -17.929382025811563,
+    8.95934858518455
+   ],
+   "ci95": [
+    [
+     -20.643,
+     -4.3082
+    ],
+    [
+     -12.7853,
+     6.2646
+    ]
+   ],
+   "adjusted15": [
+    [
+     -22.9968,
+     -7.1471
+    ],
+    [
+     -11.0423,
+     8.7618
+    ]
+   ],
+   "annual": {
+    "2022": [
+     30,
+     -23.847968467359674,
+     -7.7543893766412415
+    ],
+    "2023": [
+     22,
+     -16.309847681527767,
+     8.601816961761054
+    ],
+    "2024": [
+     32,
+     -12.698285807020865,
+     -0.23780110636465013
+    ],
+    "2025": [
+     36,
+     -13.972886057454371,
+     4.926177956346219
+    ]
+   },
+   "minutes": 30,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -17.550104616490543,
+   "gross": -2.530206224228551,
+   "net_1_5x": -23.53020622422855,
+   "net_2x": -30.53020622422855,
+   "width_quantile": 0.2
+  },
+  {
+   "n": 120,
+   "months": 42,
+   "net": -18.58797186722013,
+   "edge": -2.0025609896932473,
+   "win": 0.18333333333333332,
+   "q05_50_95": [
+    -67.03293486654641,
+    -19.473248299881575,
+    19.91061934103098
+   ],
+   "ci95": [
+    [
+     -24.499,
+     -9.8901
+    ],
+    [
+     -13.0093,
+     5.6413
+    ]
+   ],
+   "adjusted15": [
+    [
+     -27.361,
+     -13.9716
+    ],
+    [
+     -10.0522,
+     9.3742
+    ]
+   ],
+   "annual": {
+    "2022": [
+     30,
+     -30.85100892935188,
+     -17.961014048290778
+    ],
+    "2023": [
+     22,
+     -13.788489715812084,
+     15.480293744083218
+    ],
+    "2024": [
+     32,
+     -14.07567018351532,
+     -4.5533084202825584
+    ],
+    "2025": [
+     36,
+     -15.312726015708424,
+     2.879514160131793
+    ]
+   },
+   "minutes": 60,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -16.57800674853912,
+   "gross": -4.587971867220133,
+   "net_1_5x": -25.587971867220134,
+   "net_2x": -32.58797186722013,
+   "width_quantile": 0.2
+  },
+  {
+   "n": 120,
+   "months": 42,
+   "net": -30.086015103489437,
+   "edge": -28.33825655010911,
+   "win": 0.39166666666666666,
+   "q05_50_95": [
+    -382.8981227688909,
+    -35.722017716287,
+    382.84506768847575
+   ],
+   "ci95": [
+    [
+     -84.1408,
+     -83.0726
+    ],
+    [
+     25.7721,
+     27.5907
+    ]
+   ],
+   "adjusted15": [
+    [
+     -111.2978,
+     -111.1695
+    ],
+    [
+     49.8058,
+     51.5181
+    ]
+   ],
+   "annual": {
+    "2022": [
+     30,
+     5.388040769343713,
+     -37.038590337860775
+    ],
+    "2023": [
+     22,
+     11.87479964685072,
+     97.35678684497474
+    ],
+    "2024": [
+     32,
+     -124.07217072630485,
+     -135.17789361946427
+    ],
+    "2025": [
+     36,
+     -1.747199013555681,
+     -2.93304974010713
+    ]
+   },
+   "minutes": 1440,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -1.9675937248238018,
+   "gross": -16.08601510348944,
+   "net_1_5x": -37.086015103489444,
+   "net_2x": -44.086015103489444,
+   "width_quantile": 0.2
+  },
+  {
+   "n": 60,
+   "months": 34,
+   "net": -7.056132660468796,
+   "edge": 7.036756033557628,
+   "win": 0.2833333333333333,
+   "q05_50_95": [
+    -94.66382344438232,
+    -16.477899931414758,
+    82.72499242887167
+   ],
+   "ci95": [
+    [
+     -29.7925,
+     -19.5975
+    ],
+    [
+     25.8176,
+     42.3041
+    ]
+   ],
+   "adjusted15": [
+    [
+     -37.8242,
+     -28.9322
+    ],
+    [
+     49.0619,
+     65.5507
+    ]
+   ],
+   "annual": {
+    "2022": [
+     17,
+     -33.57798805040143,
+     -27.178970631462544
+    ],
+    "2023": [
+     8,
+     33.61642751439434,
+     60.69904624764922
+    ],
+    "2024": [
+     15,
+     20.108414157435785,
+     47.10479280517886
+    ],
+    "2025": [
+     20,
+     -21.154989762399744,
+     -15.395819965527773
+    ]
+   },
+   "minutes": 240,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -14.62987332305957,
+   "gross": 6.943867339531204,
+   "net_1_5x": -14.056132660468796,
+   "net_2x": -21.056132660468798,
+   "width_quantile": 0.1
+  },
+  {
+   "n": 60,
+   "months": 34,
+   "net": -16.002431706063884,
+   "edge": -3.184859271246315,
+   "win": 0.08333333333333333,
+   "q05_50_95": [
+    -34.32179383105544,
+    -15.015046377993118,
+    7.135394177260585
+   ],
+   "ci95": [
+    [
+     -19.9333,
+     -8.6359
+    ],
+    [
+     -12.6843,
+     1.2386
+    ]
+   ],
+   "adjusted15": [
+    [
+     -22.3638,
+     -11.699
+    ],
+    [
+     -11.2403,
+     2.9676
+    ]
+   ],
+   "annual": {
+    "2022": [
+     17,
+     -20.177221752494734,
+     -13.603979009562716
+    ],
+    "2023": [
+     8,
+     -14.749594245595901,
+     7.152026623815724
+    ],
+    "2024": [
+     15,
+     -15.10555307884719,
+     -0.7335412608425941
+    ],
+    "2025": [
+     20,
+     -13.62765412119737,
+     -0.3018503595049795
+    ]
+   },
+   "minutes": 15,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -12.924714662559854,
+   "gross": -2.002431706063883,
+   "net_1_5x": -23.002431706063884,
+   "net_2x": -30.002431706063884,
+   "width_quantile": 0.1
+  },
+  {
+   "n": 60,
+   "months": 34,
+   "net": -14.148544655244672,
+   "edge": 1.5536342225907296,
+   "win": 0.13333333333333333,
+   "q05_50_95": [
+    -38.84484148021517,
+    -17.66951100035393,
+    9.144313944978784
+   ],
+   "ci95": [
+    [
+     -19.6146,
+     -5.7862
+    ],
+    [
+     -8.5155,
+     8.6534
+    ]
+   ],
+   "adjusted15": [
+    [
+     -22.255,
+     -9.1626
+    ],
+    [
+     -5.5016,
+     12.0453
+    ]
+   ],
+   "annual": {
+    "2022": [
+     17,
+     -18.64522998496818,
+     -3.7206352770576627
+    ],
+    "2023": [
+     8,
+     -5.4976690594136315,
+     17.91490150225394
+    ],
+    "2024": [
+     15,
+     -15.626370280506281,
+     0.5180326125810547
+    ],
+    "2025": [
+     20,
+     -12.678343144365897,
+     0.26895759293383453
+    ]
+   },
+   "minutes": 30,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -15.874719881304902,
+   "gross": -0.1485446552446715,
+   "net_1_5x": -21.14854465524467,
+   "net_2x": -28.14854465524467,
+   "width_quantile": 0.1
+  },
+  {
+   "n": 60,
+   "months": 34,
+   "net": -16.415184823386447,
+   "edge": -0.41452342508343765,
+   "win": 0.2,
+   "q05_50_95": [
+    -67.03293486654641,
+    -18.059517292533478,
+    23.028552721982948
+   ],
+   "ci95": [
+    [
+     -25.3265,
+     -10.1278
+    ],
+    [
+     -7.1864,
+     9.631
+    ]
+   ],
+   "adjusted15": [
+    [
+     -29.388,
+     -14.4693
+    ],
+    [
+     -2.3263,
+     15.1523
+    ]
+   ],
+   "annual": {
+    "2022": [
+     17,
+     -24.15037182339027,
+     -7.79503734248237
+    ],
+    "2023": [
+     8,
+     2.7485826084015326,
+     24.934498915903152
+    ],
+    "2024": [
+     15,
+     -18.51617440524798,
+     -1.1790874349017406
+    ],
+    "2025": [
+     20,
+     -15.930040659702238,
+     -3.707272524325255
+    ]
+   },
+   "minutes": 60,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -16.331668801970494,
+   "gross": -2.4151848233864466,
+   "net_1_5x": -23.415184823386447,
+   "net_2x": -30.415184823386447,
+   "width_quantile": 0.1
+  },
+  {
+   "n": 60,
+   "months": 34,
+   "net": -57.44186959278576,
+   "edge": -46.057480497809046,
+   "win": 0.4166666666666667,
+   "q05_50_95": [
+    -429.2919299203553,
+    -46.67966914548616,
+    382.84506768847575
+   ],
+   "ci95": [
+    [
+     -130.9433,
+     -123.7452
+    ],
+    [
+     24.6896,
+     45.4796
+    ]
+   ],
+   "adjusted15": [
+    [
+     -166.6729,
+     -157.5716
+    ],
+    [
+     69.1856,
+     95.1036
+    ]
+   ],
+   "annual": {
+    "2022": [
+     17,
+     7.941483067155643,
+     14.240077456286672
+    ],
+    "2023": [
+     8,
+     52.545808360523964,
+     110.71382551772834
+    ],
+    "2024": [
+     15,
+     -160.13646078642188,
+     -106.55943750704886
+    ],
+    "2025": [
+     20,
+     -79.9918471398328,
+     -114.64245940807557
+    ]
+   },
+   "minutes": 1440,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -11.326146219643146,
+   "gross": -43.44186959278577,
+   "net_1_5x": -64.44186959278576,
+   "net_2x": -71.44186959278576,
+   "width_quantile": 0.1
+  },
+  {
+   "n": 177,
+   "months": 46,
+   "net": -20.584076868377036,
+   "edge": -1.5845267410421153,
+   "win": 0.2824858757062147,
+   "q05_50_95": [
+    -124.85374948502354,
+    -21.30132221070609,
+    81.63280283455956
+   ],
+   "ci95": [
+    [
+     -31.1274,
+     -14.9487
+    ],
+    [
+     -9.1944,
+     12.3
+    ]
+   ],
+   "adjusted15": [
+    [
+     -35.7377,
+     -21.3072
+    ],
+    [
+     -2.7109,
+     19.4993
+    ]
+   ],
+   "annual": {
+    "2022": [
+     37,
+     -37.18814765482716,
+     -28.783036982181144
+    ],
+    "2023": [
+     38,
+     -18.653145265560994,
+     3.698941891202253
+    ],
+    "2024": [
+     51,
+     -16.22829259131003,
+     5.187336866764636
+    ],
+    "2025": [
+     51,
+     -14.332503926000012,
+     7.439160060893452
+    ]
+   },
+   "minutes": 240,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -19.192124622013456,
+   "gross": -6.584076868377035,
+   "net_1_5x": -27.584076868377036,
+   "net_2x": -34.58407686837703,
+   "width_quantile": 0.3
+  },
+  {
+   "n": 177,
+   "months": 46,
+   "net": -17.112810149200456,
+   "edge": -2.460958404277288,
+   "win": 0.13559322033898305,
+   "q05_50_95": [
+    -46.0546847871071,
+    -15.85147526155838,
+    8.276789009990615
+   ],
+   "ci95": [
+    [
+     -20.3181,
+     -6.4332
+    ],
+    [
+     -14.2077,
+     1.0975
+    ]
+   ],
+   "adjusted15": [
+    [
+     -21.9919,
+     -8.4744
+    ],
+    [
+     -12.9594,
+     2.6979
+    ]
+   ],
+   "annual": {
+    "2022": [
+     37,
+     -25.343840661968066,
+     -15.769858607099748
+    ],
+    "2023": [
+     38,
+     -17.191011533831066,
+     1.266924765891737
+    ],
+    "2024": [
+     51,
+     -13.316495736613616,
+     0.4108665588662663
+    ],
+    "2025": [
+     51,
+     -14.879324922799752,
+     1.5450548097950034
+    ]
+   },
+   "minutes": 15,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -14.700221408245902,
+   "gross": -3.112810149200457,
+   "net_1_5x": -24.112810149200456,
+   "net_2x": -31.112810149200456,
+   "width_quantile": 0.3
+  },
+  {
+   "n": 177,
+   "months": 46,
+   "net": -19.1720997554046,
+   "edge": -4.325512373061138,
+   "win": 0.14689265536723164,
+   "q05_50_95": [
+    -58.11191071842781,
+    -18.184791395931306,
+    9.2061999355594
+   ],
+   "ci95": [
+    [
+     -23.4907,
+     -9.221
+    ],
+    [
+     -15.3364,
+     0.3844
+    ]
+   ],
+   "adjusted15": [
+    [
+     -25.7892,
+     -12.0841
+    ],
+    [
+     -13.7348,
+     2.5925
+    ]
+   ],
+   "annual": {
+    "2022": [
+     37,
+     -28.004636507243177,
+     -10.320413481886341
+    ],
+    "2023": [
+     38,
+     -17.358482628596253,
+     6.198727308207636
+    ],
+    "2024": [
+     51,
+     -18.87438387760557,
+     -13.417841298666293
+    ],
+    "2025": [
+     51,
+     -14.413219378315192,
+     1.2744681827071356
+    ]
+   },
+   "minutes": 30,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -14.865895456546765,
+   "gross": -5.172099755404598,
+   "net_1_5x": -26.1720997554046,
+   "net_2x": -33.172099755404595,
+   "width_quantile": 0.3
+  },
+  {
+   "n": 177,
+   "months": 46,
+   "net": -19.885638720037132,
+   "edge": -7.146548551609003,
+   "win": 0.1807909604519774,
+   "q05_50_95": [
+    -72.78441987487446,
+    -19.939465516767584,
+    22.40258125970359
+   ],
+   "ci95": [
+    [
+     -24.8346,
+     -13.3952
+    ],
+    [
+     -15.1593,
+     -1.1853
+    ]
+   ],
+   "adjusted15": [
+    [
+     -27.4539,
+     -16.564
+    ],
+    [
+     -12.8162,
+     1.98
+    ]
+   ],
+   "annual": {
+    "2022": [
+     37,
+     -28.690131571355188,
+     -18.052335922259868
+    ],
+    "2023": [
+     38,
+     -18.851714151801527,
+     0.5762829733799595
+    ],
+    "2024": [
+     51,
+     -18.931603011080576,
+     -14.63995406297765
+    ],
+    "2025": [
+     51,
+     -15.222476352409084,
+     2.5046321512204535
+    ]
+   },
+   "minutes": 60,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": -12.580246987609414,
+   "gross": -5.885638720037135,
+   "net_1_5x": -26.885638720037136,
+   "net_2x": -33.885638720037136,
+   "width_quantile": 0.3
+  },
+  {
+   "n": 177,
+   "months": 46,
+   "net": -21.641621500204288,
+   "edge": -26.980154923935288,
+   "win": 0.4011299435028249,
+   "q05_50_95": [
+    -368.24677486362117,
+    -29.433969925838845,
+    384.63291361192944
+   ],
+   "ci95": [
+    [
+     -65.0097,
+     -73.4746
+    ],
+    [
+     20.8855,
+     18.8266
+    ]
+   ],
+   "adjusted15": [
+    [
+     -87.2579,
+     -96.2371
+    ],
+    [
+     42.5492,
+     41.3304
+    ]
+   ],
+   "annual": {
+    "2022": [
+     37,
+     41.07305750328417,
+     -7.6489354106115925
+    ],
+    "2023": [
+     38,
+     1.1345611631182881,
+     65.16848257828637
+    ],
+    "2024": [
+     51,
+     -100.55538762252549,
+     -122.0700204361061
+    ],
+    "2025": [
+     51,
+     -5.197229188379727,
+     -14.57466876622333
+    ]
+   },
+   "minutes": 1440,
+   "unmatched": 0,
+   "hour_fallback": 0,
+   "random_net": 5.418431583464521,
+   "gross": -7.641621500204286,
+   "net_1_5x": -28.641621500204288,
+   "net_2x": -35.64162150020429,
+   "width_quantile": 0.3
+  }
+ ],
+ "inputs": {
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-01.zip": "46e0bc4607df992e4de6a6e76e2bf60b3a19db2b11f7b07d4a4bac4e26c6c35d",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-01.zip": "22ee19079b620f5c6d820e7d7f8bafa7fde866d89bd664863b8bd527749c12cb",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-02.zip": "7b615ec48c6bc9f4a723e08d9990136554406640055c2fd084e0c0b63d405d74",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-02.zip": "fa95088258a905c79ab79e8984d2f6f66933ec2e814dbab4ef9da89b01ab484a",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-03.zip": "2ddcc24fbcf2661020a218f2251b1cb3af03bf32633efed028c0d0921468cafe",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-03.zip": "4cf0883bc07f4ed4cdd3b0d8c0d166b4d15d21e666ab752f9f44401af4d6172f",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-04.zip": "911e220f50a2a1798d35b31fce321cc4e61932a0a370c9e6837c27ff4dd8f0a8",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-04.zip": "57e2776cc68b3169fc9f8632dad67278f470cd453407a8ebe6c87963c8a31357",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-05.zip": "31a46b1ac257f1690e6b16c606b2fde22aebf2d605047943d885bf28fe813389",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-05.zip": "bced8a5013d09742b96682e6fd01ad4456213515a03d7586ec2b1f2689af5255",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-06.zip": "7115895dc1e8425ee5ecedb18258e293decfc7769213362d928c42a29d8b6127",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-06.zip": "0cd0708f8903829eb46f98cf60f4b2516c986e1ccddf6620a5912b48e16baf93",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-07.zip": "6cd98667f9b7a127a413bd061103800f2707921a9a231e18f47d71816ef86ac8",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-07.zip": "29d58cce0cd45f74c6a112039835c6d9ee5a7e60e7c38c2503beb7930453a4fe",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-08.zip": "517e241a31c2062c50ca9861eb832fa9b3505b0ae67350135d5a74d812228eab",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-08.zip": "6f4f0c6c84c05694b4b4a5c085776730fd4059723eecd98ee6ffeb3fde4da811",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-09.zip": "776bd8021ee4b7dd8dd6530bd8b0d4f4a3287df2a72810f5dcb26e35714c8903",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-09.zip": "d62cd4e13009de37add446dc4f63ead4c56dcc4955a1e60f6726bcadc5a68fa9",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-10.zip": "bff25dbfad92e9c551ab77b6411e29462dbde298636144041a775330a126cd1b",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-10.zip": "ad9efed10d4ca1567b865d7a158790977cec1b925395634217069df6696c8bc9",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-11.zip": "7f74daa2a5f1631e5b60d0dd035dfb60c0d8e5f0105820484fde8b8914d07986",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-11.zip": "8febe5bec1a029e993bbf27490761f8c47c32849bf7dd13441b2b2f6ec1ffb51",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2022-12.zip": "acf8b92a5cea478f7c32ab863b977836f629d4ff3373d20bb2b15673b57b87ae",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-12.zip": "4218c78331bcc4dbeb5768fa112242a880971c1f2cfd1d3f32aaa26ca34069af",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-01.zip": "7d9c643f940a65eaae7f8618a5f997ada493076a5f91b02bdd77b559d2ab2514",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-01.zip": "05e3df32f28d0d50f4c5a280adee9368b4a66fc68c6ddca1b3277087ac0d19f5",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-02.zip": "3d2bf498800e0526d9e7503d8f20f7dbd4fd1908e90570053a7ec5803b31118e",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-02.zip": "5227accd9aaa59f71f5e682abffb58be5f99573ed208ab968b1704c81ac11345",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-03.zip": "843bdaf3f134e74e6f0efecf46dbd92952c61b9d57c6ce8b556392d81526ec48",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-03.zip": "ab022adff9b853d2f33cf80154e77c770f57c3392f0bbc36564b2e2cdbd0e872",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-04.zip": "4a9416010259d5219c25ba8d29eac0928ecf6876fc4d6cc751228110e97f5138",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-04.zip": "2931039d26818edc65d4faefba84945fd1ba52989dd58fb127dc3cd7a12c7fbf",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-05.zip": "f584af353ef1a3bef7f45aa17d8826c622d04a2a817fe0c6289e37b933959b54",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-05.zip": "5d026fece46df86293054c8c56c2c8de575d30161b82979b11831831217a246e",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-06.zip": "8fb734f8a60a161b2f17b5458ed3659017a61d2a5dd24d2d810243ce1f621032",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-06.zip": "3ffdde6f1dc9c3c065d77ae43f3ba64d19d4cb76512d4bc1d541933d4fb2e6f7",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-07.zip": "c8df4ff96d804f2f57e51049bf94c11bf8bfa2f9333c0af29ab8f2504471966d",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-07.zip": "0304baed9fd407293a8a8040b30a1b68bd344803b630d33530375b421733a930",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-08.zip": "8ba91ecc5bf5573c3840a2f22f4b0b6d307fc659a9e11df3c3a6e7bcf332150f",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-08.zip": "516a8f50631c6ede6a9642f6d1590b6a22c33ba09935501d2ace8dc1396501fd",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-09.zip": "f1f628bb4b1976ba632150bf999fde302ddcfc8899ff369a5119bdd5dba1e0d5",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-09.zip": "3fd9df6fd1eef33cf5fe625c27012359bc6d64a68c109305d7b44a0354f533c2",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-10.zip": "bf3f1b7d22b67155373cbc0334ec44c34c8861bf2127ccd432698d95aa31ead6",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-10.zip": "03105cc140150bffca834bcccbddc6cfee245e079d2df1759653243bd6e92448",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-11.zip": "e70b84bec57cc0a76f9066cf5277b8c2ea3f4f4f03771f478a350160fa81b564",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-11.zip": "8015d2997f8d5e757ff3707ee87800ca30a74da0129daa747b64117f07bcc186",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2023-12.zip": "f6b191e620d269d229dee0c5b9abfb6e9610bd0a8e6718d2a96e0e820a013bb0",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-12.zip": "8f02fdd2a2da261bbf13ab301c74bdb57fae005f19d5088e9ece5f8824c1a2a7",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-01.zip": "76953983fcd4cc35ac181c4a1c69d28cbb4ef8b983021aac84a111ea4e82ef69",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-01.zip": "3e0d30870672aa8f0f937881056e3cfd55913ae5c780cd50b33f2763aa0ba58e",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-02.zip": "f6a9399826f593aa23746d920e595e9705addd1154d4ec53fcf7a2564755e67b",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-02.zip": "daf1e4901e3d6436d82ad60f90d007eb5300be8047cfef121007203a7212cde6",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-03.zip": "0f7dbdf7859f36d41c1444065409b2c9c4d66f5b3008647436fbc1b7a0d9f080",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-03.zip": "711dcaf2a341aedfd06447b4117b540f60adb0784c5e64a313c718e4cf092bc3",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-04.zip": "e1e52aa89d7004e4b93af4cfa5d8f03826881604bf2a990fd2f6979ed754c7ff",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-04.zip": "6d220b8e2815362a11d294d35dbca28568370d8295351937eceec10f2b359b85",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-05.zip": "180775c3969d5e1a4f80dab6d62639945db50ed26b7fb240e66cc384d572295b",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-05.zip": "aef8c5fdce1493fd570b5829a72f2f17c7e459483390f25544d16c2a30be592e",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-06.zip": "ff353ea993bd5db2ac704c7ab30b0f706216208da92089875daed06177b7a805",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-06.zip": "43fc4473820d1fb4fe340d1b1951a87555f6841aa352e684fa95d6adffce04c6",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-07.zip": "13cdc84f34becfaaaa9736896a0a0c92fa64bb20e84492569a1c1bb401634095",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-07.zip": "acab0593c1452660ce74a6c239fb215c1192b0a9c6e8c1689e6495de40a0174b",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-08.zip": "7db2001bc9958a0f42748ab56319a067be0610eb3f69ae7360251f9c54b933e1",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-08.zip": "7003d29a43dd5f9357f838da8766834954939e22c1d80af682d9f33984f67b71",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-09.zip": "ccc54f637eb90c3dd2bb190b3bfa40340c3812917726d203b5a9c94b8d27c727",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-09.zip": "6ef23b02392b481ef9c3855434bf3644289fb6e228b4f7d9a0dfc6d3cdff1116",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-10.zip": "64c3283e3e1020fb99916e908ec129c7ed2829319889db87319f3b48c72f6217",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-10.zip": "26db65ac8020d80ece35df79c254c5f7e24427529bcceeb2972748c4fe2d2707",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-11.zip": "e54cdf3523373e2011ca133f12ee18ed54cf0e5a1a59426a9746fd2c39313a54",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-11.zip": "e1b19cccfe2cdcba48b022790789b7b01edd86c075f39bc152e44c267d43bd51",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2024-12.zip": "717d3e617fdc6f5c486c16d2f2c0e3e0929fd9158f75827bc603c003ad709544",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-12.zip": "069409f525ebf6370ee1c7defe475167de4b97284c5ac8e68768652968cd3dc9",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-01.zip": "0867b0b8e22069621de45df42cc49a8df1b8217cf777529b1df6d43253927588",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-01.zip": "df725010d55458866eb5a47e9ee708c6796c9d7e77b14c38342cea11f381815e",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-02.zip": "44280cf80923ec6ee42e28e4606723b2f36909eab5c334ee5aee132ff989f12b",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-02.zip": "e918b90fb33df3a3317feea13807a892047f1ec86eeac100bdb7b3dd83285d46",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-03.zip": "aea345f1561a16710812658f2d435f0e02de5fc25d7ba8ad821526d67b2ab229",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-03.zip": "a3b95cfb315641fbfddc61eb32adf2a2588afb7a3973a61f464aca007ad43e3f",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-04.zip": "6a5166823a9e80e25f520a8e7e26f34550c975e26bd1c5bb95a20d530b89bfa5",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-04.zip": "01dbb7bd0135f98bd63bdde6b943cde1accc1770cabf92f68a1ec0653ced3888",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-05.zip": "303a174c2d15248fe00342ac2b01bec41bb4e11c4a5d26d480e2a382808bc020",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-05.zip": "e7355e2775b88009c984db1783bb8ed6b5f24ede2b52bb764151b5722d6a5e42",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-06.zip": "4c980922647b630dbf146cb80934776930f8b4a9b419967710ecb8ce398e036d",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-06.zip": "a1f4a40953740fa83ee9ad97776ff8325d1958654a67f1325614071a983819d4",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-07.zip": "dd5bb32a02e5a3dc93717530abe572f41e1bc50b920daad6e226bb6024e52b51",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-07.zip": "b097dff828f6e43fece23db0d3cb98042a9d7bc19693b8cbfd051d88eb973b7b",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-08.zip": "b8965932ae4008e4f1f8ec1ed344f11fbd1f743b44679dacfab665f05414aced",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-08.zip": "1180129860b6e196e8d70bb9719e81573aa6b4acb423ba5ee7f82f10c836f7ab",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-09.zip": "fcfe6d1c17890b82788b13707bbdc99694361f701a49f15347c8f0e85e55fd1f",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-09.zip": "21dc6570fc6bffad0e7b5f9e99211b82ad07c95ab4f18c3a2daa3b95ec98344c",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-10.zip": "14f11249137327f5ecadfaceab1eea9ba87f819298af645998fc9bd2cde02b77",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-10.zip": "9ecdedab6344fc4cdb154763266b8e09627a71c3cc5574cf868158b541c259c2",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-11.zip": "66c714d54807c313814d0aef6ee2ef21e07e311605b47c23ae32978c721a4b23",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-11.zip": "23735400405627d610123e3a43db3e98ae7addb93459cd670e65a7659a5f081b",
+  "futures/um/monthly/klines/BTCUSDT/15m/BTCUSDT-15m-2025-12.zip": "d497e319364b0c13a0cd59e0192568ea1542e8f430844046189a8cf534895805",
+  "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-12.zip": "35318b789f020b0e04c9043112480743855554e52e1d188437cbdaa67246d51d"
+ },
+ "scope": "reused history only; no live trading",
+ "packages": {
+  "pandas": "2.2.3",
+  "numpy": "2.3.5"
+ }
+}
