@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "idle": 1,
+  "idle": 2,
   "jobs": [
     {
       "id": "07R",
@@ -162,6 +162,27 @@
       "evidence": "protocol17fx.md"
     },
     {
+      "id": "17FX",
+      "title": "基差隔离缺口探索",
+      "status": "blocked",
+      "script": "signal17fx.py",
+      "dependencies": [
+        "protocol17f.md",
+        "signal17f.py",
+        "signal17b.py",
+        "inputs17b.py",
+        "lab.py",
+        "archive_cache.py",
+        "protocol17fx.md",
+        "signal17fx.py"
+      ],
+      "output": "decisions/signal17fx.json",
+      "files": 144,
+      "started": "2026-12-29T01:18:52+00:00",
+      "error": "2025年主阈值18次信号、0个同年正溢价对照，禁止放宽",
+      "evidence": "decisions/coverage17fx.json"
+    },
+    {
       "id": "17G",
       "title": "交易时段",
       "status": "design"
@@ -177,5 +198,5 @@
       "status": "conditional"
     }
   ],
-  "last_tick": "2026-12-29T01:17:53+00:00"
+  "last_tick": "2026-12-29T01:18:54+00:00"
 }

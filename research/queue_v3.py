@@ -29,7 +29,7 @@ def lock():
 def validate(j):
     p=HOME/j['output']
     d=json.loads(p.read_text())
-    if j['id'] in ('17B','17C','17E','17F'):
+    if j['id'] in ('17B','17C','17E','17F','17FX'):
         if len(d['results'])!=15 or len(d['inputs'])!=j['files']: raise ValueError('incomplete experiment')
         for r in d['results']:
             if sum(a[0] for a in r['annual'].values())!=r['n'] or abs(r['gross']-r.get('cost',14)-r['net'])>1e-7:
