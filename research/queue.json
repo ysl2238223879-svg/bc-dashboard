@@ -345,6 +345,18 @@
         "decisions/recheck07.json": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699"
       },
       "finished": "2026-12-29T05:33:25+00:00"
+    },
+    {
+      "id": "07N",
+      "title": "逐笔漏单敏感性",
+      "status": "ready",
+      "script": "missed07n.py",
+      "dependencies": [
+        "protocol07n.md",
+        "missed07n.py",
+        "decisions/recheck07.json"
+      ],
+      "output": "decisions/missed07n.json"
     }
   ],
   "last_tick": "2026-12-29T05:33:25+00:00"
