@@ -29,7 +29,17 @@ def lock():
 def validate(j, output_root=None):
     p=(output_root or HOME)/j['output']
     d=json.loads(p.read_text())
-    if j['id']=='07T':
+    if j['id']=='07N3':
+        from seconds07n3 import evaluate
+        src=json.loads((HOME/'decisions/recheck07.json').read_text())
+        mins=json.loads((HOME/'decisions/delay07n2.json').read_text())
+        if d['results']!=evaluate(src,mins,d['inputs']):
+            raise ValueError('second-level replay mismatch')
+    elif j['id']=='07U':
+        from tail07u import validate as review
+        review(d,json.loads((HOME/'decisions/recheck07.json').read_text()),
+               json.loads((HOME/'decisions/overlap07t.json').read_text()))
+    elif j['id']=='07T':
         from overlap07t import build
         if d!=build(json.loads((HOME/'decisions/recheck07.json').read_text())):
             raise ValueError('risk reconciliation failed')

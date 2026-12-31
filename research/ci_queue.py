@@ -16,7 +16,7 @@ import queue_v3 as q
 
 
 # Register only alongside an offline result validator in queue_v3.validate.
-VALIDATED = {'07T','07N2','18A'}
+VALIDATED = {'07T','07N2','18A','07N3','07U'}
 
 
 def load(path):

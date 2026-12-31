@@ -437,6 +437,38 @@
         "reversal18a.py": "9c309c288bb992eab2bc5ad49f775ccec8e95db9d1fbd01db9528d611151dfe0"
       },
       "result_sha": "ca6de9c472adb460989dfaad6818257cf7ff4c7148fc5f9602eb9a6089166e1d"
+    },
+    {
+      "id": "07N3",
+      "lane": "execution",
+      "title": "首分钟内秒级时点完整性与成交价格核查",
+      "script": "seconds07n3.py",
+      "dependencies": [
+        "protocol07n3.md",
+        "decisions/recheck07.json",
+        "archive_cache.py",
+        "seconds07n3.py",
+        "decisions/delay07n2.json",
+        "delay07n2.py"
+      ],
+      "output": "decisions/seconds07n3.json",
+      "status": "ready"
+    },
+    {
+      "id": "07U",
+      "lane": "risk",
+      "title": "四小时净值尾部与多币共同亏损",
+      "script": "tail07u.py",
+      "dependencies": [
+        "protocol07u.md",
+        "decisions/recheck07.json",
+        "archive_cache.py",
+        "tail07u.py",
+        "decisions/overlap07t.json",
+        "lab.py"
+      ],
+      "output": "decisions/tail07u.json",
+      "status": "ready"
     }
   ],
   "last_tick": "2026-12-31T08:56:54+00:00"

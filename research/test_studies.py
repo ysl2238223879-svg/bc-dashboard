@@ -11,6 +11,23 @@ import overlap07t as risk
 
 
 class Studies(unittest.TestCase):
+    def test_first_minute(self):
+        from seconds07n3 import parse
+        ts=1640995200
+        lines=[f'{(ts+i)*1000000},{100+i},0'.encode() for i in range(61)]
+        self.assertEqual(parse(lines,ts)['opens'],[100,101,105,115,130,160])
+        for bad in (lines[:5]+lines[6:],lines+lines[-1:],lines[1:]):
+            with self.assertRaises(ValueError):
+                parse(bad,ts)
+
+    def test_four_hour_joint_tail(self):
+        from tail07u import stats
+        rows=[(str(i),-.10 if i==0 else 0,3 if i==0 else 0,3 if i==0 else 0) for i in range(20)]
+        report=stats(rows)
+        self.assertEqual(report['tail_three_fraction'],1)
+        self.assertEqual(report['full_three_fraction'],.05)
+        self.assertEqual(report['by_active'][3]['joint_down'],1)
+
     def test_grid_missing_and_duplicates(self):
         start=1640995200
         for multiplier in (1000,1000000):
