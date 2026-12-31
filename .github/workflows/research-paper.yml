@@ -1,0 +1,56 @@
+name: Research paper
+on:
+  push:
+    branches: [research/v2-spot-exit-01]
+    paths: ['research/paper_request.json', '.github/workflows/research-paper.yml']
+permissions:
+  contents: read
+concurrency:
+  group: bc-paper-07p
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/research/v2-spot-exit-01'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      fresh: ${{ steps.capture.outputs.fresh }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: capture
+        run: |
+          python research/paper_tick.py collect receipt/shadow07.json
+          if test -s receipt/shadow07.json; then echo 'fresh=yes' >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/upload-artifact@v4
+        if: steps.capture.outputs.fresh == 'yes'
+        with:
+          name: research-paper
+          path: receipt/shadow07.json
+          if-no-files-found: error
+          retention-days: 14
+  archive:
+    needs: collect
+    if: needs.collect.outputs.fresh == 'yes' && github.ref == 'refs/heads/research/v2-spot-exit-01'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-paper
+          path: receipt
+      - run: |
+          python3 research/paper_tick.py stage receipt/shadow07.json
+          git add -- research/shadow07.json
+      - run: bash research/publish.sh paper
+        env:
+          GH_TOKEN: ${{ github.token }}
