@@ -485,6 +485,24 @@
         "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf"
       },
       "result_sha": "5c312f1b0df429465dd7bbcf4f8fbc0e710074e212aa9798d40a77f067faae98"
+    },
+    {
+      "id": "07N4",
+      "lane": "execution",
+      "title": "核查秒线空成交与首笔公开成交",
+      "script": "prints07n4.py",
+      "dependencies": [
+        "protocol07n4.md",
+        "prints07n4.py",
+        "protocol07n3.md",
+        "decisions/recheck07.json",
+        "archive_cache.py",
+        "seconds07n3.py",
+        "decisions/delay07n2.json",
+        "delay07n2.py"
+      ],
+      "output": "decisions/prints07n4.json",
+      "status": "ready"
     }
   ],
   "last_tick": "2026-12-31T09:01:50+00:00"

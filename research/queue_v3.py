@@ -29,7 +29,13 @@ def lock():
 def validate(j, output_root=None):
     p=(output_root or HOME)/j['output']
     d=json.loads(p.read_text())
-    if j['id']=='07N3':
+    if j['id']=='07N4':
+        from prints07n4 import assess
+        src=json.loads((HOME/'decisions/recheck07.json').read_text())
+        mins=json.loads((HOME/'decisions/delay07n2.json').read_text())
+        if d!=dict(inputs=d['inputs'],**assess(src,mins,d['inputs'])):
+            raise ValueError('first trade mismatch')
+    elif j['id']=='07N3':
         from seconds07n3 import evaluate
         src=json.loads((HOME/'decisions/recheck07.json').read_text())
         mins=json.loads((HOME/'decisions/delay07n2.json').read_text())

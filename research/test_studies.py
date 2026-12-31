@@ -11,6 +11,17 @@ import overlap07t as risk
 
 
 class Studies(unittest.TestCase):
+    def test_skip_empty_seconds(self):
+        from prints07n4 import extract,prints
+        start=1640995200
+        rows=[f'{(start+i)*1000},{100+i},0,0,0,0,0,0,{int(i not in (0,60))},0'.encode() for i in range(120)]
+        r=extract(rows,start)
+        self.assertEqual(r['seconds'],[1,1,5,15,30,61])
+        for unit in (1000,1000000):
+            tr=[f'1,{100+i},1,3,4,{(start+i)*unit},1'.encode() for i in (1,5,15,30,61)]
+            self.assertEqual([h[1] for h in prints(tr,start)],r['opens'])
+        self.assertIsNone(prints([],start)[0])
+
     def test_first_minute(self):
         from seconds07n3 import parse
         ts=1640995200
