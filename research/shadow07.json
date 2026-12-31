@@ -90,6 +90,50 @@
    },
    "equity": 1.0,
    "observed_at": "2026-12-31T12:12:47.166198+00:00"
+  },
+  {
+   "cut": 1798732800,
+   "missed": 0,
+   "assets": {
+    "BTC": {
+     "cash": 1.0,
+     "qty": 0.0,
+     "close": 49646.5,
+     "equity": 1.0,
+     "order": [
+      "hold",
+      0.0
+     ],
+     "fill": null,
+     "source_sha": "8e77d918585767f20becf2e2761e884933a8007ee181027c715766267a1d9c80"
+    },
+    "ETH": {
+     "cash": 1.0,
+     "qty": 0.0,
+     "close": 1609.7,
+     "equity": 1.0,
+     "order": [
+      "hold",
+      0.0
+     ],
+     "fill": null,
+     "source_sha": "9c645ca502d2afc20cf132729eb75bf1c935b3d6de0650bc945e1abcf41e3357"
+    },
+    "SOL": {
+     "cash": 1.0,
+     "qty": 0.0,
+     "close": 59.9,
+     "equity": 1.0,
+     "order": [
+      "hold",
+      0.0
+     ],
+     "fill": null,
+     "source_sha": "8dbb6a3fa8ba9575248985729d75f7f5c8cbf129579839d8cc8ce355c97c1d0b"
+    }
+   },
+   "equity": 1.0,
+   "observed_at": "2026-12-31T16:08:21.137627+00:00"
   }
  ]
 }
