@@ -452,7 +452,11 @@
         "delay07n2.py"
       ],
       "output": "decisions/seconds07n3.json",
-      "status": "ready"
+      "status": "blocked",
+      "started": "2026-12-31T09:01:00+00:00",
+      "finished": "2026-12-31T09:01:50+00:00",
+      "attempts": 1,
+      "error": "RuntimeError: ValueError: 1s vs 1m data mismatch: spot/daily/klines/ETHUSDT/1m/ETHUSDT-1m-2025-09-22.zip"
     },
     {
       "id": "07U",
@@ -468,8 +472,20 @@
         "lab.py"
       ],
       "output": "decisions/tail07u.json",
-      "status": "ready"
+      "status": "done",
+      "started": "2026-12-31T09:01:00+00:00",
+      "finished": "2026-12-31T09:01:11+00:00",
+      "attempts": 1,
+      "source_sha": {
+        "protocol07u.md": "081cf98f37ea4fb4515c894a0880cd5316ab5d033707030b0a6005503bcbbf7d",
+        "decisions/recheck07.json": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "tail07u.py": "913733b3317e75748fd8c53b1999c2478f11423d28f284dc0c5476fa2c21746a",
+        "decisions/overlap07t.json": "9906ccd7036398873f84cf0a92c049503639b00c95a4bc10c25f84c6a4f60ccd",
+        "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf"
+      },
+      "result_sha": "5c312f1b0df429465dd7bbcf4f8fbc0e710074e212aa9798d40a77f067faae98"
     }
   ],
-  "last_tick": "2026-12-31T08:56:54+00:00"
+  "last_tick": "2026-12-31T09:01:50+00:00"
 }

@@ -1,0 +1,458 @@
+{
+ "inputs": {
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-01.zip": "40577902c0d758f48663d67845996f5760ba6d96b9b7b8e22feafc015d540aca",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-02.zip": "3e30d9656aadaac433a8ee24194d5ed942436de4cb55441a0e2def0edaf2c948",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-03.zip": "af098485616a18b68008f8c104c4f2418cfa6ebbe2b5f087c101395e07eaba6c",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-04.zip": "c902627fcebbf8a92ddb21bdc8fb01bb75e4877614737601f485e3eb3c93fca3",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-05.zip": "6cee81ff92052815109fa3f4d670948acd67c76322c7b8031d7f060a1768509b",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-06.zip": "eae4b3df5b95c8bd7dbdcf965cf66c80cd3d162777a7d35500b48cc7b231858e",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-07.zip": "a63b64228ec1a9fcc7c0b90b9e736735f51a572aaa073f4d8ce6e6d190f319d8",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-08.zip": "c6d5507737b9ac54a1983e7a7ab55ad6cfd3d33d64748146208f216ec0cd2af1",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-09.zip": "ddf136ff881c76a52f973d2325e593e1c192309c59798f4b553bb44bf5e2eea3",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-10.zip": "4877519eb232fc57b2b031ee5c433777b8462323088d8fad788e8839bd923c29",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-11.zip": "1aa9cef40ae942df423b47ef2b6bc61ad3418fd30f3664e95013a124abba54f0",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2022-12.zip": "e365e7bcb44d0d35790a8b7f1a80977ece878a64ab71e2a9deaaca5620207969",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-01.zip": "9f995d87e5de9f26c5a2a2073943479388c5e3e2bdbaf57dc3b6e925564ab43e",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-02.zip": "bef28416b5ecc05f7a0b8536ad1aa2b38f6a28fb6cf93de83bc079827c76a879",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-03.zip": "717838cee19bf2448f8114430770e527e4f49b8448dab85dab81f30469fbfe48",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-04.zip": "05af7d6318cfd578e7bbced1f3ac568f0fb281518f174365578b58fd27eb19d3",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-05.zip": "4ffaf612de992ac4d43e8c1170c52192fb94f1fd0db227445b1d71c3d8345f18",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-06.zip": "b12334aaac1aaa68fbc0ffd165cb04f56337644dc4e4ff5c44db61b5a6d30f49",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-07.zip": "d5299a068d3bd76164447e7dde9378caa03435db200145934fccc3c69e82a3a9",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-08.zip": "df3803780ba9cf57558e19b8f94eacf554ba0f45eb53ebe3edad8e0f7920b63e",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-09.zip": "c8365cc2810efed9b00a666edbb61976f8e428f789b6763748a04f74954dcb8d",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-10.zip": "db1623dbcdd6f1ae3920c9cfc0bcffbc2852e281bda744aa42c0960ef48c2db2",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-11.zip": "6d4c95621fab4b82d8e3edce2e110257646ff9facd3f1f527302aa821e232243",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2023-12.zip": "0bd4980aeef150995d746a768d99d590e92858fc0119ddb004c0b69329e6344c",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-01.zip": "87e793786cacd14285fe8a54c2a96bdb7f618861e30c63ba962b09e5500bc937",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-02.zip": "26a3131bf90b9697c8df77bca1ca4784cc33019cc9f01606951337c4f79d4651",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-03.zip": "d5a4624e4242675bb269b347102f74b8b60097d48b1b1c004195072cbfc4b676",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-04.zip": "63b2d48021d7f12fdaf8029237ac64346af23f7b95a49c471d881288a73ffee7",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-05.zip": "b6d8088ebd2716ecdb04124a4af791de6a0e1fdf5c0b31c2391a1df9b5c8eada",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-06.zip": "05996239fd3588ff8867b5386398b5576854d4dce6d3dc4ad0a9987951d38b2a",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-07.zip": "dcd22aa66b00f95902b3c1f5a029726976623efea0cd58197d9b37df7e5be05b",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-08.zip": "1d9601f4af9b0a8b3228e2fc993ac5f3b54343d7a8c12b5a9ad7896b3235f15c",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-09.zip": "1bde0d4857164c91a8e36a0b2797927daae0220f86ea399b842fa3b96ff5ac08",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-10.zip": "063ca82b5bd76f4aeb88b7b027a12dadcbb419f07e452da153fc329928c76e76",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-11.zip": "1d4d448b72743a188008cd6d960e049268d0deeae13b2ea57c42b4ed7a9cadea",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2024-12.zip": "d5c3eab8b58c5791f10836645e7992d6627119ec224fd7b2345fdec39527d3fd",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-01.zip": "a410122c029a07931b639bcd96a304ea81904ab4dfcf2d88c016158190102520",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-02.zip": "e6454bd1819f944bb05571ec8cc7bc92e8b6ff996c83f5642f3c8e044784f6a5",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-03.zip": "3d6d47445370c9d502745795e71e6afffcfba828b7f86cf29124f35c53386b4d",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-04.zip": "9f6e855ddc56c08ccac71d78013d0266bccac0fa90344390b14d0f39eb213c4d",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-05.zip": "06fac0288f73445a2a4712d0e894faf9e8b4432c1cd78784cd0029d42ad9db1d",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-06.zip": "5cab49faa1bac414ebecdd05b205f0a83e166232bef1f188f705922b5cce215b",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-07.zip": "33a477526f329218c72970ddf962b2b003e9412f04d9d2721e750491672cf36e",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-08.zip": "4b0ba1c3f774ae5ba147275f69df1ee6f81f8389072172a0b94e9a02d37f766f",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-09.zip": "4f54ff411513e4592b96b96969df40a087a827f526dddb2df3a58fd30dd7d7a4",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-10.zip": "52fa43b08d5a311b58b08392e6eae3f47307735d47f674c4adffa668d7435be6",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-11.zip": "8849aa7650fd23404eca0e4c94c4b35f9ec0cfc021d57343894fa3278a3dd924",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2025-12.zip": "82cee38a000ec6ef86f5f3bfda696ba5699f9872113dc2d38f387a266ab3b8fd",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-01.zip": "c47144ee6a4480948998fafed8c93e65f6ee826725249da4c5ef595e563b803a",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-02.zip": "e9586ece8bda27088cf065d7e31371a958aada0e7d607a40bc94149014534730",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-03.zip": "961c94959dcba32999e17554e9c1ff30e6c9cded337d047c529ea6480f455e23",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-04.zip": "e0e1df46cd895c85e73c3206313a32129182b383839cb80f7f20f9b60dc5c587",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-05.zip": "d753d0afb14966cc871aed382750a043ab012ef05becfbf730668f28961b8403",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-06.zip": "96057f68cb174c79a14d5bb142f8fb4a679698fabbfb861d89247b948493d292",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-07.zip": "2c2f2e3eab14ff8b1d692119e824c3bb20496e87bd2625cfef25a93f7be50d0f",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-08.zip": "5779f1b751af187bcdb69fc3e901137dc57c1d2b16ff0ce85bcb350a254fdfe6",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-09.zip": "4a34f62c260c90d2a77461c8b0adff6e7cd6e0b31dfe2397e5229c3f18e4f9af",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-10.zip": "5db9ba6b00d5c602f45d7a4d86aa624f16e8144b9bf792695f6ff920abf34076",
+  "spot/monthly/klines/BTCUSDT/4h/BTCUSDT-4h-2026-11.zip": "b3db67160cad1a1ae702bd8ec7b3fb3ae9b9d7e34a46f4ea01d05a97b2dda4b0",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-01.zip": "0cf9fce8e056f4f1aaa50c2fa5667478ea8abb0be86fc73966d6d3b9a3f8d3ac",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-02.zip": "618742c7425e2a5556740919525bfd6229406c8208b7134f78c784e04415915f",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-03.zip": "bd19ecee3a38db1ac1d0b9fe8ed36876b29a1deea032201dbbd4ee11482f65ca",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-04.zip": "70ab5a849a9662fcc01a58e6698f7445ec7041a004406ddbdd1e500ed115232d",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-05.zip": "88173bb4cac582941f140ed00945a7f87fc4ea5e29b8bf14a01ea29adf279b88",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-06.zip": "42143bfec21e8e340ecc68acd0b5eb634a9b98f742cdfd1eaa578590e5c51e09",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-07.zip": "3250db4783f1d7eeb4ee98b5debb116f1eb699dc0f03c3a01f5714eedd0f5599",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-08.zip": "d3b1ecb34e97395cdedc7a83cd7fbd5ca3a00ca8de7f64299ad672cb2c5c1c50",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-09.zip": "5ba49c2d33178ce453680a4d6bb9242839ee3ed548164bc9a81cb1ada5f73bba",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-10.zip": "f873820ead280792750d5677b86d46dd2a3d24ab438e761a849dcdb2cf9d7004",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-11.zip": "a743a520b25181852027b68599fb502601f30e8eebeb91ac0388a9b16bf1b974",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2022-12.zip": "f7d3fcb499fb0e3e8bed4f635111bdd6f753a27caae72b1c21b2bdc07ad9225c",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-01.zip": "5ef9f01e728f0cc9f154aeb8d9febfa8a72fd0817aca80d7358db5aef134ba6e",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-02.zip": "af9283cb87d1a3215ca79baa2d7b98baffbdc78e44b803ac8d60503210a522d3",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-03.zip": "7a7fe3e51c3784b736e9324e5e3925592e9a0f8321d7e9824b630678419ddd20",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-04.zip": "73ad2403eeb91f2999c931282a65268df25dd83e3bfe6eac030fb7ef5ff62202",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-05.zip": "f7186286f3a4dc80c5240ea835837ff8139e6f442e5c6df46506cabcd08ed3db",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-06.zip": "f4f2ee06aed7a274ad007f356febdbad7435ec93cc1d8bc3ca322da35a8257e7",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-07.zip": "8eca8ea11eac79a68cd0cf3946cc1df9e75ff9eb20b9804c7a39f337a3b7eeea",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-08.zip": "99974a9843eb607cfa63fda32557d2818018f04f4860a72eae31c4209ab501f6",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-09.zip": "a64811d681aa0b16b33874325a4e507d02674dccf822299e96f5c591f1089df9",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-10.zip": "dd6688e1ef9c76f2de15bfeb84d9d7012ca65f5a5c61faa5b829df83a4e8407a",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-11.zip": "9a3bc3235908e01c20d840f94c69da287a07bea1255e713c5d558e353e68be32",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2023-12.zip": "5ee6e5ebf1c277e7b2556b09950be4fb63ace7280b3f5e2294a64813e08ba673",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-01.zip": "d0d5b311b46ec14928ef51a828be71390d20d15ce50da2800b134ac4bbbd1cfe",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-02.zip": "4c4e7fe03810454aa5bc4d7d6d207519c95eb6ec485349c2ef25456aedd35f34",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-03.zip": "b3c10466f739b11910ea93c6d88cafc8e6c9f548576925a341e3892621f70391",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-04.zip": "656722f3c86ea8b553512bc991492aea556a2f3e69dfaad74336221f37197a36",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-05.zip": "6134ad1e4921d94b1986ef94eff4e2a40607c5cd26276d76a1eec14213b2cad1",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-06.zip": "5c918814d062d8b4fcbbd9cbad34ee12576eee98a8fdd3d3ed9517a6ed4dfa4d",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-07.zip": "6a94ee988a2d7475083dfc02c88728264e047b818c8a1d2b56103716e942d861",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-08.zip": "ade905e3a5a46be8969b34ca309297e40c5f42224e3e2bb041160d5bb17fa6f5",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-09.zip": "b0511b07ad782c697382ec9b1f26086f203d83e92e36bb98f7fc14babbd2ea85",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-10.zip": "ac8ec6d113a8674630bd3978986eab32acb966336a8625936d1d41f3a5a55078",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-11.zip": "c8a11e958751a9328aeac9c7b2f6ce8653c6cb44ed1a6c3b8cec7c53bddaace2",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2024-12.zip": "94c77e4a8a55647ab98707fc05f037ec8ada0a01d9e5b958b1bb7b4b2bc20037",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-01.zip": "15dc4c8e426e7cd57367cd66a14515d87a2e710a14f99471ef03a6c2206419a2",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-02.zip": "11685fcda1efc3a49b65dcf025488c4c5324a0b6ebb10c5c9962b5a8d94fea75",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-03.zip": "afec898d0161add484b3ac2ad4bc98405ff0d645ef361e84bd76001697d90319",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-04.zip": "8ff172c8bcdd0f5ffef4d3d1ccf6abd54d78cd831eba6a2bfcd534d18a651d6d",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-05.zip": "197445d5d2ffb52184b9d7732c46bd008dd69f10635f9ca9a7f5cc16913e121c",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-06.zip": "726c2597e1ed06cbadb0b310540f5542c104cd15cf7b30b5a2a18c60e63eb0b1",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-07.zip": "8a0b8d32bd0c31908a639ea56976d9c3e4db96567b658517acfaaf21b0bb388e",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-08.zip": "cb56e207506e6db6018e40b0af8d17857d5eafb6fb2adb484bfa701bee8de211",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-09.zip": "d3b105a3166a82f9f32236dafbcacd8ecee73e5aceb245ea568f8c6dcb923dca",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-10.zip": "363ec30e786b469b69935f1d9ca1fd71a8412c05d2fce33d16ac15b837eb45c6",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-11.zip": "17e5cb5472a07d500e0c5a39b44b87287b3704601377d0afe4f5804b19095028",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2025-12.zip": "0f680482e711232f7e7dc291d5f309a94d784c48f25293d94cb59f7c147f9d0a",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-01.zip": "c43846fc3c73d9c88f8f558cba7e4e507b00f38ce0624bfde28dbeac09e4d848",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-02.zip": "85b02b49ca585bd9139e0c9896541cf122430794045a84a66ff9d370649dc110",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-03.zip": "b44a834f429a208f250e2dd081ffad16b0bb8b01f9b54b407adc19c4cdcaacb9",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-04.zip": "cb8b7537f03e5cedca3bfac521e8cc28691db7a2ce29d3fd10719509fe0fbbf1",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-05.zip": "05b00c2d67d0da1610912e8582c90adceea3e4c153f6e9dadc1988905aa8f9a3",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-06.zip": "1a1d75bc7fd93753ac8358fc6eb8dfbb09b9749562295ccfe3f439f6af118dee",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-07.zip": "001073290be48adb7b7f03b407ea80b7e19103a1548d138747ee14c853c771a4",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-08.zip": "4c49bb35de8168a08764dcbc95f411df91668e07e35aecc2c5838a0350b870de",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-09.zip": "00f0fbbfea608b4fb28a4b30c4921b755b49081ab47908988a30673e245dfe03",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-10.zip": "6f21cfa1acf84efb6c124d4795c843bfa0d2d8deddcf2ef585d5ee88987c5e6d",
+  "spot/monthly/klines/ETHUSDT/4h/ETHUSDT-4h-2026-11.zip": "4650b9034890a29ab89448b58de9cc40dbbdc29284308a6a6222d422cbd2db36",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-01.zip": "e4767cc9579063c02f71dfaf5fe5692f49496053448ef07734ac6552323549fd",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-02.zip": "c6d3ad996f06c89837c99448042f00514e5396f8c01c226b96b6d6cb1cce28e3",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-03.zip": "44c07af3b7b16032a5a074ab562526f5c3b8bb3fd5aaad0d0f0d8c696c118e33",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-04.zip": "af97b160220864ff20e4fb7fb79a7d3b6102e9740783f5eb6ceff78b92190d41",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-05.zip": "bd52f9212f416e00cc34704115b2891d9c7c1be8ba0d9d6894595df6720365ce",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-06.zip": "cf65f61f2e00e602ccf01d3fbecf9ce92323e68c3a47612cdf2a7dc56f3e969f",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-07.zip": "65c9e439149e87061f09edbfabb7dc7e941b37ecb94836b6bf7985059981b129",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-08.zip": "124330e640d774dc8cada8c934e8a78fc96c283079443a79f72dafa6751f5ae4",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-09.zip": "799fad3fce7eb2ba26b4e168f36a864503284479f47a63f5e06c490f585ae58c",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-10.zip": "551d896dda08a338172e2e2897edfa1ed8c2eb4953b6c0acc153db3d416495c9",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-11.zip": "8b5eb50d8b4bc0c33338c64da13dad7d65429de357de44ba5211adb6ed8e02f2",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2022-12.zip": "f2cc6083de9650dcea4e5fef0e0766ce3ed9406f5d377c270274fc6a626f77ce",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-01.zip": "1e86264b77493e1bc03dd9e1c895a6719b5b0fd0d41140b7cb9f8e47a0aaf192",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-02.zip": "1a53db5831998d4463835f8ba2158959d2dd4a4ce304e27738f20f28a5fc56b9",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-03.zip": "f89e538068960739a2ea60cfb4378da2f6659c8d8364e3929c342dd19f32e362",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-04.zip": "b20f651506eb76f3b23b373ef667f1e4d9aa9ed3270d4fae2f075abd328ed7c8",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-05.zip": "882c46a5e7f86fe143c9aa29600a184517072fcb39d4697a3bdddd3272b49b84",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-06.zip": "795e118855596314ae3c31b1108cfe2a6acfd02b2f9de281a318a29926e9e129",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-07.zip": "d3c53ff4e8cac3db9bdb9a53a6822551ede15ac88a21f72d800afd68496e66ce",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-08.zip": "c7e73e5758fd3acd2172a5d298647e65a18adeeb2605a7b505a9ec3ea5cf7567",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-09.zip": "ffab85a344d29ac94778e530027c03b55ed07a19942b47df4e1d76eec9e56d65",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-10.zip": "a8ccc3a3c74c413f87ceb918cac044635fb08c41f3a4def1a5578321b89e06a6",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-11.zip": "196b8a3c264f94e307c44db836d68aa2013257c4f2baa4dc0a27a806bf51f54e",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2023-12.zip": "946c32a7acf7ea3d339f5a83fd088b68be7e190f2dbbfd1cf8d657b97490672d",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-01.zip": "429a9d3b615e730179c437fa35f10d21901fd823a7b1c13fcde48d4133de39e0",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-02.zip": "dae68851a2aa505c7c41796c054ba746044a34964805d2164c1c8b6a18d018a6",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-03.zip": "ecb67b613a21c8f457574550d3afafc79be63623c48c384797f32dd609f1379f",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-04.zip": "5ffe709550277282c8cbc67ac87e8dcb45bb4cf708c8d57fb7d6c7d1fe8e8a36",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-05.zip": "3e0a4a3d1290977cbab6d463d933428d4bdd20a37f87b9f07b7b03bfd5996d4c",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-06.zip": "7cdf309d5a5ab931f392b63bff5493d86b4513c82ded0d9ed515c3d05c803b0e",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-07.zip": "03de530373c3b1bff110d302a896f7e10188eee2b1d35254239a3691189a7ac2",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-08.zip": "c3a89da707067a55f03bd72f4637978fcc576495b55d919600a300300f10b8bd",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-09.zip": "85a7b31f3430679ba08e3756b9f8d4a485503843b8978c7c15db034fee8008d9",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-10.zip": "c1e5b24e2e5b37c44b093043e2a2b4a4c968b437bbe8e2d32525a779487068df",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-11.zip": "2e3c5c76d9ab883fd4c89edc7fd75dcb2eee4f943d961444548c16c1f88f986a",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2024-12.zip": "8a882deb60ca9f4903dc58e63c13ae806f1c901e576260017f569e59f3203b8a",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-01.zip": "92bb529401e69e17085414e0f556284cd4c55d93d0cd57008f1244919734ff25",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-02.zip": "36e08af65c2edaff16471880a374734de8f5d2fd703dbeceae7aea34b8a8b6e5",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-03.zip": "ac94fc571f094a00340d0e81c22e3925ee1e10b2e2dbf0112df965632dbc24ca",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-04.zip": "69aac8ed36155a091e693ba75951a6f9dad775ebcb7192d9d5688dec3d41d5da",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-05.zip": "bb8fa5cecd3e17b6057ecb8b1fc9855f19219ef65a689f78b5f561e08bab2fe8",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-06.zip": "2379b087bead6df37ab7b75a4c9fc85f0e471ece5fc3ad33ea2cb0efd63292d6",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-07.zip": "d996ccd4b4b191bb0747924d42c3e4da21345acd2646ae3fee6f0597b9c1a5eb",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-08.zip": "fc93474609a8480c341ce3ffd673025e28a5c8f571fbb17ff2a66d4a9952e7eb",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-09.zip": "4d79bcd5026aaa1fce1ecbb5064f0e49646005217f6fb913646ad73f8231bb8a",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-10.zip": "1a33d4b2422edf8cae3abc0332b81e401a25cbaf5a403f1f87039530dc4316bc",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-11.zip": "9938321ab345087058afe3d25ae2612809e0ad8208f620c56b881e0121b92cca",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2025-12.zip": "f0fec221869e70e0b49237610006aa91373a63b775f3c7273a4f9cd3ed38fbb2",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-01.zip": "47df2cc63a4ec0cdf09dc4f3e31c163a00fcb500150f123cbbd1ac142dfe850d",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-02.zip": "6697abebc17d11b1e820564040fef9c6903eb3eab61f49b905cf976975cbb656",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-03.zip": "b8d9776b8f342c74450c11eb3de393f17adb9a2a6386b475f86a353ba5fefccc",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-04.zip": "f025b29d13354e7813d259b45eae13960341b604e3ff32e569431bfde9a24c62",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-05.zip": "eab12ab01869f30b41780614ec1799be339350c3d6f14d840a680cd8af0be763",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-06.zip": "ca7162645e37c0d40222bda50e6351de321b7679d42a06ed6ecbdaeea9f719d6",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-07.zip": "3ef8af0d4826d5f5f286fdefb8de3757a7b192648cdba7d5282a80e2a7de255a",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-08.zip": "f4b693aec9c09fc4ee0cf754e200d3a78feb58c5045d7d3ae86076dbccd52697",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-09.zip": "e8e5c80c24fa91c89c5797b206e707edffbbd42c90acfe47d3f7e9471f2cb878",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-10.zip": "6f42a4387739eec781872f48bdc23c1bf352e0ba93ea33cb6bb997444d18332b",
+  "spot/monthly/klines/SOLUSDT/4h/SOLUSDT-4h-2026-11.zip": "6856df08955ccfd324ff398f64bda756396aef96fdb272b37c5ae28a5deda17c"
+ },
+ "results": {
+  "2022-25": {
+   "totals": {
+    "net": 131.4392,
+    "dd4h": 20.2864
+   },
+   "all_bars": {
+    "n": 8766,
+    "tail_n": 439,
+    "tail_three": 314,
+    "tail_three_fraction": 0.715261958997722,
+    "full_three_fraction": 0.23693817020305727,
+    "by_active": [
+     {
+      "n": 4469,
+      "joint_down": 8,
+      "loss_fraction": 0.005817856343701052,
+      "worst_pct": -0.0697898445227274,
+      "tail_mean_pct": -0.0035944227860903316
+     },
+     {
+      "n": 867,
+      "joint_down": 15,
+      "loss_fraction": 0.497116493656286,
+      "worst_pct": -1.914978996997374,
+      "tail_mean_pct": -0.8649420517156029
+     },
+     {
+      "n": 1353,
+      "joint_down": 518,
+      "loss_fraction": 0.4811529933481153,
+      "worst_pct": -3.0531182693801395,
+      "tail_mean_pct": -1.5456940920667195
+     },
+     {
+      "n": 2077,
+      "joint_down": 1022,
+      "loss_fraction": 0.4838709677419355,
+      "worst_pct": -8.314285318447379,
+      "tail_mean_pct": -2.3567497546305
+     }
+    ]
+   },
+   "annual": {
+    "2022": {
+     "n": 2190,
+     "tail_n": 110,
+     "tail_three": 55,
+     "tail_three_fraction": 0.5,
+     "full_three_fraction": 0.09406392694063927,
+     "by_active": [
+      {
+       "n": 1612,
+       "joint_down": 2,
+       "loss_fraction": 0.0037220843672456576,
+       "worst_pct": -0.0697898445227274,
+       "tail_mean_pct": -0.002285963442506931
+      },
+      {
+       "n": 138,
+       "joint_down": 3,
+       "loss_fraction": 0.5217391304347826,
+       "worst_pct": -0.8273745586591552,
+       "tail_mean_pct": -0.5624382270527369
+      },
+      {
+       "n": 234,
+       "joint_down": 90,
+       "loss_fraction": 0.4829059829059829,
+       "worst_pct": -2.93196166247921,
+       "tail_mean_pct": -1.5067242712709714
+      },
+      {
+       "n": 206,
+       "joint_down": 104,
+       "loss_fraction": 0.5048543689320388,
+       "worst_pct": -2.641573586737467,
+       "tail_mean_pct": -1.7952881012930233
+      }
+     ]
+    },
+    "2023": {
+     "n": 2190,
+     "tail_n": 110,
+     "tail_three": 92,
+     "tail_three_fraction": 0.8363636363636363,
+     "full_three_fraction": 0.37990867579908677,
+     "by_active": [
+      {
+       "n": 757,
+       "joint_down": 1,
+       "loss_fraction": 0.0066050198150594455,
+       "worst_pct": -0.037088610050317605,
+       "tail_mean_pct": -0.00375719491898051
+      },
+      {
+       "n": 238,
+       "joint_down": 4,
+       "loss_fraction": 0.47058823529411764,
+       "worst_pct": -0.8453730986378583,
+       "tail_mean_pct": -0.5002809049156388
+      },
+      {
+       "n": 363,
+       "joint_down": 144,
+       "loss_fraction": 0.46005509641873277,
+       "worst_pct": -3.0531182693801395,
+       "tail_mean_pct": -1.9530539986303208
+      },
+      {
+       "n": 832,
+       "joint_down": 407,
+       "loss_fraction": 0.49038461538461536,
+       "worst_pct": -4.523468396777963,
+       "tail_mean_pct": -2.4536072164514637
+      }
+     ]
+    },
+    "2024": {
+     "n": 2196,
+     "tail_n": 110,
+     "tail_three": 86,
+     "tail_three_fraction": 0.7818181818181819,
+     "full_three_fraction": 0.3324225865209472,
+     "by_active": [
+      {
+       "n": 899,
+       "joint_down": 3,
+       "loss_fraction": 0.008898776418242492,
+       "worst_pct": -0.052947408602577184,
+       "tail_mean_pct": -0.0062647738231021615
+      },
+      {
+       "n": 221,
+       "joint_down": 4,
+       "loss_fraction": 0.5067873303167421,
+       "worst_pct": -1.914978996997374,
+       "tail_mean_pct": -1.368748311240652
+      },
+      {
+       "n": 346,
+       "joint_down": 127,
+       "loss_fraction": 0.476878612716763,
+       "worst_pct": -1.996085480471621,
+       "tail_mean_pct": -1.336852160356148
+      },
+      {
+       "n": 730,
+       "joint_down": 355,
+       "loss_fraction": 0.4671232876712329,
+       "worst_pct": -8.314285318447379,
+       "tail_mean_pct": -2.558280327240315
+      }
+     ]
+    },
+    "2025": {
+     "n": 2190,
+     "tail_n": 110,
+     "tail_three": 52,
+     "tail_three_fraction": 0.4727272727272727,
+     "full_three_fraction": 0.1410958904109589,
+     "by_active": [
+      {
+       "n": 1201,
+       "joint_down": 2,
+       "loss_fraction": 0.005828476269775187,
+       "worst_pct": -0.06328550405600986,
+       "tail_mean_pct": -0.0032016301029560035
+      },
+      {
+       "n": 270,
+       "joint_down": 4,
+       "loss_fraction": 0.5,
+       "worst_pct": -1.13429240358367,
+       "tail_mean_pct": -0.6001398431216379
+      },
+      {
+       "n": 410,
+       "joint_down": 157,
+       "loss_fraction": 0.5024390243902439,
+       "worst_pct": -2.5805495850130034,
+       "tail_mean_pct": -1.3146027024682756
+      },
+      {
+       "n": 309,
+       "joint_down": 156,
+       "loss_fraction": 0.4919093851132686,
+       "worst_pct": -2.3244485743939003,
+       "tail_mean_pct": -1.577464170602682
+      }
+     ]
+    }
+   }
+  },
+  "2026JanNov": {
+   "totals": {
+    "net": 4.0629,
+    "dd4h": 14.3327
+   },
+   "all_bars": {
+    "n": 2004,
+    "tail_n": 101,
+    "tail_three": 75,
+    "tail_three_fraction": 0.7425742574257426,
+    "full_three_fraction": 0.2629740518962076,
+    "by_active": [
+     {
+      "n": 1048,
+      "joint_down": 1,
+      "loss_fraction": 0.004770992366412214,
+      "worst_pct": -0.038988931580230535,
+      "tail_mean_pct": -0.0029072737618475743
+     },
+     {
+      "n": 190,
+      "joint_down": 5,
+      "loss_fraction": 0.5157894736842106,
+      "worst_pct": -0.6681651266722266,
+      "tail_mean_pct": -0.41360277499596476
+     },
+     {
+      "n": 239,
+      "joint_down": 111,
+      "loss_fraction": 0.5439330543933054,
+      "worst_pct": -1.8712950159098574,
+      "tail_mean_pct": -1.1241762376253064
+     },
+     {
+      "n": 527,
+      "joint_down": 256,
+      "loss_fraction": 0.4686907020872865,
+      "worst_pct": -2.796065089394695,
+      "tail_mean_pct": -1.5380461550283206
+     }
+    ]
+   },
+   "annual": {
+    "2026": {
+     "n": 2004,
+     "tail_n": 101,
+     "tail_three": 75,
+     "tail_three_fraction": 0.7425742574257426,
+     "full_three_fraction": 0.2629740518962076,
+     "by_active": [
+      {
+       "n": 1048,
+       "joint_down": 1,
+       "loss_fraction": 0.004770992366412214,
+       "worst_pct": -0.038988931580230535,
+       "tail_mean_pct": -0.0029072737618475743
+      },
+      {
+       "n": 190,
+       "joint_down": 5,
+       "loss_fraction": 0.5157894736842106,
+       "worst_pct": -0.6681651266722266,
+       "tail_mean_pct": -0.41360277499596476
+      },
+      {
+       "n": 239,
+       "joint_down": 111,
+       "loss_fraction": 0.5439330543933054,
+       "worst_pct": -1.8712950159098574,
+       "tail_mean_pct": -1.1241762376253064
+      },
+      {
+       "n": 527,
+       "joint_down": 256,
+       "loss_fraction": 0.4686907020872865,
+       "worst_pct": -2.796065089394695,
+       "tail_mean_pct": -1.5380461550283206
+      }
+     ]
+    }
+   }
+  }
+ }
+}
