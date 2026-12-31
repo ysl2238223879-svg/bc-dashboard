@@ -502,8 +502,22 @@
         "delay07n2.py"
       ],
       "output": "decisions/prints07n4.json",
-      "status": "ready"
+      "status": "done",
+      "started": "2026-12-31T09:04:23+00:00",
+      "finished": "2026-12-31T09:05:19+00:00",
+      "attempts": 1,
+      "source_sha": {
+        "protocol07n4.md": "302429cf09ba50386e7c42a9617bfdd17a38df00a0415b145e4d2cab5eeda361",
+        "prints07n4.py": "afe5714ac4b19e60790dad1eadb5f26ca6cc810c94f88a499ccc1ea8f12f8b83",
+        "protocol07n3.md": "01d43fb7ca4b7d43b9f649324472b82a21d4068940f1304052057d9c2d83d291",
+        "decisions/recheck07.json": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "seconds07n3.py": "e6867d4e822be5bf34df8d3a954deb5cc14074b6c8f0248975cf1ad765b65923",
+        "decisions/delay07n2.json": "d6d1e4315e7cd1387eb99e0665b3b9cc5e8d91db37085ce638013c3534e8e25a",
+        "delay07n2.py": "08f7be1f80f3b7cd0e343edbb71c95c3ba292a310d53a687bc2f422071cefeee"
+      },
+      "result_sha": "05fffc716825aa4f948f5bc2f87f2efe69fdb27c9d96ba32537cf82cf3d55c1d"
     }
   ],
-  "last_tick": "2026-12-31T09:01:50+00:00"
+  "last_tick": "2026-12-31T09:05:19+00:00"
 }
