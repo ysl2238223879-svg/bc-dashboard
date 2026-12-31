@@ -2,5 +2,50 @@
  "start_utc": "2026-12-30T00:00:00Z",
  "source_sha": "edb281961e95972d799b6ad0def8ad16d7dc575ed3cc22f465fb1644d5ef7c20",
  "scope": "OKX paper only, 3 equal sleeves, decision on closed candle, next four-hour boundary, 10.5bp each side, missed signals not reconstructed",
- "observations": []
+ "observations": [
+  {
+   "cut": 1798704000,
+   "missed": 8,
+   "assets": {
+    "BTC": {
+     "cash": 1.0,
+     "qty": 0.0,
+     "close": 51254.8,
+     "equity": 1.0,
+     "order": [
+      "hold",
+      0.0
+     ],
+     "fill": null,
+     "source_sha": "61823e0422a258fdfb2846feeac438d2855e4523e8d08751b8c09a6c89967d06"
+    },
+    "ETH": {
+     "cash": 1.0,
+     "qty": 0.0,
+     "close": 1645.51,
+     "equity": 1.0,
+     "order": [
+      "hold",
+      0.0
+     ],
+     "fill": null,
+     "source_sha": "82cd05ea1b6d70af2f06b48bbe849696de1e3676e7e2dc5d52a4b1ad18a49be0"
+    },
+    "SOL": {
+     "cash": 1.0,
+     "qty": 0.0,
+     "close": 61.03,
+     "equity": 1.0,
+     "order": [
+      "hold",
+      0.0
+     ],
+     "fill": null,
+     "source_sha": "a6c30fe1f00266fc75d7bffa65fa876685991e2b3c9f8509441b9096016b6d6e"
+    }
+   },
+   "equity": 1.0,
+   "observed_at": "2026-12-31T08:51:00.623422+00:00"
+  }
+ ]
 }
