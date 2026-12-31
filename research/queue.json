@@ -349,15 +349,23 @@
     {
       "id": "07N",
       "title": "逐笔漏单敏感性",
-      "status": "ready",
+      "status": "done",
       "script": "missed07n.py",
       "dependencies": [
         "protocol07n.md",
         "missed07n.py",
         "decisions/recheck07.json"
       ],
-      "output": "decisions/missed07n.json"
+      "output": "decisions/missed07n.json",
+      "started": "2026-12-30T21:45:44+00:00",
+      "result_sha": "d766efe29357eba2615efbcf06d87c077cc3c597c1fb35d302af6868427a50c8",
+      "source_sha": {
+        "protocol07n.md": "72bd0018e3c1c1e937d6192443cd4e5d57c1027f1ca2c5904d988b10d4aa8a24",
+        "missed07n.py": "5ed41da6e5b04776d05ccb3f78fd97b3806bb5a07fb7e84b93da168fc804c580",
+        "decisions/recheck07.json": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699"
+      },
+      "finished": "2026-12-30T21:45:44+00:00"
     }
   ],
-  "last_tick": "2026-12-29T05:33:25+00:00"
+  "last_tick": "2026-12-30T21:45:44+00:00"
 }
