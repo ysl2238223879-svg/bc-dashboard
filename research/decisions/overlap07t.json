@@ -1,0 +1,227 @@
+{
+  "2022-25": {
+    "net_pct": 131.43922878335005,
+    "peak_committed_pct": 186.15161689432838,
+    "bars_by_active": [
+      4469,
+      867,
+      1353,
+      2077
+    ],
+    "by_others_at_entry": [
+      {
+        "n": 25,
+        "loss_count": 14,
+        "loss_fraction": 0.56,
+        "mean_pct": 1.9128221779970613,
+        "worst_pct": -11.32323053708123
+      },
+      {
+        "n": 22,
+        "loss_count": 15,
+        "loss_fraction": 0.6818181818181818,
+        "mean_pct": 8.91057375024366,
+        "worst_pct": -13.757911016548242
+      },
+      {
+        "n": 25,
+        "loss_count": 13,
+        "loss_fraction": 0.52,
+        "mean_pct": 5.503390209334946,
+        "worst_pct": -8.544909431597903
+      }
+    ],
+    "annual": {
+      "2022": {
+        "bars_by_active": [
+          1612,
+          138,
+          234,
+          206
+        ],
+        "by_others_at_entry": [
+          {
+            "n": 6,
+            "loss_count": 4,
+            "loss_fraction": 0.6666666666666666,
+            "mean_pct": -2.1281001867777465,
+            "worst_pct": -11.32323053708123
+          },
+          {
+            "n": 4,
+            "loss_count": 3,
+            "loss_fraction": 0.75,
+            "mean_pct": -2.7991824615365175,
+            "worst_pct": -8.325388951713142
+          },
+          {
+            "n": 5,
+            "loss_count": 4,
+            "loss_fraction": 0.8,
+            "mean_pct": -4.125658466368039,
+            "worst_pct": -8.544909431597903
+          }
+        ]
+      },
+      "2023": {
+        "bars_by_active": [
+          757,
+          238,
+          363,
+          832
+        ],
+        "by_others_at_entry": [
+          {
+            "n": 5,
+            "loss_count": 3,
+            "loss_fraction": 0.6,
+            "mean_pct": 1.2920672747360418,
+            "worst_pct": -8.022885338041908
+          },
+          {
+            "n": 6,
+            "loss_count": 3,
+            "loss_fraction": 0.5,
+            "mean_pct": 33.706547250143956,
+            "worst_pct": -10.279636936761138
+          },
+          {
+            "n": 10,
+            "loss_count": 5,
+            "loss_fraction": 0.5,
+            "mean_pct": 9.597798740363606,
+            "worst_pct": -7.154157088120094
+          }
+        ]
+      },
+      "2024": {
+        "bars_by_active": [
+          899,
+          221,
+          346,
+          730
+        ],
+        "by_others_at_entry": [
+          {
+            "n": 7,
+            "loss_count": 3,
+            "loss_fraction": 0.42857142857142855,
+            "mean_pct": 9.694191182926946,
+            "worst_pct": -7.154246442153466
+          },
+          {
+            "n": 6,
+            "loss_count": 5,
+            "loss_fraction": 0.8333333333333334,
+            "mean_pct": 1.020328645957467,
+            "worst_pct": -10.083705480456494
+          },
+          {
+            "n": 6,
+            "loss_count": 2,
+            "loss_fraction": 0.3333333333333333,
+            "mean_pct": 7.595702040165063,
+            "worst_pct": -6.601303072068976
+          }
+        ]
+      },
+      "2025": {
+        "bars_by_active": [
+          1201,
+          270,
+          410,
+          309
+        ],
+        "by_others_at_entry": [
+          {
+            "n": 7,
+            "loss_count": 4,
+            "loss_fraction": 0.5714285714285714,
+            "mean_pct": -1.9615027262251172,
+            "worst_pct": -8.415532450493867
+          },
+          {
+            "n": 6,
+            "loss_count": 4,
+            "loss_fraction": 0.6666666666666666,
+            "mean_pct": -0.18865050418365908,
+            "worst_pct": -13.757911016548242
+          },
+          {
+            "n": 4,
+            "loss_count": 2,
+            "loss_fraction": 0.5,
+            "mean_pct": 4.165211980146855,
+            "worst_pct": -3.7284237076254945
+          }
+        ]
+      }
+    }
+  },
+  "2026JanNov": {
+    "net_pct": 4.062863591573507,
+    "peak_committed_pct": 86.62273907139709,
+    "bars_by_active": [
+      1048,
+      190,
+      239,
+      527
+    ],
+    "by_others_at_entry": [
+      {
+        "n": 4,
+        "loss_count": 4,
+        "loss_fraction": 1.0,
+        "mean_pct": -1.9565896650140218,
+        "worst_pct": -2.9570434094898568
+      },
+      {
+        "n": 3,
+        "loss_count": 1,
+        "loss_fraction": 0.3333333333333333,
+        "mean_pct": 0.6716407537490476,
+        "worst_pct": -6.2018704441460955
+      },
+      {
+        "n": 11,
+        "loss_count": 8,
+        "loss_fraction": 0.7272727272727273,
+        "mean_pct": 1.9774880128851746,
+        "worst_pct": -6.08676720360517
+      }
+    ],
+    "annual": {
+      "2026": {
+        "bars_by_active": [
+          1048,
+          190,
+          239,
+          527
+        ],
+        "by_others_at_entry": [
+          {
+            "n": 4,
+            "loss_count": 4,
+            "loss_fraction": 1.0,
+            "mean_pct": -1.9565896650140218,
+            "worst_pct": -2.9570434094898568
+          },
+          {
+            "n": 3,
+            "loss_count": 1,
+            "loss_fraction": 0.3333333333333333,
+            "mean_pct": 0.6716407537490476,
+            "worst_pct": -6.2018704441460955
+          },
+          {
+            "n": 11,
+            "loss_count": 8,
+            "loss_fraction": 0.7272727272727273,
+            "mean_pct": 1.9774880128851746,
+            "worst_pct": -6.08676720360517
+          }
+        ]
+      }
+    }
+  }
+}

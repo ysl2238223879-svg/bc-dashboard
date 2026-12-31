@@ -377,7 +377,16 @@
         "overlap07t.py"
       ],
       "output": "decisions/overlap07t.json",
-      "status": "ready"
+      "status": "done",
+      "started": "2026-12-31T08:56:39+00:00",
+      "finished": "2026-12-31T08:56:39+00:00",
+      "attempts": 1,
+      "source_sha": {
+        "protocol07t.md": "52a6f22cdf0b7a953d2230781c91eb9119d4fba9d3aed5be67515e8c0f32fbf7",
+        "decisions/recheck07.json": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699",
+        "overlap07t.py": "d69418f8c5633f232c048ebce921f281bded9d2ea981a046be436d2e32fdad83"
+      },
+      "result_sha": "9906ccd7036398873f84cf0a92c049503639b00c95a4bc10c25f84c6a4f60ccd"
     },
     {
       "id": "07N2",
@@ -392,7 +401,18 @@
         "delay07n2.py"
       ],
       "output": "decisions/delay07n2.json",
-      "status": "ready"
+      "status": "done",
+      "started": "2026-12-31T08:56:39+00:00",
+      "finished": "2026-12-31T08:56:54+00:00",
+      "attempts": 1,
+      "source_sha": {
+        "protocol07n.md": "72bd0018e3c1c1e937d6192443cd4e5d57c1027f1ca2c5904d988b10d4aa8a24",
+        "protocol07n2.md": "92eb58c4a69027e5d0799daf8da3925288afb9b01a80501a5a1e91d829bd65a6",
+        "decisions/recheck07.json": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "delay07n2.py": "08f7be1f80f3b7cd0e343edbb71c95c3ba292a310d53a687bc2f422071cefeee"
+      },
+      "result_sha": "d6d1e4315e7cd1387eb99e0665b3b9cc5e8d91db37085ce638013c3534e8e25a"
     },
     {
       "id": "18A",
@@ -406,8 +426,18 @@
         "reversal18a.py"
       ],
       "output": "decisions/reversal18a.json",
-      "status": "ready"
+      "status": "done",
+      "started": "2026-12-31T08:56:39+00:00",
+      "finished": "2026-12-31T08:56:49+00:00",
+      "attempts": 1,
+      "source_sha": {
+        "protocol18a.md": "defac30c627674cbdfc65660e0b094de2f3a955e2b9abfbe2ebe1fc93f6fec42",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf",
+        "reversal18a.py": "9c309c288bb992eab2bc5ad49f775ccec8e95db9d1fbd01db9528d611151dfe0"
+      },
+      "result_sha": "ca6de9c472adb460989dfaad6818257cf7ff4c7148fc5f9602eb9a6089166e1d"
     }
   ],
-  "last_tick": "2026-12-30T21:45:44+00:00"
+  "last_tick": "2026-12-31T08:56:54+00:00"
 }
