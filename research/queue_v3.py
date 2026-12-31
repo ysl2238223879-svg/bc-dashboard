@@ -26,10 +26,24 @@ def lock():
             fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
         yield
 
-def validate(j):
-    p=HOME/j['output']
+def validate(j, output_root=None):
+    p=(output_root or HOME)/j['output']
     d=json.loads(p.read_text())
-    if j['id']=='07L':
+    if j['id']=='07T':
+        from overlap07t import build
+        if d!=build(json.loads((HOME/'decisions/recheck07.json').read_text())):
+            raise ValueError('risk reconciliation failed')
+    elif j['id']=='07N2':
+        from delay07n2 import evaluate
+        if d['results']!=evaluate(json.loads((HOME/'decisions/recheck07.json').read_text()),d['inputs']):
+            raise ValueError('minute execution reconciliation failed')
+    elif j['id']=='18A':
+        from reversal18a import check
+        check(d)
+    elif j['id']=='07N':
+        from missed07n import check
+        check(d,json.loads((HOME/'decisions/recheck07.json').read_text()))
+    elif j['id']=='07L':
         from check07l import check
         check(d)
     elif j['id'] in ('17B','17C','17E','17F','17FX','17G','17H'):

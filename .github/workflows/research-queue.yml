@@ -5,19 +5,23 @@ on:
     paths:
       - 'research/queue.json'
       - 'research/queue_v3.py'
-      - 'research/test_execution.py'
+      - 'research/ci_queue.py'
+      - 'research/test_*.py'
       - '.github/workflows/research-queue.yml'
 permissions:
   contents: read
 concurrency:
   group: bc-research-queue
   cancel-in-progress: false
+env:
+  OPENBLAS_NUM_THREADS: '1'
 jobs:
   verify:
+    if: github.ref == 'refs/heads/research/v2-spot-exit-01'
     runs-on: ubuntu-latest
     timeout-minutes: 32
-    env:
-      OPENBLAS_NUM_THREADS: '1'
+    outputs:
+      fresh: ${{ steps.batch.outputs.fresh }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,21 +30,47 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install numpy==2.3.5 pandas==2.2.3
-      - name: Verify receipts and test runner
+      - name: Regression tests and archived signal audit
         run: |
           python research/test_v3.py
           python research/test_execution.py
+          python research/test_batch.py
+          python research/test_studies.py
           python research/signal17_audit.py
-          python research/queue_v3.py check
-      - name: Run one queued study if ready
-        run: |
-          python research/ci_queue.py
-      - name: Archive verified receipt or failure evidence
+      - id: batch
+        name: Verify history and execute independent ready studies
+        run: python research/ci_queue.py collect
+      - name: Preserve verified results and blocked-job evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: research-queue
-          path: |
-            research/queue.json
-            receipt/
+          path: receipt/
+          if-no-files-found: warn
           retention-days: 14
+  archive:
+    needs: verify
+    if: needs.verify.outputs.fresh == 'yes' && github.ref == 'refs/heads/research/v2-spot-exit-01'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-queue
+          path: receipt
+      - name: Rebuild allowed changes against a clean checkout
+        run: |
+          python research/ci_queue.py stage --git
+      - name: Publish without force to the research branch
+        run: bash research/publish.sh queue
+        env:
+          GH_TOKEN: ${{ github.token }}

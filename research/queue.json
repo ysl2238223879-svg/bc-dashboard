@@ -365,6 +365,48 @@
         "decisions/recheck07.json": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699"
       },
       "finished": "2026-12-30T21:45:44+00:00"
+    },
+    {
+      "id": "07T",
+      "lane": "risk",
+      "title": "重叠持仓与同期开仓的亏损分布",
+      "script": "overlap07t.py",
+      "dependencies": [
+        "protocol07t.md",
+        "decisions/recheck07.json",
+        "overlap07t.py"
+      ],
+      "output": "decisions/overlap07t.json",
+      "status": "ready"
+    },
+    {
+      "id": "07N2",
+      "lane": "execution",
+      "title": "逐笔核对分钟连续性与延迟成交",
+      "script": "delay07n2.py",
+      "dependencies": [
+        "protocol07n.md",
+        "protocol07n2.md",
+        "decisions/recheck07.json",
+        "archive_cache.py",
+        "delay07n2.py"
+      ],
+      "output": "decisions/delay07n2.json",
+      "status": "ready"
+    },
+    {
+      "id": "18A",
+      "lane": "signal",
+      "title": "每周横截面反转与等权篮子对照",
+      "script": "reversal18a.py",
+      "dependencies": [
+        "protocol18a.md",
+        "archive_cache.py",
+        "lab.py",
+        "reversal18a.py"
+      ],
+      "output": "decisions/reversal18a.json",
+      "status": "ready"
     }
   ],
   "last_tick": "2026-12-30T21:45:44+00:00"
