@@ -577,6 +577,13 @@
         "decisions/study_07v.json": "8b538c10eb8490a42d9711a53bcfa40182b0ee0b6de5b132b579c6ca812583d6"
       },
       "result_sha": "52774dd0c6c7bacec24a4af920c13310069de07907995acb36670d24dc8ca133"
+    },
+    {
+      "id": "18B",
+      "title": "18B — Persistent funding carry, not directional funding reversal",
+      "status": "design",
+      "protocol": "protocol18b.md",
+      "protocol_sha": "282f67f9176ab100877124c12dc52f5f4deabd9d2d4233707ad2f1b112364c51"
     }
   ],
   "last_tick": "2027-01-01T05:40:49+00:00"
