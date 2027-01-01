@@ -556,10 +556,28 @@
     {
       "id": "07W",
       "title": "07W — Direct fees versus exposure effects in the 07V rejection",
-      "status": "design",
+      "status": "done",
       "protocol": "protocol07w.md",
-      "protocol_sha": "aa59edc4293337abf184247ef2283f78af600bb9d9532bd4cfe76e35f62377db"
+      "protocol_sha": "aa59edc4293337abf184247ef2283f78af600bb9d9532bd4cfe76e35f62377db",
+      "lane": "risk",
+      "script": "study_07w.py",
+      "adapter": "study",
+      "output": "decisions/study_07w.json",
+      "dependencies": [
+        "protocol07w.md",
+        "study_07w.py",
+        "decisions/study_07v.json"
+      ],
+      "started": "2027-01-01T05:40:49+00:00",
+      "finished": "2027-01-01T05:40:49+00:00",
+      "attempts": 1,
+      "source_sha": {
+        "protocol07w.md": "aa59edc4293337abf184247ef2283f78af600bb9d9532bd4cfe76e35f62377db",
+        "study_07w.py": "ba0c5409ea8974f13eff62eb9d5664833330f21ce0ed7b4c8cb35b6c7da24c2e",
+        "decisions/study_07v.json": "8b538c10eb8490a42d9711a53bcfa40182b0ee0b6de5b132b579c6ca812583d6"
+      },
+      "result_sha": "52774dd0c6c7bacec24a4af920c13310069de07907995acb36670d24dc8ca133"
     }
   ],
-  "last_tick": "2027-01-01T05:18:09+00:00"
+  "last_tick": "2027-01-01T05:40:49+00:00"
 }
