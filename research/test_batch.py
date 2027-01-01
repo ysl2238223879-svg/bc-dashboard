@@ -100,7 +100,60 @@ class Batch(unittest.TestCase):
             ci.collect(self.out, 'test')
 
 
+    def test_register_then_single_module_then_idempotent(self):
+        import shutil
+        q.persist(dict(jobs=[],idle=0))
+        for f in ('launch_study.py','registry.py'):
+            shutil.copyfile(Path(__file__).parent/f,q.HOME/f)
+        (q.HOME/'protocol88z.md').write_text('# exercise')
+        receipt=ci.collect(self.out,'spec')
+        self.assertEqual(receipt['registered'],['88Z'])
+        self.assertEqual(receipt['executed'],[])
+        self.assertEqual(ci.stage(self.out,'spec'),['queue.json'])
+        self.assertEqual(q.status(ci.load(q.STATE))['next'],['88Z','implement'])
+        (q.HOME/'study_88z.py').write_text("""SPEC={'lane':'risk','dependencies':[]}
+def self_test(): return True
+def run(): return {'result':42}
+def validate(d): return d=={'result':42}
+""")
+        target=self.out.parent/'jobs'
+        batch=ci.collect(target,'second')
+        self.assertEqual(batch['executed'],['88Z'])
+        self.assertEqual(ci.stage(target,'second'),['queue.json','decisions/study_88z.json'])
+        self.assertFalse(ci.collect(self.out.parent/'again','again')['executed'])
+        self.assertEqual(ci.stage(self.out.parent/'again','again'),[])
+
+    def test_reject_unregistered_or_modified_protocol(self):
+        import registry
+        state=dict(jobs=[])
+        file=q.HOME/'protocol00t.md'
+        file.write_text('plan')
+        script=q.HOME/'study_00t.py'
+        script.write_text("pass")
+        with self.assertRaises(ValueError):
+            registry.discover(q.HOME,state)
+        script.unlink()
+        state=dict(jobs=[])
+        registry.discover(q.HOME,state)
+        file.write_text('changed')
+        script.write_text('pass')
+        with self.assertRaises(ValueError):
+            registry.discover(q.HOME,state)
+
+
 class Paper(unittest.TestCase):
+    def test_late_handoff_only_current_slot(self):
+        t=paper.START+paper.BAR*11
+        state=dict(source_sha=paper.FROZEN,observations=[dict(cut=t-paper.BAR)])
+        self.assertIsNone(paper.due(state,t-paper.BAR,t+1199))
+        self.assertEqual(paper.due(state,t,t+600),t)
+        self.assertEqual(paper.due(state,t-paper.BAR,t+1200),t)
+        self.assertEqual(paper.due(state,t-2*paper.BAR,t+1500),t)
+        with self.assertRaises(ValueError):
+            paper.due(state,t+paper.BAR,t+2000)
+        state['observations'].append(dict(cut=t))
+        self.assertIsNone(paper.due(state,t-paper.BAR,t+2200))
+
     def test_expiry_duplicate_and_fingerprint(self):
         cut = paper.START + 8 * paper.BAR
         state = dict(source_sha=paper.FROZEN,observations=[])

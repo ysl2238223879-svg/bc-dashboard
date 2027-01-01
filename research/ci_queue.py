@@ -13,6 +13,7 @@ import tempfile
 import time
 
 import queue_v3 as q
+import registry
 
 
 # Register only alongside an offline result validator in queue_v3.validate.
@@ -65,7 +66,12 @@ def execute(job, dst):
         # Separate caches survive a retry within this run, not a new checkout.
         cache = Path(os.environ.get('BC_RESEARCH_CACHE','cache')).resolve()/job['script']
         env['BC_RESEARCH_CACHE'] = str(cache)
-        cp = subprocess.run([sys.executable,str(work/job['script'])],cwd=temp,
+        command=[sys.executable,str(work/job['script'])]
+        if registry.plugin(job):
+            for name in ('registry.py','launch_study.py'):
+                shutil.copyfile(q.HOME/name,work/name)
+            command=[sys.executable,str(work/'launch_study.py'),job['script']]
+        cp = subprocess.run(command,cwd=temp,
                             env=env,timeout=600,capture_output=True,text=True)
         if cp.returncode:
             reason = (cp.stderr.strip() or 'failed without stderr').splitlines()[-1][:300]
@@ -83,7 +89,7 @@ def attempt(job, target, runner, delay):
     for n in (1,2):
         meta['attempts'] = n
         try:
-            if job['id'] not in VALIDATED:
+            if job['id'] not in VALIDATED and not registry.plugin(job):
                 raise ValueError('register offline validator before scheduling')
             dst.unlink(missing_ok=True)
             source = q.fingerprint(job)
@@ -112,8 +118,8 @@ def apply(state, jobs, records, at):
         state['last_tick'] = at
 
 
-def report(commit, jobs, base):
-    return dict(commit=commit, base=base,
+def report(commit, jobs, base, added):
+    return dict(commit=commit, base=base, registered=added,
                 executed=[j['id'] for j in jobs if j['status']=='done'],
                 blocked=[j['id'] for j in jobs if j['status']=='blocked'])
 
@@ -121,12 +127,13 @@ def report(commit, jobs, base):
 def collect(target, commit, runner=execute, delay=3):
     base = q.digest(q.STATE)
     state = load(q.STATE)
+    added = registry.discover(q.HOME,state)
     jobs = candidates(state)
     (target/'decisions').mkdir(parents=True, exist_ok=False)
     with ThreadPoolExecutor(max_workers=3) as pool:
         records = list(pool.map(lambda j: attempt(j,target,runner,delay), jobs))
     apply(state,jobs,records,q.stamp())
-    summary = report(commit,jobs,base)
+    summary = report(commit,jobs,base,added)
     save(target/'queue.json',state)
     save(target/'status.json',summary)
     return summary
@@ -139,6 +146,7 @@ def stage(target, commit):
     base = q.digest(q.STATE)
     if summary.get('commit') != commit or summary.get('base') != base:
         raise ValueError('unrelated receipt')
+    added = registry.discover(q.HOME,state)
     jobs = candidates(state)
     receipt = load(target/'queue.json')
     index = {j['id']:j for j in receipt['jobs']}
@@ -163,9 +171,9 @@ def stage(target, commit):
             raise ValueError('invalid transition')
         records.append(meta)
     apply(state,jobs,records,receipt.get('last_tick'))
-    if state != receipt or summary != report(commit,jobs,base):
+    if state != receipt or summary != report(commit,jobs,base,added):
         raise ValueError('receipt does not match verified queue delta')
-    if not jobs:
+    if not jobs and not added:
         return []
     for rel in files:
         shutil.copyfile(target/rel,q.HOME/rel)
@@ -185,7 +193,7 @@ def main():
         if args.action=='collect':
             result=collect(args.root,args.commit)
             print(json.dumps(result))
-            if (result['executed'] or result['blocked']) and os.getenv('GITHUB_OUTPUT'):
+            if (result['executed'] or result['blocked'] or result['registered']) and os.getenv('GITHUB_OUTPUT'):
                 with open(os.environ['GITHUB_OUTPUT'],'a') as out:
                     print('fresh=yes',file=out)
         else:

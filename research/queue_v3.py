@@ -29,7 +29,10 @@ def lock():
 def validate(j, output_root=None):
     p=(output_root or HOME)/j['output']
     d=json.loads(p.read_text())
-    if j['id']=='07N4':
+    if j.get('adapter')=='study':
+        import registry
+        registry.verify(HOME,j,d)
+    elif j['id']=='07N4':
         from prints07n4 import assess
         src=json.loads((HOME/'decisions/recheck07.json').read_text())
         mins=json.loads((HOME/'decisions/delay07n2.json').read_text())
@@ -81,13 +84,15 @@ def checked(j):
 def verify(s):
     for j in s['jobs']:
         if j['status']=='done':
-            if j['result_sha']!=validate(j) or j['source_sha']!=fingerprint(j):
+            if j['source_sha']!=fingerprint(j) or j['result_sha']!=validate(j):
                 raise ValueError('review changed evidence before promotion: '+j['id'])
 def tick(s,runner=None):
     verify(s)
     made=False
     for j in s['jobs']:
         if j['status'] not in ('ready','running'): continue
+        if j.get('adapter')=='study':
+            raise ValueError('new studies require ci_queue.py collect, then stage')
         j.update(status='running',started=stamp())
         persist(s)
         try:

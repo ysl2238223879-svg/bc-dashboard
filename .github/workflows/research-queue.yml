@@ -6,6 +6,10 @@ on:
       - 'research/queue.json'
       - 'research/queue_v3.py'
       - 'research/ci_queue.py'
+      - 'research/registry.py'
+      - 'research/launch_study.py'
+      - 'research/protocol*.md'
+      - 'research/study_*.py'
       - 'research/test_*.py'
       - '.github/workflows/research-queue.yml'
 permissions:

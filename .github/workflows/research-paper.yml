@@ -2,7 +2,12 @@ name: Research paper
 on:
   push:
     branches: [research/v2-spot-exit-01]
-    paths: ['research/paper_request.json', '.github/workflows/research-paper.yml']
+    paths:
+      - 'research/paper_request.json'
+      - 'research/protocol*.md'
+      - 'research/study_*.py'
+      - 'research/queue.json'
+      - '.github/workflows/research-paper.yml'
 permissions:
   contents: read
 concurrency:
@@ -24,7 +29,7 @@ jobs:
           python-version: '3.12'
       - id: capture
         run: |
-          python research/paper_tick.py collect receipt/shadow07.json
+          python research/paper_tick.py collect receipt/shadow07.json --watch
           if test -s receipt/shadow07.json; then echo 'fresh=yes' >> "$GITHUB_OUTPUT"; fi
       - uses: actions/upload-artifact@v4
         if: steps.capture.outputs.fresh == 'yes'
@@ -49,7 +54,7 @@ jobs:
           name: research-paper
           path: receipt
       - run: |
-          python3 research/paper_tick.py stage receipt/shadow07.json
+          python3 research/paper_tick.py stage receipt/shadow07.json --watch
           git add -- research/shadow07.json
       - run: bash research/publish.sh paper
         env:

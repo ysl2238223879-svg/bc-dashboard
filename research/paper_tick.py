@@ -60,9 +60,30 @@ def validate(before, after, cut, now):
                           equity=row['equity'], mode='paper-only')))
 
 
-def main(mode, path):
+def due(state, requested, now):
+    """Any research push can rescue THIS slot after 20min, never an expired slot."""
+    current = int(now)//BAR*BAR
+    if type(requested) is not int or requested % BAR or not START <= requested <= current:
+        raise ValueError('invalid request clock')
+    if not check_request(state, current, now):
+        return None
+    if requested < current and now-current < 1200:
+        return None
+    return current
+
+
+def main(mode, path, watch=False):
     base = read(LEDGER)
     cut = read(REQUEST)['cut']
+    if watch and mode=='collect':
+        cut=due(base,cut,time.time())
+        if cut is None:
+            print('covered or within primary request window')
+            return
+    if watch and mode=='stage':
+        cut=read(path)['observations'][-1]['cut']
+        if cut!=due(base,read(REQUEST)['cut'],time.time()):
+            raise ValueError('stale or unrequested receipt')
     if not check_request(base, cut, time.time()):
         print('already observed, skipped')
         return
@@ -91,4 +112,4 @@ def main(mode, path):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1], Path(sys.argv[2]))
+    main(sys.argv[1], Path(sys.argv[2]), '--watch' in sys.argv[3:])
