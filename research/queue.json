@@ -517,6 +517,13 @@
         "delay07n2.py": "08f7be1f80f3b7cd0e343edbb71c95c3ba292a310d53a687bc2f422071cefeee"
       },
       "result_sha": "05fffc716825aa4f948f5bc2f87f2efe69fdb27c9d96ba32537cf82cf3d55c1d"
+    },
+    {
+      "id": "07V",
+      "title": "07V — overlap risk overlay (pre-registration)",
+      "status": "design",
+      "protocol": "protocol07v.md",
+      "protocol_sha": "126c7e3cc3e160bfa20aad7d815e5adfa06442fb41bee21865c688a26f10bd89"
     }
   ],
   "last_tick": "2026-12-31T09:05:19+00:00"
