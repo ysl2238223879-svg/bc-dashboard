@@ -24,7 +24,13 @@ def summary(queue, ledger, now):
     if len(seen)!=len(rows) or [r['cut'] for r in rows]!=sorted(seen):
         raise ValueError('duplicate or reversed ledger')
     gaps=[datetime.fromtimestamp(t,timezone.utc).isoformat() for t in sorted(cuts) if t not in seen]
+    completed=[datetime.fromisoformat(j['finished']) for j in jobs if j['status']=='done' and j.get('finished')]
+    last=max(completed) if completed else None
     report=dict(asof_utc=now.isoformat(),
+        minutes_since_last_result=int((now-last).total_seconds()/60) if last else None,
+        no_result_for_two_hours=last is None or now-last>=timedelta(hours=2),
+        paper_due_and_missing=boundary not in seen and now.timestamp()-boundary>=1200,
+        implementation_errors={j['id']:j['implementation_error'] for j in jobs if j.get('implementation_error')},
         archived_finished_24h=[j['id'] for j in jobs if j['status']=='done' and recent(j.get('finished'))],
         failed_attempt_groups_24h={j['id']:j.get('error') for j in jobs
                                    if j['status']=='blocked' and recent(j.get('finished'))},

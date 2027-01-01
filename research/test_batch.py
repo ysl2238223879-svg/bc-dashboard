@@ -130,15 +130,31 @@ def validate(d): return d=={'result':42}
         file.write_text('plan')
         script=q.HOME/'study_00t.py'
         script.write_text("pass")
-        with self.assertRaises(ValueError):
-            registry.discover(q.HOME,state)
+        self.assertEqual(registry.discover(q.HOME,state),(['00T'],['00T']))
+        self.assertEqual(state['jobs'][0]['status'],'design')
+        self.assertIn('fresh ID',state['jobs'][0]['implementation_error'])
+        self.assertEqual(registry.discover(q.HOME,state),([],[]))
         script.unlink()
         state=dict(jobs=[])
         registry.discover(q.HOME,state)
         file.write_text('changed')
         script.write_text('pass')
-        with self.assertRaises(ValueError):
-            registry.discover(q.HOME,state)
+        self.assertEqual(registry.discover(q.HOME,state),([],['00T']))
+        self.assertIn('protocol changed',state['jobs'][0]['implementation_error'])
+
+    def test_bad_module_does_not_block_siblings(self):
+        import registry
+        (q.HOME/'protocol91a.md').write_text('bad module fixture')
+        registry.discover(q.HOME,self.state)
+        q.persist(self.state)
+        (q.HOME/'study_91a.py').write_text('broken(')
+        report=ci.collect(self.out,'test',lambda j,p: p.write_text('{}'))
+        self.assertEqual(report['implementation_errors'],['91A'])
+        self.assertEqual(report['executed'],['a','b','c'])
+        ci.stage(self.out,'test')
+        row=ci.load(q.STATE)['jobs'][-1]
+        self.assertIn('SyntaxError',row['implementation_error'])
+        self.assertEqual(row['status'],'design')
 
 
 class Paper(unittest.TestCase):

@@ -31,6 +31,7 @@ def discover(home,state):
     """Pure queue delta on a clean checkout, repeated independently at promotion."""
     jobs={j['id']:j for j in state['jobs']}
     added=[]
+    errors=[]
     for protocol in sorted(home.glob('protocol*.md')):
         match=PATTERN.fullmatch(protocol.name)
         if not match:
@@ -52,18 +53,27 @@ def discover(home,state):
         script=home/f'study_{slug}.py'
         if not script.exists():
             continue
-        if job.get('protocol_sha')!=fingerprint or script.is_symlink():
-            raise ValueError('register the protocol unchanged before implementing '+key)
-        # A script may not register its own protocol in the same push.
-        if key in added:
-            raise ValueError('unregistered implementation: '+key)
-        cfg=spec(script)
-        deps=[protocol.name,script.name,*cfg['dependencies']]
-        if len(set(deps))!=len(deps):
-            raise ValueError('duplicate dependency')
+        try:
+            if job.get('protocol_sha')!=fingerprint or script.is_symlink():
+                raise ValueError('protocol changed, or symlink script')
+            if key in added or job.get('unregistered'):
+                job['unregistered']=True
+                raise ValueError('submit protocol first, use a fresh ID')
+            cfg=spec(script)
+            deps=[protocol.name,script.name,*cfg['dependencies']]
+            if len(set(deps))!=len(deps):
+                raise ValueError('duplicate dependency')
+        except (ValueError,TypeError,SyntaxError,KeyError,UnicodeError) as exc:
+            # Preserve the failed handoff without preventing other independent jobs.
+            reason=(type(exc).__name__+': '+str(exc))[:300]
+            if job.get('implementation_error')!=reason:
+                errors.append(key)
+            job['implementation_error']=reason
+            continue
+        job.pop('implementation_error',None)
         job.update(status='ready',lane=cfg['lane'],script=script.name,adapter='study',
                    output=f'decisions/study_{slug}.json',dependencies=deps)
-    return added
+    return added,errors
 
 
 def plugin(job):

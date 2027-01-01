@@ -118,8 +118,8 @@ def apply(state, jobs, records, at):
         state['last_tick'] = at
 
 
-def report(commit, jobs, base, added):
-    return dict(commit=commit, base=base, registered=added,
+def report(commit, jobs, base, added, errors):
+    return dict(commit=commit, base=base, registered=added, implementation_errors=errors,
                 executed=[j['id'] for j in jobs if j['status']=='done'],
                 blocked=[j['id'] for j in jobs if j['status']=='blocked'])
 
@@ -127,13 +127,13 @@ def report(commit, jobs, base, added):
 def collect(target, commit, runner=execute, delay=3):
     base = q.digest(q.STATE)
     state = load(q.STATE)
-    added = registry.discover(q.HOME,state)
+    added,errors = registry.discover(q.HOME,state)
     jobs = candidates(state)
     (target/'decisions').mkdir(parents=True, exist_ok=False)
     with ThreadPoolExecutor(max_workers=3) as pool:
         records = list(pool.map(lambda j: attempt(j,target,runner,delay), jobs))
     apply(state,jobs,records,q.stamp())
-    summary = report(commit,jobs,base,added)
+    summary = report(commit,jobs,base,added,errors)
     save(target/'queue.json',state)
     save(target/'status.json',summary)
     return summary
@@ -146,7 +146,7 @@ def stage(target, commit):
     base = q.digest(q.STATE)
     if summary.get('commit') != commit or summary.get('base') != base:
         raise ValueError('unrelated receipt')
-    added = registry.discover(q.HOME,state)
+    added,errors = registry.discover(q.HOME,state)
     jobs = candidates(state)
     receipt = load(target/'queue.json')
     index = {j['id']:j for j in receipt['jobs']}
@@ -171,9 +171,9 @@ def stage(target, commit):
             raise ValueError('invalid transition')
         records.append(meta)
     apply(state,jobs,records,receipt.get('last_tick'))
-    if state != receipt or summary != report(commit,jobs,base,added):
+    if state != receipt or summary != report(commit,jobs,base,added,errors):
         raise ValueError('receipt does not match verified queue delta')
-    if not jobs and not added:
+    if not jobs and not added and not errors:
         return []
     for rel in files:
         shutil.copyfile(target/rel,q.HOME/rel)
@@ -193,7 +193,7 @@ def main():
         if args.action=='collect':
             result=collect(args.root,args.commit)
             print(json.dumps(result))
-            if (result['executed'] or result['blocked'] or result['registered']) and os.getenv('GITHUB_OUTPUT'):
+            if (result['executed'] or result['blocked'] or result['registered'] or result['implementation_errors']) and os.getenv('GITHUB_OUTPUT'):
                 with open(os.environ['GITHUB_OUTPUT'],'a') as out:
                     print('fresh=yes',file=out)
         else:
