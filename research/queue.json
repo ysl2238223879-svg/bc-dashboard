@@ -552,6 +552,13 @@
         "decisions/tail07u.json": "5c312f1b0df429465dd7bbcf4f8fbc0e710074e212aa9798d40a77f067faae98"
       },
       "result_sha": "8b538c10eb8490a42d9711a53bcfa40182b0ee0b6de5b132b579c6ca812583d6"
+    },
+    {
+      "id": "07W",
+      "title": "07W — Direct fees versus exposure effects in the 07V rejection",
+      "status": "design",
+      "protocol": "protocol07w.md",
+      "protocol_sha": "aa59edc4293337abf184247ef2283f78af600bb9d9532bd4cfe76e35f62377db"
     }
   ],
   "last_tick": "2027-01-01T05:18:09+00:00"
