@@ -521,10 +521,38 @@
     {
       "id": "07V",
       "title": "07V — overlap risk overlay (pre-registration)",
-      "status": "design",
+      "status": "done",
       "protocol": "protocol07v.md",
-      "protocol_sha": "126c7e3cc3e160bfa20aad7d815e5adfa06442fb41bee21865c688a26f10bd89"
+      "protocol_sha": "126c7e3cc3e160bfa20aad7d815e5adfa06442fb41bee21865c688a26f10bd89",
+      "lane": "risk",
+      "script": "study_07v.py",
+      "adapter": "study",
+      "output": "decisions/study_07v.json",
+      "dependencies": [
+        "protocol07v.md",
+        "study_07v.py",
+        "tail07u.py",
+        "archive_cache.py",
+        "lab.py",
+        "decisions/recheck07.json",
+        "decisions/overlap07t.json",
+        "decisions/tail07u.json"
+      ],
+      "started": "2027-01-01T05:18:00+00:00",
+      "finished": "2027-01-01T05:18:09+00:00",
+      "attempts": 1,
+      "source_sha": {
+        "protocol07v.md": "126c7e3cc3e160bfa20aad7d815e5adfa06442fb41bee21865c688a26f10bd89",
+        "study_07v.py": "abf4f729de791a3e75f68afeeaf2c169e07945f429145f4ca9e2a6d3603b1ce2",
+        "tail07u.py": "913733b3317e75748fd8c53b1999c2478f11423d28f284dc0c5476fa2c21746a",
+        "archive_cache.py": "b5d741a44d0c564e9539ccb54b44f28b29aeefec534ded62b32728554fe773ae",
+        "lab.py": "05ae406a5c785e6b2a337c1ab5d916c4ec2d87f352cef5c271269eedb7f550cf",
+        "decisions/recheck07.json": "d06d1bbef7824ddfb784627f7ad03232ff0fdfb0a1083843823e6c870235a699",
+        "decisions/overlap07t.json": "9906ccd7036398873f84cf0a92c049503639b00c95a4bc10c25f84c6a4f60ccd",
+        "decisions/tail07u.json": "5c312f1b0df429465dd7bbcf4f8fbc0e710074e212aa9798d40a77f067faae98"
+      },
+      "result_sha": "8b538c10eb8490a42d9711a53bcfa40182b0ee0b6de5b132b579c6ca812583d6"
     }
   ],
-  "last_tick": "2026-12-31T09:05:19+00:00"
+  "last_tick": "2027-01-01T05:18:09+00:00"
 }
